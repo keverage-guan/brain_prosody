@@ -1,0 +1,1 @@
+[{"name": "LH-_vs_L-H%", "train": {"accent": 16, "boundary": 64}, "test": {"accent": 2, "boundary": 20}}, {"name": "LL-_vs_L-L%", "train": {"accent": 160, "boundary": 369}, "test": {"accent": 44, "boundary": 89}}, {"name": "HL-_vs_H-L%", "train": {"accent": 22, "boundary": 126}, "test": {"accent": 3, "boundary": 14}}]

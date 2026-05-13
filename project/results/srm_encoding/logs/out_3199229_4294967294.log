@@ -1,0 +1,2327 @@
+=== srm_encoding neuro_analysis starting (k=30) ===
+Loading data for 45 subjects...
+Denoising brain data via SRM reconstruction (k=30)...
+  Denoising complete. Downstream tasks run in voxel space on reconstructed data.
+Fitting SRM (k=30) on all CV stories for dimension characterization...
+Generating PCA features...
+Residualizing acoustic features from SRM shared responses...
+Running SRM dimension encoding (k=30)...
+SRM dim encoding subjects:   0%|          | 0/45 [00:00<?, ?it/s]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 308/1000 [00:00<00:00, 3075.65it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 618/1000 [00:00<00:00, 3089.58it/s][A[A
+
+  Permutations (acoustic):  93%|█████████▎| 929/1000 [00:00<00:00, 3097.78it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.81it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 326/1000 [00:00<00:00, 3254.05it/s][A[A
+
+  Permutations (segments):  65%|██████▌   | 653/1000 [00:00<00:00, 3262.87it/s][A[A
+
+  Permutations (segments):  98%|█████████▊| 980/1000 [00:00<00:00, 3264.47it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.95it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  35%|███▌      | 352/1000 [00:00<00:00, 3511.09it/s][A[A
+
+  Permutations (intonation):  71%|███████   | 706/1000 [00:00<00:00, 3526.58it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.15it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 380/1000 [00:00<00:00, 3790.17it/s][A[A
+
+  Permutations (word_stress):  76%|███████▌  | 760/1000 [00:00<00:00, 3792.77it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.35it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  38%|███▊      | 378/1000 [00:00<00:00, 3770.13it/s][A[A
+
+  Permutations (sentence_stress):  76%|███████▌  | 756/1000 [00:00<00:00, 3764.32it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.47it/s][A
+                                                       [ASRM dim encoding subjects:   2%|▏         | 1/45 [00:01<01:06,  1.51s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  30%|███       | 303/1000 [00:00<00:00, 3023.00it/s][A[A
+
+  Permutations (acoustic):  61%|██████    | 609/1000 [00:00<00:00, 3041.60it/s][A[A
+
+  Permutations (acoustic):  91%|█████████▏| 914/1000 [00:00<00:00, 3042.78it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.78it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▏      | 321/1000 [00:00<00:00, 3208.76it/s][A[A
+
+  Permutations (segments):  64%|██████▍   | 645/1000 [00:00<00:00, 3224.12it/s][A[A
+
+  Permutations (segments):  97%|█████████▋| 968/1000 [00:00<00:00, 3226.15it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.92it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  34%|███▍      | 342/1000 [00:00<00:00, 3412.20it/s][A[A
+
+  Permutations (intonation):  69%|██████▉   | 688/1000 [00:00<00:00, 3437.50it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.10it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  36%|███▋      | 365/1000 [00:00<00:00, 3642.65it/s][A[A
+
+  Permutations (word_stress):  73%|███████▎  | 731/1000 [00:00<00:00, 3648.75it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.27it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  37%|███▋      | 370/1000 [00:00<00:00, 3691.36it/s][A[A
+
+  Permutations (sentence_stress):  74%|███████▍  | 745/1000 [00:00<00:00, 3721.35it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.40it/s][A
+                                                       [ASRM dim encoding subjects:   4%|▍         | 2/45 [00:03<01:05,  1.53s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 307/1000 [00:00<00:00, 3063.02it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 619/1000 [00:00<00:00, 3092.02it/s][A[A
+
+  Permutations (acoustic):  93%|█████████▎| 929/1000 [00:00<00:00, 3094.17it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.82it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▎      | 325/1000 [00:00<00:00, 3244.83it/s][A[A
+
+  Permutations (segments):  65%|██████▌   | 651/1000 [00:00<00:00, 3250.10it/s][A[A
+
+  Permutations (segments):  98%|█████████▊| 977/1000 [00:00<00:00, 3244.23it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.94it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  35%|███▍      | 349/1000 [00:00<00:00, 3487.83it/s][A[A
+
+  Permutations (intonation):  70%|███████   | 704/1000 [00:00<00:00, 3518.75it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.14it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  37%|███▋      | 373/1000 [00:00<00:00, 3728.93it/s][A[A
+
+  Permutations (word_stress):  75%|███████▌  | 752/1000 [00:00<00:00, 3763.74it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.34it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▉      | 388/1000 [00:00<00:00, 3878.09it/s][A[A
+
+  Permutations (sentence_stress):  78%|███████▊  | 778/1000 [00:00<00:00, 3886.99it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.50it/s][A
+                                                       [ASRM dim encoding subjects:   7%|▋         | 3/45 [00:04<01:03,  1.52s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 311/1000 [00:00<00:00, 3106.41it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 623/1000 [00:00<00:00, 3109.58it/s][A[A
+
+  Permutations (acoustic):  94%|█████████▎| 936/1000 [00:00<00:00, 3116.59it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.85it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 327/1000 [00:00<00:00, 3263.31it/s][A[A
+
+  Permutations (segments):  66%|██████▌   | 655/1000 [00:00<00:00, 3273.08it/s][A[A
+
+  Permutations (segments):  98%|█████████▊| 983/1000 [00:00<00:00, 3274.35it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.97it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  35%|███▍      | 348/1000 [00:00<00:00, 3479.31it/s][A[A
+
+  Permutations (intonation):  70%|██████▉   | 696/1000 [00:00<00:00, 3469.79it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.13it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  36%|███▌      | 362/1000 [00:00<00:00, 3612.67it/s][A[A
+
+  Permutations (word_stress):  73%|███████▎  | 727/1000 [00:00<00:00, 3631.86it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.29it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  38%|███▊      | 380/1000 [00:00<00:00, 3794.21it/s][A[A
+
+  Permutations (sentence_stress):  76%|███████▋  | 763/1000 [00:00<00:00, 3811.31it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.42it/s][A
+                                                       [ASRM dim encoding subjects:   9%|▉         | 4/45 [00:06<01:02,  1.52s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  30%|██▉       | 299/1000 [00:00<00:00, 2982.73it/s][A[A
+
+  Permutations (acoustic):  60%|█████▉    | 599/1000 [00:00<00:00, 2989.28it/s][A[A
+
+  Permutations (acoustic):  90%|████████▉ | 898/1000 [00:00<00:00, 2987.95it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.73it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▏      | 316/1000 [00:00<00:00, 3155.04it/s][A[A
+
+  Permutations (segments):  63%|██████▎   | 634/1000 [00:00<00:00, 3164.17it/s][A[A
+
+  Permutations (segments):  95%|█████████▌| 952/1000 [00:00<00:00, 3167.80it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.86it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  33%|███▎      | 326/1000 [00:00<00:00, 3258.55it/s][A[A
+
+  Permutations (intonation):  65%|██████▌   | 653/1000 [00:00<00:00, 3263.42it/s][A[A
+
+  Permutations (intonation):  98%|█████████▊| 982/1000 [00:00<00:00, 3271.99it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:01<00:00,  2.99it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  36%|███▌      | 355/1000 [00:00<00:00, 3541.74it/s][A[A
+
+  Permutations (word_stress):  72%|███████▏  | 717/1000 [00:00<00:00, 3582.95it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.18it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  37%|███▋      | 366/1000 [00:00<00:00, 3651.22it/s][A[A
+
+  Permutations (sentence_stress):  74%|███████▎  | 736/1000 [00:00<00:00, 3675.94it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.34it/s][A
+                                                       [ASRM dim encoding subjects:  11%|█         | 5/45 [00:07<01:01,  1.54s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 311/1000 [00:00<00:00, 3108.68it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 624/1000 [00:00<00:00, 3120.21it/s][A[A
+
+  Permutations (acoustic):  94%|█████████▎| 937/1000 [00:00<00:00, 3124.16it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.86it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 327/1000 [00:00<00:00, 3269.83it/s][A[A
+
+  Permutations (segments):  66%|██████▌   | 657/1000 [00:00<00:00, 3284.43it/s][A[A
+
+  Permutations (segments):  99%|█████████▊| 987/1000 [00:00<00:00, 3288.27it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.98it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  36%|███▌      | 356/1000 [00:00<00:00, 3557.48it/s][A[A
+
+  Permutations (intonation):  72%|███████▏  | 716/1000 [00:00<00:00, 3579.28it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.19it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 382/1000 [00:00<00:00, 3816.13it/s][A[A
+
+  Permutations (word_stress):  77%|███████▋  | 766/1000 [00:00<00:00, 3825.23it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.39it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▉      | 390/1000 [00:00<00:00, 3891.42it/s][A[A
+
+  Permutations (sentence_stress):  78%|███████▊  | 782/1000 [00:00<00:00, 3902.37it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.54it/s][A
+                                                       [ASRM dim encoding subjects:  13%|█▎        | 6/45 [00:09<00:59,  1.53s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 312/1000 [00:00<00:00, 3118.58it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 624/1000 [00:00<00:00, 3107.63it/s][A[A
+
+  Permutations (acoustic):  94%|█████████▎| 935/1000 [00:00<00:00, 3091.07it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.84it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▏      | 321/1000 [00:00<00:00, 3200.62it/s][A[A
+
+  Permutations (segments):  64%|██████▍   | 643/1000 [00:00<00:00, 3211.56it/s][A[A
+
+  Permutations (segments):  97%|█████████▋| 967/1000 [00:00<00:00, 3224.42it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.94it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  35%|███▌      | 350/1000 [00:00<00:00, 3493.39it/s][A[A
+
+  Permutations (intonation):  70%|███████   | 705/1000 [00:00<00:00, 3523.68it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.14it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 376/1000 [00:00<00:00, 3753.27it/s][A[A
+
+  Permutations (word_stress):  76%|███████▌  | 755/1000 [00:00<00:00, 3769.46it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.34it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  38%|███▊      | 385/1000 [00:00<00:00, 3845.98it/s][A[A
+
+  Permutations (sentence_stress):  78%|███████▊  | 775/1000 [00:00<00:00, 3872.74it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.50it/s][A
+                                                       [ASRM dim encoding subjects:  16%|█▌        | 7/45 [00:10<00:57,  1.52s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 307/1000 [00:00<00:00, 3066.92it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 616/1000 [00:00<00:00, 3076.28it/s][A[A
+
+  Permutations (acoustic):  92%|█████████▏| 924/1000 [00:00<00:00, 3077.29it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.82it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 328/1000 [00:00<00:00, 3276.61it/s][A[A
+
+  Permutations (segments):  66%|██████▌   | 662/1000 [00:00<00:00, 3308.84it/s][A[A
+
+  Permutations (segments): 100%|█████████▉| 996/1000 [00:00<00:00, 3322.10it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.98it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  36%|███▌      | 361/1000 [00:00<00:00, 3606.70it/s][A[A
+
+  Permutations (intonation):  72%|███████▏  | 722/1000 [00:00<00:00, 3608.33it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.20it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 380/1000 [00:00<00:00, 3796.12it/s][A[A
+
+  Permutations (word_stress):  76%|███████▋  | 763/1000 [00:00<00:00, 3812.01it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.39it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▉      | 391/1000 [00:00<00:00, 3901.33it/s][A[A
+
+  Permutations (sentence_stress):  78%|███████▊  | 782/1000 [00:00<00:00, 3903.93it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.54it/s][A
+                                                       [ASRM dim encoding subjects:  18%|█▊        | 8/45 [00:12<00:55,  1.51s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 311/1000 [00:00<00:00, 3101.77it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 622/1000 [00:00<00:00, 3102.36it/s][A[A
+
+  Permutations (acoustic):  94%|█████████▎| 936/1000 [00:00<00:00, 3115.23it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.85it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 328/1000 [00:00<00:00, 3278.36it/s][A[A
+
+  Permutations (segments):  66%|██████▌   | 658/1000 [00:00<00:00, 3285.95it/s][A[A
+
+  Permutations (segments):  99%|█████████▉| 988/1000 [00:00<00:00, 3288.63it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.98it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  36%|███▌      | 355/1000 [00:00<00:00, 3545.58it/s][A[A
+
+  Permutations (intonation):  72%|███████▏  | 715/1000 [00:00<00:00, 3577.08it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.19it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 382/1000 [00:00<00:00, 3815.68it/s][A[A
+
+  Permutations (word_stress):  76%|███████▋  | 764/1000 [00:00<00:00, 3802.75it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.38it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  37%|███▋      | 374/1000 [00:00<00:00, 3733.53it/s][A[A
+
+  Permutations (sentence_stress):  75%|███████▌  | 754/1000 [00:00<00:00, 3770.76it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.49it/s][A
+                                                       [ASRM dim encoding subjects:  20%|██        | 9/45 [00:13<00:54,  1.51s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 309/1000 [00:00<00:00, 3080.37it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 620/1000 [00:00<00:00, 3092.71it/s][A[A
+
+  Permutations (acoustic):  93%|█████████▎| 931/1000 [00:00<00:00, 3099.07it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.83it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▏      | 323/1000 [00:00<00:00, 3223.29it/s][A[A
+
+  Permutations (segments):  65%|██████▍   | 649/1000 [00:00<00:00, 3241.90it/s][A[A
+
+  Permutations (segments):  98%|█████████▊| 976/1000 [00:00<00:00, 3252.11it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.95it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  34%|███▍      | 344/1000 [00:00<00:00, 3437.89it/s][A[A
+
+  Permutations (intonation):  69%|██████▉   | 693/1000 [00:00<00:00, 3464.95it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.13it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  37%|███▋      | 372/1000 [00:00<00:00, 3711.44it/s][A[A
+
+  Permutations (word_stress):  75%|███████▍  | 747/1000 [00:00<00:00, 3733.24it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.32it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  38%|███▊      | 381/1000 [00:00<00:00, 3804.31it/s][A[A
+
+  Permutations (sentence_stress):  77%|███████▋  | 773/1000 [00:00<00:00, 3872.17it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.48it/s][A
+                                                       [ASRM dim encoding subjects:  22%|██▏       | 10/45 [00:15<00:52,  1.51s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███▏      | 313/1000 [00:00<00:00, 3120.94it/s][A[A
+
+  Permutations (acoustic):  63%|██████▎   | 628/1000 [00:00<00:00, 3132.82it/s][A[A
+
+  Permutations (acoustic):  94%|█████████▍| 943/1000 [00:00<00:00, 3137.73it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.87it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 328/1000 [00:00<00:00, 3272.62it/s][A[A
+
+  Permutations (segments):  66%|██████▌   | 657/1000 [00:00<00:00, 3282.51it/s][A[A
+
+  Permutations (segments):  99%|█████████▊| 986/1000 [00:00<00:00, 3285.69it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.99it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  36%|███▌      | 358/1000 [00:00<00:00, 3571.24it/s][A[A
+
+  Permutations (intonation):  72%|███████▏  | 716/1000 [00:00<00:00, 3568.81it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.19it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 375/1000 [00:00<00:00, 3741.26it/s][A[A
+
+  Permutations (word_stress):  75%|███████▌  | 753/1000 [00:00<00:00, 3763.77it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.37it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▊      | 387/1000 [00:00<00:00, 3864.65it/s][A[A
+
+  Permutations (sentence_stress):  78%|███████▊  | 775/1000 [00:00<00:00, 3871.64it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.52it/s][A
+                                                       [ASRM dim encoding subjects:  24%|██▍       | 11/45 [00:16<00:51,  1.51s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 311/1000 [00:00<00:00, 3109.91it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 623/1000 [00:00<00:00, 3113.00it/s][A[A
+
+  Permutations (acoustic):  94%|█████████▎| 935/1000 [00:00<00:00, 3113.76it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.85it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 327/1000 [00:00<00:00, 3264.97it/s][A[A
+
+  Permutations (segments):  65%|██████▌   | 654/1000 [00:00<00:00, 3246.90it/s][A[A
+
+  Permutations (segments):  98%|█████████▊| 979/1000 [00:00<00:00, 3215.95it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.95it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  34%|███▎      | 336/1000 [00:00<00:00, 3351.41it/s][A[A
+
+  Permutations (intonation):  67%|██████▋   | 673/1000 [00:00<00:00, 3360.52it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.09it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  37%|███▋      | 368/1000 [00:00<00:00, 3671.55it/s][A[A
+
+  Permutations (word_stress):  74%|███████▍  | 739/1000 [00:00<00:00, 3693.14it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.27it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  38%|███▊      | 380/1000 [00:00<00:00, 3793.58it/s][A[A
+
+  Permutations (sentence_stress):  76%|███████▋  | 763/1000 [00:00<00:00, 3809.15it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.43it/s][A
+                                                       [ASRM dim encoding subjects:  27%|██▋       | 12/45 [00:18<00:49,  1.51s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  30%|███       | 305/1000 [00:00<00:00, 3040.52it/s][A[A
+
+  Permutations (acoustic):  61%|██████    | 612/1000 [00:00<00:00, 3052.70it/s][A[A
+
+  Permutations (acoustic):  92%|█████████▏| 919/1000 [00:00<00:00, 3059.08it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.80it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▏      | 319/1000 [00:00<00:00, 3185.93it/s][A[A
+
+  Permutations (segments):  64%|██████▍   | 638/1000 [00:00<00:00, 3182.21it/s][A[A
+
+  Permutations (segments):  96%|█████████▌| 957/1000 [00:00<00:00, 3181.76it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.90it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  34%|███▍      | 340/1000 [00:00<00:00, 3396.04it/s][A[A
+
+  Permutations (intonation):  69%|██████▉   | 690/1000 [00:00<00:00, 3454.29it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.10it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 379/1000 [00:00<00:00, 3787.01it/s][A[A
+
+  Permutations (word_stress):  76%|███████▌  | 758/1000 [00:00<00:00, 3774.01it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.31it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▊      | 386/1000 [00:00<00:00, 3851.43it/s][A[A
+
+  Permutations (sentence_stress):  77%|███████▋  | 772/1000 [00:00<00:00, 3853.04it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.47it/s][A
+                                                       [ASRM dim encoding subjects:  29%|██▉       | 13/45 [00:19<00:48,  1.52s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 310/1000 [00:00<00:00, 3098.59it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 620/1000 [00:00<00:00, 3094.66it/s][A[A
+
+  Permutations (acoustic):  93%|█████████▎| 930/1000 [00:00<00:00, 3096.48it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.83it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 326/1000 [00:00<00:00, 3253.57it/s][A[A
+
+  Permutations (segments):  65%|██████▌   | 654/1000 [00:00<00:00, 3264.60it/s][A[A
+
+  Permutations (segments):  98%|█████████▊| 982/1000 [00:00<00:00, 3271.41it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.96it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  35%|███▌      | 354/1000 [00:00<00:00, 3533.63it/s][A[A
+
+  Permutations (intonation):  71%|███████   | 710/1000 [00:00<00:00, 3547.57it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.17it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 378/1000 [00:00<00:00, 3773.32it/s][A[A
+
+  Permutations (word_stress):  76%|███████▌  | 759/1000 [00:00<00:00, 3794.24it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.36it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▉      | 388/1000 [00:00<00:00, 3870.84it/s][A[A
+
+  Permutations (sentence_stress):  78%|███████▊  | 777/1000 [00:00<00:00, 3880.25it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.51it/s][A
+                                                       [ASRM dim encoding subjects:  31%|███       | 14/45 [00:21<00:46,  1.51s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  30%|███       | 303/1000 [00:00<00:00, 3025.43it/s][A[A
+
+  Permutations (acoustic):  61%|██████    | 607/1000 [00:00<00:00, 3032.65it/s][A[A
+
+  Permutations (acoustic):  91%|█████████ | 912/1000 [00:00<00:00, 3038.62it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.78it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▏      | 321/1000 [00:00<00:00, 3206.88it/s][A[A
+
+  Permutations (segments):  64%|██████▍   | 644/1000 [00:00<00:00, 3219.91it/s][A[A
+
+  Permutations (segments):  97%|█████████▋| 968/1000 [00:00<00:00, 3224.64it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.91it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  34%|███▍      | 344/1000 [00:00<00:00, 3433.14it/s][A[A
+
+  Permutations (intonation):  69%|██████▉   | 692/1000 [00:00<00:00, 3458.57it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.10it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  37%|███▋      | 368/1000 [00:00<00:00, 3672.21it/s][A[A
+
+  Permutations (word_stress):  74%|███████▍  | 740/1000 [00:00<00:00, 3699.19it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.29it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  38%|███▊      | 381/1000 [00:00<00:00, 3801.25it/s][A[A
+
+  Permutations (sentence_stress):  76%|███████▋  | 764/1000 [00:00<00:00, 3814.30it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.44it/s][A
+                                                       [ASRM dim encoding subjects:  33%|███▎      | 15/45 [00:22<00:45,  1.52s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  30%|███       | 303/1000 [00:00<00:00, 3025.11it/s][A[A
+
+  Permutations (acoustic):  61%|██████▏   | 614/1000 [00:00<00:00, 3074.05it/s][A[A
+
+  Permutations (acoustic):  93%|█████████▎| 928/1000 [00:00<00:00, 3100.92it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.82it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 327/1000 [00:00<00:00, 3264.56it/s][A[A
+
+  Permutations (segments):  66%|██████▌   | 656/1000 [00:00<00:00, 3274.35it/s][A[A
+
+  Permutations (segments):  98%|█████████▊| 984/1000 [00:00<00:00, 3262.37it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.96it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  35%|███▍      | 349/1000 [00:00<00:00, 3484.97it/s][A[A
+
+  Permutations (intonation):  70%|███████   | 703/1000 [00:00<00:00, 3513.67it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.14it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  37%|███▋      | 371/1000 [00:00<00:00, 3702.36it/s][A[A
+
+  Permutations (word_stress):  74%|███████▍  | 743/1000 [00:00<00:00, 3707.66it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.32it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  38%|███▊      | 382/1000 [00:00<00:00, 3812.80it/s][A[A
+
+  Permutations (sentence_stress):  77%|███████▋  | 770/1000 [00:00<00:00, 3849.67it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.47it/s][A
+                                                       [ASRM dim encoding subjects:  36%|███▌      | 16/45 [00:24<00:44,  1.52s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 310/1000 [00:00<00:00, 3095.24it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 622/1000 [00:00<00:00, 3107.16it/s][A[A
+
+  Permutations (acoustic):  93%|█████████▎| 933/1000 [00:00<00:00, 3107.00it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.84it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▎      | 325/1000 [00:00<00:00, 3249.67it/s][A[A
+
+  Permutations (segments):  65%|██████▌   | 653/1000 [00:00<00:00, 3266.93it/s][A[A
+
+  Permutations (segments):  98%|█████████▊| 980/1000 [00:00<00:00, 3266.40it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.96it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  35%|███▌      | 354/1000 [00:00<00:00, 3538.37it/s][A[A
+
+  Permutations (intonation):  71%|███████   | 708/1000 [00:00<00:00, 3499.27it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.14it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  36%|███▌      | 360/1000 [00:00<00:00, 3591.23it/s][A[A
+
+  Permutations (word_stress):  72%|███████▏  | 724/1000 [00:00<00:00, 3615.33it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.29it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  38%|███▊      | 378/1000 [00:00<00:00, 3772.07it/s][A[A
+
+  Permutations (sentence_stress):  76%|███████▌  | 759/1000 [00:00<00:00, 3786.60it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.43it/s][A
+                                                       [ASRM dim encoding subjects:  38%|███▊      | 17/45 [00:25<00:42,  1.52s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  30%|███       | 304/1000 [00:00<00:00, 3038.91it/s][A[A
+
+  Permutations (acoustic):  61%|██████    | 609/1000 [00:00<00:00, 3040.61it/s][A[A
+
+  Permutations (acoustic):  91%|█████████▏| 914/1000 [00:00<00:00, 3039.40it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.78it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▏      | 319/1000 [00:00<00:00, 3180.58it/s][A[A
+
+  Permutations (segments):  64%|██████▍   | 639/1000 [00:00<00:00, 3188.32it/s][A[A
+
+  Permutations (segments):  96%|█████████▌| 961/1000 [00:00<00:00, 3200.85it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.90it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  34%|███▍      | 342/1000 [00:00<00:00, 3414.07it/s][A[A
+
+  Permutations (intonation):  68%|██████▊   | 685/1000 [00:00<00:00, 3418.71it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.08it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  37%|███▋      | 370/1000 [00:00<00:00, 3691.87it/s][A[A
+
+  Permutations (word_stress):  75%|███████▍  | 747/1000 [00:00<00:00, 3735.00it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.29it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▊      | 387/1000 [00:00<00:00, 3866.13it/s][A[A
+
+  Permutations (sentence_stress):  77%|███████▋  | 774/1000 [00:00<00:00, 3867.95it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.46it/s][A
+                                                       [ASRM dim encoding subjects:  40%|████      | 18/45 [00:27<00:41,  1.52s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 311/1000 [00:00<00:00, 3100.74it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 622/1000 [00:00<00:00, 3098.21it/s][A[A
+
+  Permutations (acoustic):  93%|█████████▎| 934/1000 [00:00<00:00, 3107.06it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.84it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 326/1000 [00:00<00:00, 3255.99it/s][A[A
+
+  Permutations (segments):  65%|██████▌   | 654/1000 [00:00<00:00, 3266.82it/s][A[A
+
+  Permutations (segments):  98%|█████████▊| 981/1000 [00:00<00:00, 3268.13it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.97it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  35%|███▌      | 351/1000 [00:00<00:00, 3500.78it/s][A[A
+
+  Permutations (intonation):  70%|███████   | 704/1000 [00:00<00:00, 3516.90it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.15it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 380/1000 [00:00<00:00, 3791.12it/s][A[A
+
+  Permutations (word_stress):  76%|███████▌  | 760/1000 [00:00<00:00, 3793.79it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.36it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  38%|███▊      | 384/1000 [00:00<00:00, 3839.34it/s][A[A
+
+  Permutations (sentence_stress):  77%|███████▋  | 773/1000 [00:00<00:00, 3867.93it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.50it/s][A
+                                                       [ASRM dim encoding subjects:  42%|████▏     | 19/45 [00:28<00:39,  1.52s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 310/1000 [00:00<00:00, 3098.71it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 621/1000 [00:00<00:00, 3101.09it/s][A[A
+
+  Permutations (acoustic):  93%|█████████▎| 932/1000 [00:00<00:00, 3089.90it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.82it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▏      | 319/1000 [00:00<00:00, 3182.74it/s][A[A
+
+  Permutations (segments):  64%|██████▍   | 641/1000 [00:00<00:00, 3199.73it/s][A[A
+
+  Permutations (segments):  96%|█████████▋| 963/1000 [00:00<00:00, 3205.20it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.92it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  34%|███▍      | 342/1000 [00:00<00:00, 3414.35it/s][A[A
+
+  Permutations (intonation):  69%|██████▉   | 690/1000 [00:00<00:00, 3449.23it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.10it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  37%|███▋      | 367/1000 [00:00<00:00, 3667.34it/s][A[A
+
+  Permutations (word_stress):  74%|███████▎  | 737/1000 [00:00<00:00, 3682.55it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.29it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  38%|███▊      | 377/1000 [00:00<00:00, 3762.71it/s][A[A
+
+  Permutations (sentence_stress):  76%|███████▌  | 760/1000 [00:00<00:00, 3801.61it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.43it/s][A
+                                                       [ASRM dim encoding subjects:  44%|████▍     | 20/45 [00:30<00:38,  1.52s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  30%|███       | 305/1000 [00:00<00:00, 3045.53it/s][A[A
+
+  Permutations (acoustic):  61%|██████    | 612/1000 [00:00<00:00, 3056.14it/s][A[A
+
+  Permutations (acoustic):  92%|█████████▏| 918/1000 [00:00<00:00, 3054.95it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.79it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▏      | 323/1000 [00:00<00:00, 3226.76it/s][A[A
+
+  Permutations (segments):  65%|██████▍   | 649/1000 [00:00<00:00, 3242.16it/s][A[A
+
+  Permutations (segments):  97%|█████████▋| 974/1000 [00:00<00:00, 3242.73it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.93it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  35%|███▌      | 351/1000 [00:00<00:00, 3502.32it/s][A[A
+
+  Permutations (intonation):  71%|███████   | 706/1000 [00:00<00:00, 3527.89it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.14it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  37%|███▋      | 373/1000 [00:00<00:00, 3729.50it/s][A[A
+
+  Permutations (word_stress):  75%|███████▌  | 753/1000 [00:00<00:00, 3769.03it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.34it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▉      | 388/1000 [00:00<00:00, 3876.76it/s][A[A
+
+  Permutations (sentence_stress):  78%|███████▊  | 777/1000 [00:00<00:00, 3880.09it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.49it/s][A
+                                                       [ASRM dim encoding subjects:  47%|████▋     | 21/45 [00:31<00:36,  1.52s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 312/1000 [00:00<00:00, 3112.10it/s][A[A
+
+  Permutations (acoustic):  62%|██████▎   | 625/1000 [00:00<00:00, 3120.72it/s][A[A
+
+  Permutations (acoustic):  94%|█████████▍| 938/1000 [00:00<00:00, 3112.19it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.85it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 326/1000 [00:00<00:00, 3259.68it/s][A[A
+
+  Permutations (segments):  65%|██████▌   | 654/1000 [00:00<00:00, 3270.56it/s][A[A
+
+  Permutations (segments):  98%|█████████▊| 982/1000 [00:00<00:00, 3261.35it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.97it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  36%|███▌      | 355/1000 [00:00<00:00, 3544.81it/s][A[A
+
+  Permutations (intonation):  71%|███████   | 711/1000 [00:00<00:00, 3549.07it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.17it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 380/1000 [00:00<00:00, 3796.87it/s][A[A
+
+  Permutations (word_stress):  76%|███████▌  | 760/1000 [00:00<00:00, 3755.36it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.35it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  38%|███▊      | 375/1000 [00:00<00:00, 3741.74it/s][A[A
+
+  Permutations (sentence_stress):  75%|███████▌  | 750/1000 [00:00<00:00, 3736.36it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.47it/s][A
+                                                       [ASRM dim encoding subjects:  49%|████▉     | 22/45 [00:33<00:34,  1.52s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  30%|███       | 303/1000 [00:00<00:00, 3023.70it/s][A[A
+
+  Permutations (acoustic):  61%|██████    | 608/1000 [00:00<00:00, 3037.86it/s][A[A
+
+  Permutations (acoustic):  91%|█████████ | 912/1000 [00:00<00:00, 3038.76it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.77it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▏      | 318/1000 [00:00<00:00, 3177.14it/s][A[A
+
+  Permutations (segments):  64%|██████▍   | 640/1000 [00:00<00:00, 3197.30it/s][A[A
+
+  Permutations (segments):  96%|█████████▋| 963/1000 [00:00<00:00, 3209.93it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.90it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  34%|███▍      | 344/1000 [00:00<00:00, 3433.29it/s][A[A
+
+  Permutations (intonation):  69%|██████▉   | 691/1000 [00:00<00:00, 3451.01it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.09it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  36%|███▌      | 362/1000 [00:00<00:00, 3611.90it/s][A[A
+
+  Permutations (word_stress):  73%|███████▎  | 728/1000 [00:00<00:00, 3636.15it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.26it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  38%|███▊      | 382/1000 [00:00<00:00, 3810.85it/s][A[A
+
+  Permutations (sentence_stress):  76%|███████▋  | 764/1000 [00:00<00:00, 3796.04it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.42it/s][A
+                                                       [ASRM dim encoding subjects:  51%|█████     | 23/45 [00:34<00:33,  1.52s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 309/1000 [00:00<00:00, 3081.96it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 619/1000 [00:00<00:00, 3088.71it/s][A[A
+
+  Permutations (acoustic):  93%|█████████▎| 929/1000 [00:00<00:00, 3089.47it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.83it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 326/1000 [00:00<00:00, 3259.15it/s][A[A
+
+  Permutations (segments):  65%|██████▌   | 654/1000 [00:00<00:00, 3266.39it/s][A[A
+
+  Permutations (segments):  98%|█████████▊| 981/1000 [00:00<00:00, 3267.38it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.96it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  35%|███▍      | 348/1000 [00:00<00:00, 3479.74it/s][A[A
+
+  Permutations (intonation):  70%|███████   | 702/1000 [00:00<00:00, 3512.99it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.15it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  37%|███▋      | 373/1000 [00:00<00:00, 3720.94it/s][A[A
+
+  Permutations (word_stress):  75%|███████▌  | 752/1000 [00:00<00:00, 3759.42it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.34it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▊      | 387/1000 [00:00<00:00, 3863.92it/s][A[A
+
+  Permutations (sentence_stress):  78%|███████▊  | 775/1000 [00:00<00:00, 3869.17it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.50it/s][A
+                                                       [ASRM dim encoding subjects:  53%|█████▎    | 24/45 [00:36<00:31,  1.52s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 311/1000 [00:00<00:00, 3107.34it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 623/1000 [00:00<00:00, 3113.70it/s][A[A
+
+  Permutations (acoustic):  94%|█████████▎| 935/1000 [00:00<00:00, 3114.34it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.85it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▏      | 319/1000 [00:00<00:00, 3186.35it/s][A[A
+
+  Permutations (segments):  64%|██████▍   | 643/1000 [00:00<00:00, 3213.67it/s][A[A
+
+  Permutations (segments):  97%|█████████▋| 968/1000 [00:00<00:00, 3228.99it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.95it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  34%|███▎      | 337/1000 [00:00<00:00, 3362.70it/s][A[A
+
+  Permutations (intonation):  68%|██████▊   | 677/1000 [00:00<00:00, 3383.18it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.09it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  36%|███▌      | 358/1000 [00:00<00:00, 3571.18it/s][A[A
+
+  Permutations (word_stress):  73%|███████▎  | 727/1000 [00:00<00:00, 3640.02it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.27it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  38%|███▊      | 378/1000 [00:00<00:00, 3775.60it/s][A[A
+
+  Permutations (sentence_stress):  76%|███████▌  | 760/1000 [00:00<00:00, 3800.20it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.43it/s][A
+                                                       [ASRM dim encoding subjects:  56%|█████▌    | 25/45 [00:37<00:30,  1.52s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  30%|███       | 305/1000 [00:00<00:00, 3047.53it/s][A[A
+
+  Permutations (acoustic):  61%|██████    | 610/1000 [00:00<00:00, 3039.81it/s][A[A
+
+  Permutations (acoustic):  92%|█████████▏| 917/1000 [00:00<00:00, 3050.11it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.79it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▏      | 321/1000 [00:00<00:00, 3208.14it/s][A[A
+
+  Permutations (segments):  64%|██████▍   | 642/1000 [00:00<00:00, 3208.17it/s][A[A
+
+  Permutations (segments):  96%|█████████▋| 964/1000 [00:00<00:00, 3211.42it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.92it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  34%|███▍      | 339/1000 [00:00<00:00, 3386.30it/s][A[A
+
+  Permutations (intonation):  68%|██████▊   | 685/1000 [00:00<00:00, 3424.65it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.10it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 379/1000 [00:00<00:00, 3780.49it/s][A[A
+
+  Permutations (word_stress):  76%|███████▌  | 761/1000 [00:00<00:00, 3801.91it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.32it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▉      | 389/1000 [00:00<00:00, 3884.56it/s][A[A
+
+  Permutations (sentence_stress):  78%|███████▊  | 778/1000 [00:00<00:00, 3877.71it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.48it/s][A
+                                                       [ASRM dim encoding subjects:  58%|█████▊    | 26/45 [00:39<00:28,  1.52s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 311/1000 [00:00<00:00, 3104.69it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 623/1000 [00:00<00:00, 3112.44it/s][A[A
+
+  Permutations (acoustic):  94%|█████████▎| 935/1000 [00:00<00:00, 3103.18it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.84it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▏      | 318/1000 [00:00<00:00, 3179.46it/s][A[A
+
+  Permutations (segments):  64%|██████▍   | 644/1000 [00:00<00:00, 3222.19it/s][A[A
+
+  Permutations (segments):  97%|█████████▋| 971/1000 [00:00<00:00, 3241.38it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.95it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  36%|███▌      | 355/1000 [00:00<00:00, 3545.42it/s][A[A
+
+  Permutations (intonation):  71%|███████   | 710/1000 [00:00<00:00, 3532.28it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.14it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  37%|███▋      | 374/1000 [00:00<00:00, 3730.15it/s][A[A
+
+  Permutations (word_stress):  75%|███████▌  | 750/1000 [00:00<00:00, 3745.39it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.33it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▊      | 386/1000 [00:00<00:00, 3851.55it/s][A[A
+
+  Permutations (sentence_stress):  77%|███████▋  | 772/1000 [00:00<00:00, 3831.40it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.48it/s][A
+                                                       [ASRM dim encoding subjects:  60%|██████    | 27/45 [00:41<00:27,  1.52s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  30%|███       | 303/1000 [00:00<00:00, 3025.56it/s][A[A
+
+  Permutations (acoustic):  61%|██████    | 606/1000 [00:00<00:00, 3026.99it/s][A[A
+
+  Permutations (acoustic):  91%|█████████ | 909/1000 [00:00<00:00, 3025.92it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.77it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▏      | 315/1000 [00:00<00:00, 3145.57it/s][A[A
+
+  Permutations (segments):  64%|██████▎   | 636/1000 [00:00<00:00, 3180.69it/s][A[A
+
+  Permutations (segments):  96%|█████████▌| 962/1000 [00:00<00:00, 3215.08it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.90it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  36%|███▌      | 355/1000 [00:00<00:00, 3548.84it/s][A[A
+
+  Permutations (intonation):  72%|███████▏  | 715/1000 [00:00<00:00, 3577.85it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.13it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 381/1000 [00:00<00:00, 3803.75it/s][A[A
+
+  Permutations (word_stress):  76%|███████▌  | 762/1000 [00:00<00:00, 3778.89it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.34it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  38%|███▊      | 384/1000 [00:00<00:00, 3837.15it/s][A[A
+
+  Permutations (sentence_stress):  77%|███████▋  | 773/1000 [00:00<00:00, 3862.58it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.49it/s][A
+                                                       [ASRM dim encoding subjects:  62%|██████▏   | 28/45 [00:42<00:25,  1.52s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███▏      | 314/1000 [00:00<00:00, 3133.75it/s][A[A
+
+  Permutations (acoustic):  63%|██████▎   | 628/1000 [00:00<00:00, 3131.60it/s][A[A
+
+  Permutations (acoustic):  94%|█████████▍| 945/1000 [00:00<00:00, 3146.20it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.88it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 334/1000 [00:00<00:00, 3331.84it/s][A[A
+
+  Permutations (segments):  67%|██████▋   | 670/1000 [00:00<00:00, 3347.39it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:00,  3.03it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  36%|███▋      | 365/1000 [00:00<00:00, 3646.86it/s][A[A
+
+  Permutations (intonation):  73%|███████▎  | 731/1000 [00:00<00:00, 3651.46it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.24it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  39%|███▉      | 388/1000 [00:00<00:00, 3870.32it/s][A[A
+
+  Permutations (word_stress):  78%|███████▊  | 776/1000 [00:00<00:00, 3872.80it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.44it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▉      | 394/1000 [00:00<00:00, 3932.89it/s][A[A
+
+  Permutations (sentence_stress):  79%|███████▉  | 790/1000 [00:00<00:00, 3947.28it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.59it/s][A
+                                                       [ASRM dim encoding subjects:  64%|██████▍   | 29/45 [00:44<00:24,  1.50s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  32%|███▏      | 320/1000 [00:00<00:00, 3192.59it/s][A[A
+
+  Permutations (acoustic):  64%|██████▍   | 640/1000 [00:00<00:00, 3185.13it/s][A[A
+
+  Permutations (acoustic):  96%|█████████▌| 959/1000 [00:00<00:00, 3179.24it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.91it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 332/1000 [00:00<00:00, 3312.74it/s][A[A
+
+  Permutations (segments):  67%|██████▋   | 669/1000 [00:00<00:00, 3345.57it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:00,  3.04it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  35%|███▌      | 354/1000 [00:00<00:00, 3539.63it/s][A[A
+
+  Permutations (intonation):  71%|███████   | 708/1000 [00:00<00:00, 3537.99it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.20it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 377/1000 [00:00<00:00, 3762.87it/s][A[A
+
+  Permutations (word_stress):  76%|███████▌  | 755/1000 [00:00<00:00, 3769.14it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.38it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  38%|███▊      | 384/1000 [00:00<00:00, 3831.10it/s][A[A
+
+  Permutations (sentence_stress):  77%|███████▋  | 771/1000 [00:00<00:00, 3852.21it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.52it/s][A
+                                                       [ASRM dim encoding subjects:  67%|██████▋   | 30/45 [00:45<00:22,  1.50s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 311/1000 [00:00<00:00, 3102.05it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 624/1000 [00:00<00:00, 3113.88it/s][A[A
+
+  Permutations (acoustic):  94%|█████████▍| 938/1000 [00:00<00:00, 3121.69it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.84it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 326/1000 [00:00<00:00, 3253.40it/s][A[A
+
+  Permutations (segments):  65%|██████▌   | 653/1000 [00:00<00:00, 3259.56it/s][A[A
+
+  Permutations (segments):  98%|█████████▊| 981/1000 [00:00<00:00, 3267.58it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.97it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  35%|███▌      | 351/1000 [00:00<00:00, 3506.21it/s][A[A
+
+  Permutations (intonation):  71%|███████   | 711/1000 [00:00<00:00, 3557.99it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.17it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 384/1000 [00:00<00:00, 3834.33it/s][A[A
+
+  Permutations (word_stress):  77%|███████▋  | 768/1000 [00:00<00:00, 3836.49it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.38it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  40%|███▉      | 396/1000 [00:00<00:00, 3954.54it/s][A[A
+
+  Permutations (sentence_stress):  79%|███████▉  | 792/1000 [00:00<00:00, 3957.63it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.54it/s][A
+                                                       [ASRM dim encoding subjects:  69%|██████▉   | 31/45 [00:46<00:20,  1.50s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  32%|███▏      | 321/1000 [00:00<00:00, 3203.82it/s][A[A
+
+  Permutations (acoustic):  64%|██████▍   | 642/1000 [00:00<00:00, 3204.19it/s][A[A
+
+  Permutations (acoustic):  96%|█████████▋| 964/1000 [00:00<00:00, 3206.78it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.93it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  34%|███▎      | 335/1000 [00:00<00:00, 3342.88it/s][A[A
+
+  Permutations (segments):  67%|██████▋   | 670/1000 [00:00<00:00, 3344.58it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:00,  3.05it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  36%|███▋      | 364/1000 [00:00<00:00, 3633.37it/s][A[A
+
+  Permutations (intonation):  73%|███████▎  | 729/1000 [00:00<00:00, 3641.64it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.25it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  39%|███▊      | 386/1000 [00:00<00:00, 3855.87it/s][A[A
+
+  Permutations (word_stress):  78%|███████▊  | 776/1000 [00:00<00:00, 3875.94it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.45it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▉      | 388/1000 [00:00<00:00, 3879.04it/s][A[A
+
+  Permutations (sentence_stress):  78%|███████▊  | 782/1000 [00:00<00:00, 3914.58it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.59it/s][A
+                                                       [ASRM dim encoding subjects:  71%|███████   | 32/45 [00:48<00:19,  1.49s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███▏      | 313/1000 [00:00<00:00, 3120.28it/s][A[A
+
+  Permutations (acoustic):  63%|██████▎   | 626/1000 [00:00<00:00, 3125.18it/s][A[A
+
+  Permutations (acoustic):  94%|█████████▍| 939/1000 [00:00<00:00, 3125.15it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.84it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▏      | 324/1000 [00:00<00:00, 3238.27it/s][A[A
+
+  Permutations (segments):  65%|██████▍   | 648/1000 [00:00<00:00, 3216.17it/s][A[A
+
+  Permutations (segments):  97%|█████████▋| 972/1000 [00:00<00:00, 3226.37it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.95it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  35%|███▍      | 349/1000 [00:00<00:00, 3487.29it/s][A[A
+
+  Permutations (intonation):  71%|███████   | 709/1000 [00:00<00:00, 3551.24it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.15it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 381/1000 [00:00<00:00, 3800.59it/s][A[A
+
+  Permutations (word_stress):  76%|███████▌  | 762/1000 [00:00<00:00, 3801.73it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.36it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  38%|███▊      | 385/1000 [00:00<00:00, 3844.69it/s][A[A
+
+  Permutations (sentence_stress):  77%|███████▋  | 774/1000 [00:00<00:00, 3871.06it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.50it/s][A
+                                                       [ASRM dim encoding subjects:  73%|███████▎  | 33/45 [00:49<00:17,  1.49s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 309/1000 [00:00<00:00, 3083.82it/s][A[A
+
+  Permutations (acoustic):  62%|██████▎   | 625/1000 [00:00<00:00, 3127.04it/s][A[A
+
+  Permutations (acoustic):  94%|█████████▍| 942/1000 [00:00<00:00, 3144.10it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.86it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 326/1000 [00:00<00:00, 3258.72it/s][A[A
+
+  Permutations (segments):  65%|██████▌   | 653/1000 [00:00<00:00, 3261.44it/s][A[A
+
+  Permutations (segments):  99%|█████████▉| 991/1000 [00:00<00:00, 3311.48it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.99it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  36%|███▋      | 363/1000 [00:00<00:00, 3623.33it/s][A[A
+
+  Permutations (intonation):  73%|███████▎  | 726/1000 [00:00<00:00, 3626.76it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.21it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 385/1000 [00:00<00:00, 3848.43it/s][A[A
+
+  Permutations (word_stress):  77%|███████▋  | 771/1000 [00:00<00:00, 3852.01it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.41it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▉      | 388/1000 [00:00<00:00, 3870.84it/s][A[A
+
+  Permutations (sentence_stress):  78%|███████▊  | 782/1000 [00:00<00:00, 3907.22it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.56it/s][A
+                                                       [ASRM dim encoding subjects:  76%|███████▌  | 34/45 [00:51<00:16,  1.49s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  32%|███▏      | 318/1000 [00:00<00:00, 3172.11it/s][A[A
+
+  Permutations (acoustic):  64%|██████▍   | 638/1000 [00:00<00:00, 3184.76it/s][A[A
+
+  Permutations (acoustic):  96%|█████████▌| 958/1000 [00:00<00:00, 3190.19it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.89it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 331/1000 [00:00<00:00, 3301.24it/s][A[A
+
+  Permutations (segments):  66%|██████▋   | 665/1000 [00:00<00:00, 3323.69it/s][A[A
+
+  Permutations (segments): 100%|██████████| 1000/1000 [00:00<00:00, 3334.08it/s][A[A
+
+                                                                                [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:00,  3.02it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  36%|███▋      | 364/1000 [00:00<00:00, 3635.44it/s][A[A
+
+  Permutations (intonation):  73%|███████▎  | 728/1000 [00:00<00:00, 3626.78it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.23it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 380/1000 [00:00<00:00, 3795.45it/s][A[A
+
+  Permutations (word_stress):  76%|███████▌  | 762/1000 [00:00<00:00, 3809.34it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.41it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▊      | 387/1000 [00:00<00:00, 3854.09it/s][A[A
+
+  Permutations (sentence_stress):  77%|███████▋  | 773/1000 [00:00<00:00, 3839.94it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.54it/s][A
+                                                       [ASRM dim encoding subjects:  78%|███████▊  | 35/45 [00:52<00:14,  1.49s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 307/1000 [00:00<00:00, 3065.86it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 619/1000 [00:00<00:00, 3095.16it/s][A[A
+
+  Permutations (acoustic):  93%|█████████▎| 931/1000 [00:00<00:00, 3106.22it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.82it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▎      | 325/1000 [00:00<00:00, 3249.14it/s][A[A
+
+  Permutations (segments):  65%|██████▌   | 653/1000 [00:00<00:00, 3265.84it/s][A[A
+
+  Permutations (segments):  98%|█████████▊| 980/1000 [00:00<00:00, 3244.55it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.95it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  35%|███▌      | 353/1000 [00:00<00:00, 3526.10it/s][A[A
+
+  Permutations (intonation):  71%|███████   | 708/1000 [00:00<00:00, 3537.62it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.15it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 385/1000 [00:00<00:00, 3844.92it/s][A[A
+
+  Permutations (word_stress):  77%|███████▋  | 770/1000 [00:00<00:00, 3845.20it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.37it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▉      | 390/1000 [00:00<00:00, 3891.53it/s][A[A
+
+  Permutations (sentence_stress):  78%|███████▊  | 780/1000 [00:00<00:00, 3894.44it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.52it/s][A
+                                                       [ASRM dim encoding subjects:  80%|████████  | 36/45 [00:54<00:13,  1.49s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  32%|███▏      | 321/1000 [00:00<00:00, 3200.78it/s][A[A
+
+  Permutations (acoustic):  64%|██████▍   | 643/1000 [00:00<00:00, 3207.03it/s][A[A
+
+  Permutations (acoustic):  96%|█████████▋| 965/1000 [00:00<00:00, 3210.00it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.93it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  34%|███▎      | 336/1000 [00:00<00:00, 3359.20it/s][A[A
+
+  Permutations (segments):  67%|██████▋   | 673/1000 [00:00<00:00, 3362.10it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:00,  3.05it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  36%|███▋      | 364/1000 [00:00<00:00, 3639.05it/s][A[A
+
+  Permutations (intonation):  73%|███████▎  | 730/1000 [00:00<00:00, 3648.47it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.25it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  39%|███▊      | 387/1000 [00:00<00:00, 3860.75it/s][A[A
+
+  Permutations (word_stress):  77%|███████▋  | 774/1000 [00:00<00:00, 3862.26it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.44it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▉      | 394/1000 [00:00<00:00, 3930.23it/s][A[A
+
+  Permutations (sentence_stress):  79%|███████▉  | 788/1000 [00:00<00:00, 3901.37it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.58it/s][A
+                                                       [ASRM dim encoding subjects:  82%|████████▏ | 37/45 [00:55<00:11,  1.48s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  32%|███▏      | 319/1000 [00:00<00:00, 3180.76it/s][A[A
+
+  Permutations (acoustic):  64%|██████▍   | 638/1000 [00:00<00:00, 3176.11it/s][A[A
+
+  Permutations (acoustic):  96%|█████████▌| 956/1000 [00:00<00:00, 3159.97it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.88it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 327/1000 [00:00<00:00, 3260.56it/s][A[A
+
+  Permutations (segments):  66%|██████▌   | 655/1000 [00:00<00:00, 3271.59it/s][A[A
+
+  Permutations (segments):  98%|█████████▊| 983/1000 [00:00<00:00, 3267.20it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.99it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  35%|███▍      | 349/1000 [00:00<00:00, 3485.13it/s][A[A
+
+  Permutations (intonation):  70%|███████   | 701/1000 [00:00<00:00, 3503.14it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.16it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  37%|███▋      | 373/1000 [00:00<00:00, 3725.91it/s][A[A
+
+  Permutations (word_stress):  76%|███████▌  | 755/1000 [00:00<00:00, 3776.35it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.36it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▊      | 387/1000 [00:00<00:00, 3863.90it/s][A[A
+
+  Permutations (sentence_stress):  77%|███████▋  | 774/1000 [00:00<00:00, 3851.63it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.50it/s][A
+                                                       [ASRM dim encoding subjects:  84%|████████▍ | 38/45 [00:57<00:10,  1.49s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 309/1000 [00:00<00:00, 3085.86it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 620/1000 [00:00<00:00, 3099.78it/s][A[A
+
+  Permutations (acoustic):  93%|█████████▎| 930/1000 [00:00<00:00, 3095.19it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.81it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 329/1000 [00:00<00:00, 3280.73it/s][A[A
+
+  Permutations (segments):  66%|██████▌   | 661/1000 [00:00<00:00, 3300.24it/s][A[A
+
+  Permutations (segments):  99%|█████████▉| 992/1000 [00:00<00:00, 3281.14it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.96it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  36%|███▌      | 358/1000 [00:00<00:00, 3572.19it/s][A[A
+
+  Permutations (intonation):  72%|███████▏  | 723/1000 [00:00<00:00, 3615.47it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.19it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  39%|███▊      | 387/1000 [00:00<00:00, 3865.02it/s][A[A
+
+  Permutations (word_stress):  77%|███████▋  | 774/1000 [00:00<00:00, 3862.90it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.40it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  40%|███▉      | 395/1000 [00:00<00:00, 3942.59it/s][A[A
+
+  Permutations (sentence_stress):  79%|███████▉  | 790/1000 [00:00<00:00, 3928.91it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.56it/s][A
+                                                       [ASRM dim encoding subjects:  87%|████████▋ | 39/45 [00:58<00:08,  1.49s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  32%|███▏      | 319/1000 [00:00<00:00, 3181.48it/s][A[A
+
+  Permutations (acoustic):  64%|██████▍   | 639/1000 [00:00<00:00, 3191.53it/s][A[A
+
+  Permutations (acoustic):  96%|█████████▌| 960/1000 [00:00<00:00, 3196.25it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.92it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 334/1000 [00:00<00:00, 3338.25it/s][A[A
+
+  Permutations (segments):  67%|██████▋   | 670/1000 [00:00<00:00, 3347.94it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:00,  3.04it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  36%|███▌      | 357/1000 [00:00<00:00, 3566.82it/s][A[A
+
+  Permutations (intonation):  72%|███████▏  | 722/1000 [00:00<00:00, 3610.13it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.24it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  39%|███▊      | 386/1000 [00:00<00:00, 3851.45it/s][A[A
+
+  Permutations (word_stress):  77%|███████▋  | 772/1000 [00:00<00:00, 3823.40it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.42it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▊      | 387/1000 [00:00<00:00, 3859.94it/s][A[A
+
+  Permutations (sentence_stress):  78%|███████▊  | 775/1000 [00:00<00:00, 3870.60it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.54it/s][A
+                                                       [ASRM dim encoding subjects:  89%|████████▉ | 40/45 [01:00<00:07,  1.49s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 308/1000 [00:00<00:00, 3073.98it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 616/1000 [00:00<00:00, 3073.05it/s][A[A
+
+  Permutations (acoustic):  92%|█████████▎| 925/1000 [00:00<00:00, 3077.40it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.81it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▎      | 325/1000 [00:00<00:00, 3244.09it/s][A[A
+
+  Permutations (segments):  65%|██████▌   | 651/1000 [00:00<00:00, 3251.39it/s][A[A
+
+  Permutations (segments):  98%|█████████▊| 977/1000 [00:00<00:00, 3254.15it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.94it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  35%|███▌      | 354/1000 [00:00<00:00, 3539.51it/s][A[A
+
+  Permutations (intonation):  71%|███████▏  | 713/1000 [00:00<00:00, 3567.41it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.16it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 379/1000 [00:00<00:00, 3781.66it/s][A[A
+
+  Permutations (word_stress):  76%|███████▌  | 758/1000 [00:00<00:00, 3772.51it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.36it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▉      | 391/1000 [00:00<00:00, 3909.54it/s][A[A
+
+  Permutations (sentence_stress):  78%|███████▊  | 784/1000 [00:00<00:00, 3920.71it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.52it/s][A
+                                                       [ASRM dim encoding subjects:  91%|█████████ | 41/45 [01:01<00:05,  1.49s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███▏      | 313/1000 [00:00<00:00, 3124.07it/s][A[A
+
+  Permutations (acoustic):  63%|██████▎   | 631/1000 [00:00<00:00, 3152.28it/s][A[A
+
+  Permutations (acoustic):  95%|█████████▌| 953/1000 [00:00<00:00, 3180.25it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.88it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  34%|███▎      | 336/1000 [00:00<00:00, 3359.47it/s][A[A
+
+  Permutations (segments):  67%|██████▋   | 672/1000 [00:00<00:00, 3353.46it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:00,  3.03it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  36%|███▋      | 363/1000 [00:00<00:00, 3628.84it/s][A[A
+
+  Permutations (intonation):  73%|███████▎  | 727/1000 [00:00<00:00, 3634.25it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.24it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  39%|███▊      | 387/1000 [00:00<00:00, 3865.06it/s][A[A
+
+  Permutations (word_stress):  77%|███████▋  | 774/1000 [00:00<00:00, 3865.71it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.44it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  40%|███▉      | 395/1000 [00:00<00:00, 3945.40it/s][A[A
+
+  Permutations (sentence_stress):  79%|███████▉  | 790/1000 [00:00<00:00, 3947.96it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.59it/s][A
+                                                       [ASRM dim encoding subjects:  93%|█████████▎| 42/45 [01:03<00:04,  1.48s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  32%|███▏      | 320/1000 [00:00<00:00, 3190.34it/s][A[A
+
+  Permutations (acoustic):  64%|██████▍   | 642/1000 [00:00<00:00, 3203.25it/s][A[A
+
+  Permutations (acoustic):  96%|█████████▋| 964/1000 [00:00<00:00, 3208.11it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.91it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  33%|███▎      | 331/1000 [00:00<00:00, 3302.31it/s][A[A
+
+  Permutations (segments):  66%|██████▌   | 662/1000 [00:00<00:00, 3289.94it/s][A[A
+
+  Permutations (segments):  99%|█████████▉| 991/1000 [00:00<00:00, 3285.86it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:00,  3.01it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  36%|███▌      | 356/1000 [00:00<00:00, 3557.32it/s][A[A
+
+  Permutations (intonation):  72%|███████▏  | 720/1000 [00:00<00:00, 3602.53it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.21it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  37%|███▋      | 374/1000 [00:00<00:00, 3732.61it/s][A[A
+
+  Permutations (word_stress):  75%|███████▌  | 750/1000 [00:00<00:00, 3743.92it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.38it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  38%|███▊      | 385/1000 [00:00<00:00, 3847.66it/s][A[A
+
+  Permutations (sentence_stress):  78%|███████▊  | 778/1000 [00:00<00:00, 3890.37it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.53it/s][A
+                                                       [ASRM dim encoding subjects:  96%|█████████▌| 43/45 [01:04<00:02,  1.49s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  31%|███       | 306/1000 [00:00<00:00, 3050.20it/s][A[A
+
+  Permutations (acoustic):  62%|██████▏   | 620/1000 [00:00<00:00, 3098.28it/s][A[A
+
+  Permutations (acoustic):  93%|█████████▎| 934/1000 [00:00<00:00, 3115.85it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.84it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  32%|███▏      | 324/1000 [00:00<00:00, 3232.17it/s][A[A
+
+  Permutations (segments):  65%|██████▌   | 652/1000 [00:00<00:00, 3257.98it/s][A[A
+
+  Permutations (segments):  98%|█████████▊| 982/1000 [00:00<00:00, 3276.19it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:01,  2.96it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  36%|███▌      | 360/1000 [00:00<00:00, 3597.46it/s][A[A
+
+  Permutations (intonation):  72%|███████▏  | 723/1000 [00:00<00:00, 3614.59it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.19it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 382/1000 [00:00<00:00, 3818.11it/s][A[A
+
+  Permutations (word_stress):  77%|███████▋  | 771/1000 [00:00<00:00, 3858.12it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.40it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▉      | 390/1000 [00:00<00:00, 3898.87it/s][A[A
+
+  Permutations (sentence_stress):  78%|███████▊  | 785/1000 [00:00<00:00, 3925.52it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.55it/s][A
+                                                       [ASRM dim encoding subjects:  98%|█████████▊| 44/45 [01:06<00:01,  1.49s/it]
+  Groups:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+  Permutations (acoustic):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (acoustic):  32%|███▏      | 315/1000 [00:00<00:00, 3146.24it/s][A[A
+
+  Permutations (acoustic):  63%|██████▎   | 632/1000 [00:00<00:00, 3160.08it/s][A[A
+
+  Permutations (acoustic):  95%|█████████▌| 954/1000 [00:00<00:00, 3183.53it/s][A[A
+
+                                                                               [A[A
+  Groups:  20%|██        | 1/5 [00:00<00:01,  2.91it/s][A
+
+  Permutations (segments):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (segments):  34%|███▎      | 336/1000 [00:00<00:00, 3351.80it/s][A[A
+
+  Permutations (segments):  67%|██████▋   | 673/1000 [00:00<00:00, 3356.85it/s][A[A
+
+                                                                               [A[A
+  Groups:  40%|████      | 2/5 [00:00<00:00,  3.04it/s][A
+
+  Permutations (intonation):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (intonation):  36%|███▌      | 359/1000 [00:00<00:00, 3586.49it/s][A[A
+
+  Permutations (intonation):  72%|███████▏  | 719/1000 [00:00<00:00, 3593.47it/s][A[A
+
+                                                                                 [A[A
+  Groups:  60%|██████    | 3/5 [00:00<00:00,  3.23it/s][A
+
+  Permutations (word_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (word_stress):  38%|███▊      | 383/1000 [00:00<00:00, 3826.97it/s][A[A
+
+  Permutations (word_stress):  77%|███████▋  | 770/1000 [00:00<00:00, 3846.73it/s][A[A
+
+                                                                                  [A[A
+  Groups:  80%|████████  | 4/5 [00:01<00:00,  3.42it/s][A
+
+  Permutations (sentence_stress):   0%|          | 0/1000 [00:00<?, ?it/s][A[A
+
+  Permutations (sentence_stress):  39%|███▊      | 386/1000 [00:00<00:00, 3856.23it/s][A[A
+
+  Permutations (sentence_stress):  77%|███████▋  | 774/1000 [00:00<00:00, 3869.11it/s][A[A
+
+                                                                                      [A[A
+  Groups: 100%|██████████| 5/5 [00:01<00:00,  3.55it/s][A
+                                                       [ASRM dim encoding subjects: 100%|██████████| 45/45 [01:07<00:00,  1.48s/it]SRM dim encoding subjects: 100%|██████████| 45/45 [01:07<00:00,  1.51s/it]
+
+SRM dimension characterization (k=30):
+Dim  0  best=intonation (R=0.005)  significant: none
+Dim  1  best=sentence_stress (R=0.049)  significant: ['sentence_stress']
+Dim  2  best=intonation (R=0.083)  significant: ['acoustic', 'intonation', 'word_stress', 'sentence_stress']
+Dim  3  best=word_stress (R=0.017)  significant: none
+Dim  4  best=acoustic (R=0.027)  significant: ['acoustic']
+Dim  5  best=sentence_stress (R=0.034)  significant: none
+Dim  6  best=word_stress (R=0.112)  significant: ['intonation', 'word_stress', 'sentence_stress']
+Dim  7  best=acoustic (R=0.041)  significant: ['acoustic']
+Dim  8  best=acoustic (R=0.056)  significant: ['acoustic']
+Dim  9  best=word_stress (R=0.047)  significant: ['acoustic', 'word_stress']
+Dim 10  best=sentence_stress (R=0.010)  significant: none
+Dim 11  best=acoustic (R=0.061)  significant: ['acoustic']
+Dim 12  best=segments (R=0.007)  significant: none
+Dim 13  best=word_stress (R=0.042)  significant: ['word_stress']
+Dim 14  best=acoustic (R=0.042)  significant: ['acoustic', 'word_stress']
+Dim 15  best=sentence_stress (R=0.092)  significant: ['intonation', 'word_stress', 'sentence_stress']
+Dim 16  best=word_stress (R=0.147)  significant: ['acoustic', 'intonation', 'word_stress', 'sentence_stress']
+Dim 17  best=intonation (R=0.020)  significant: none
+Dim 18  best=word_stress (R=0.054)  significant: ['word_stress']
+Dim 19  best=word_stress (R=0.031)  significant: ['word_stress']
+Dim 20  best=intonation (R=0.018)  significant: none
+Dim 21  best=word_stress (R=0.062)  significant: ['intonation', 'word_stress', 'sentence_stress']
+Dim 22  best=word_stress (R=0.108)  significant: ['acoustic', 'intonation', 'word_stress']
+Dim 23  best=sentence_stress (R=0.009)  significant: none
+Dim 24  best=word_stress (R=0.068)  significant: ['intonation', 'word_stress', 'sentence_stress']
+Dim 25  best=sentence_stress (R=0.042)  significant: ['word_stress', 'sentence_stress']
+Dim 26  best=word_stress (R=0.043)  significant: ['acoustic', 'word_stress']
+Dim 27  best=acoustic (R=0.065)  significant: ['acoustic']
+Dim 28  best=acoustic (R=0.034)  significant: ['acoustic']
+Dim 29  best=sentence_stress (R=0.070)  significant: ['acoustic', 'word_stress', 'sentence_stress']
+
+SRM encoding task complete. Results saved in ./results/srm_encoding
+=== srm_encoding neuro_analysis complete ===

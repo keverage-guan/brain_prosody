@@ -1,0 +1,279 @@
+=== [forgot] sentence stress ===
+Using device: cpu
+Loading align.json…
+Loading transcript…
+Segmenting sentences…
+  133 sentences matched.
+Loading audio…
+Loading WhiStress model…
+loading model from: /scratch/network/kg8941/brain_prosody/featurize/WhiStress/whistress/weights
+  Sentence    0/132  [0.8–15.4s]  This is a story that I wrote called The Man who Forgot Ray B
+    → pairs type=list, count=28
+  Sentence    1/132  [17.3–18.5s]  It begins like this.
+    → pairs type=list, count=4
+  Sentence    2/132  [21.3–24.7s]  I am forgetting things, which scares me.
+    → pairs type=list, count=7
+  Sentence    3/132  [26.3–29.6s]  I am losing words although I'm not losing concepts.
+    → pairs type=list, count=9
+  Sentence    4/132  [30.2–32.6s]  I hope that I'm not losing concepts.
+    → pairs type=list, count=7
+  Sentence    5/132  [33.3–35.8s]  If I am losing concepts I am not aware of it.
+    → pairs type=list, count=11
+  Sentence    6/132  [35.8–37.8s]  If I am losing concepts, how would I know?
+    → pairs type=list, count=9
+  Sentence    7/132  [39.1–42.3s]  Which is funny because my memory was always so good.
+    → pairs type=list, count=10
+  Sentence    8/132  [43.3–44.3s]  Everything was in there.
+    → pairs type=list, count=4
+  Sentence    9/132  [44.7–50.0s]  Sometimes, my memory was so good that I even thought that I 
+    → pairs type=list, count=19
+  Sentence   10/132  [50.9–51.9s]  Remembering forward.
+    → pairs type=list, count=2
+  Sentence   11/132  [53.7–55.9s]  I don't think there's a word for that, is there?
+    → pairs type=list, count=10
+  Sentence   12/132  [56.5–58.3s]  Remembering things that haven't happened yet?
+    → pairs type=list, count=6
+  Sentence   13/132  [59.1–67.1s]  I don't have that feeling I get when I go looking in my head
+    → pairs type=list, count=32
+  Sentence   14/132  [69.0–72.8s]  When I was a young man, I lived in a big shared house.
+    → pairs type=list, count=13
+  Sentence   15/132  [73.8–75.0s]  I was a student then.
+    → pairs type=list, count=5
+  Sentence   16/132  [75.8–85.2s]  We had our own shelves in the kitchen neatly marked with our
+    → pairs type=list, count=30
+  Sentence   17/132  [86.2–90.1s]  I was always punctilious about using only my own provisions.
+    → pairs type=list, count=10
+  Sentence   18/132  [90.6–96.7s]  Others were not so- Oh there, I lost a word.
+    → pairs type=list, count=10
+  Sentence   19/132  [97.8–101.2s]  One that would mean "careful to obey the rules".
+    → pairs type=list, count=9
+  Sentence   20/132  [102.0–105.7s]  The other people in the house were not so.
+    → pairs type=list, count=9
+  Sentence   21/132  [106.6–109.7s]  I would go to the fridge, but my eggs would have vanished.
+    → pairs type=list, count=12
+  Sentence   22/132  [111.8–114.2s]  I'm thinking of a sky filled with spaceships.
+    → pairs type=list, count=8
+  Sentence   23/132  [114.5–120.3s]  So many of them, that they seem like a plague of locusts sil
+    → pairs type=list, count=20
+  Sentence   24/132  [121.5–123.9s]  Things would go missing from my room back then as well.
+    → pairs type=list, count=11
+  Sentence   25/132  [124.8–125.5s]  Boots.
+    → pairs type=list, count=1
+  Sentence   26/132  [126.4–138.8s]  I remember my boots going, or being gone, I should say, as I
+    → pairs type=list, count=29
+  Sentence   27/132  [140.2–141.9s]  Somebody went them.
+    → pairs type=list, count=3
+  Sentence   28/132  [147.3–148.8s]  Just like my big dictionary.
+    → pairs type=list, count=5
+  Sentence   29/132  [149.7–151.8s]  Same house, same time period.
+    → pairs type=list, count=5
+  Sentence   30/132  [152.0–154.5s]  I went to the small bookshelf beside my bed.
+    → pairs type=list, count=9
+  Sentence   31/132  [154.6–155.8s]  Everything was by my bed.
+    → pairs type=list, count=5
+  Sentence   32/132  [155.8–159.9s]  It was my room, but it was not much larger than a cupboard w
+    → pairs type=list, count=18
+  Sentence   33/132  [160.7–168.1s]  I went to the shelf and the dictionary was gone, just a dict
+    → pairs type=list, count=24
+  Sentence   34/132  [169.8–172.1s]  All the words in the book they came in were gone.
+    → pairs type=list, count=11
+  Sentence   35/132  [173.1–182.2s]  Over the next month, they also took my radio, a can of shavi
+    → pairs type=list, count=27
+  Sentence   36/132  [183.9–187.8s]  And I discovered during a power cut, my candles.
+    → pairs type=list, count=9
+  Sentence   37/132  [189.7–193.6s]  Now, I'm thinking of a boy with new tennis shoes who believe
+    → pairs type=list, count=16
+  Sentence   38/132  [194.3–195.7s]  No, that's not giving it to me.
+    → pairs type=list, count=7
+  Sentence   39/132  [196.4–198.3s]  A dry town in which it rained forever.
+    → pairs type=list, count=8
+  Sentence   40/132  [199.1–202.1s]  A road through the desert on which good people see a mirage.
+    → pairs type=list, count=12
+  Sentence   41/132  [202.7–204.6s]  A dinosaur that is a movie producer.
+    → pairs type=list, count=7
+  Sentence   42/132  [205.2–207.9s]  The mirage was the Pleasure Dome of Kublai Khan.
+    → pairs type=list, count=9
+  Sentence   43/132  [208.9–209.2s]  No.
+    → pairs type=list, count=1
+  Sentence   44/132  [210.9–216.9s]  Sometimes, when the words go away, I can find them by creepi
+    → pairs type=list, count=18
+  Sentence   45/132  [217.2–224.3s]  See, I go and look for a word, I am discussing the inhabitan
+    → pairs type=list, count=28
+  Sentence   46/132  [224.7–229.1s]  I might also realize that the missing word occurs in a sente
+    → pairs type=list, count=15
+  Sentence   47/132  [229.6–232.5s]  The Chronicles.
+    → pairs type=list, count=2
+  Sentence   48/132  [233.6–234.4s]  My favorite.
+    → pairs type=list, count=2
+  Sentence   49/132  [235.3–238.2s]  If that does not give it to me, I circle the idea.
+    → pairs type=list, count=12
+  Sentence   50/132  [238.2–251.6s]  Little green men, I think, or tall, dark-skinned, gentle, da
+    → pairs type=list, count=37
+  Sentence   51/132  [253.3–255.3s]  I left that house when my radio went.
+    → pairs type=list, count=8
+  Sentence   52/132  [255.8–267.1s]  It was too wearing the slow disappearance of the things I ha
+    → pairs type=list, count=28
+  Sentence   53/132  [269.4–275.7s]  When I was 12, I was told a story by an old man that I've ne
+    → pairs type=list, count=17
+  Sentence   54/132  [277.6–296.0s]  A poor man found himself in a forest as night fell and he ha
+    → pairs type=list, count=50
+  Sentence   55/132  [297.0–297.8s]  You are God.
+    → pairs type=list, count=3
+  Sentence   56/132  [299.2–300.7s]  So this is what I'm going to do.
+    → pairs type=list, count=8
+  Sentence   57/132  [301.6–305.4s]  I'm gonna say the alphabet and I will let you put the words 
+    → pairs type=list, count=14
+  Sentence   58/132  [309.1–311.6s]  There are things missing from my mind and it scares me.
+    → pairs type=list, count=11
+  Sentence   59/132  [312.7–313.4s]  Icarus.
+    → pairs type=list, count=1
+  Sentence   60/132  [313.8–315.5s]  It's not as if I forgotten all names.
+    → pairs type=list, count=8
+  Sentence   61/132  [315.5–316.6s]  I remember Icarus.
+    → pairs type=list, count=3
+  Sentence   62/132  [316.6–318.1s]  He flew too close to the Sun.
+    → pairs type=list, count=7
+  Sentence   63/132  [318.3–324.1s]  In the stories, though, it's worth it, always worth it to ha
+    → pairs type=list, count=25
+  Sentence   64/132  [324.3–333.3s]  Better to have flamed in the darkness, to have inspired othe
+    → pairs type=list, count=32
+  Sentence   65/132  [336.8–338.2s]  I have lost people, though.
+    → pairs type=list, count=5
+  Sentence   66/132  [339.4–340.9s]  It's strange when it happens.
+    → pairs type=list, count=5
+  Sentence   67/132  [341.4–362.4s]  I don't actually lose them not in the way one loses one's pa
+    → pairs type=list, count=72
+  Sentence   68/132  [364.0–375.7s]  I sometimes imagine I would like my ashes to be scattered in
+    → pairs type=list, count=38
+  Sentence   69/132  [377.3–381.7s]  I would like my ashes scattered in a library or possibly a f
+    → pairs type=list, count=13
+  Sentence   70/132  [382.1–390.4s]  A 1930s funfair where you ride the black… the black… the… I'
+    → pairs type=list, count=15
+  Sentence   71/132  [391.2–391.9s]  Carousel.
+    → pairs type=list, count=1
+  Sentence   72/132  [392.5–393.3s]  Roller coaster?
+    → pairs type=list, count=2
+  Sentence   73/132  [393.7–396.2s]  The thing you ride and you become young again.
+    → pairs type=list, count=9
+  Sentence   74/132  [396.2–397.5s]  The ferris wheel, yes.
+    → pairs type=list, count=4
+  Sentence   75/132  [398.1–406.0s]  There is another carnival that comes to town as well, bringi
+    → pairs type=list, count=19
+  Sentence   76/132  [407.2–412.2s]  I remember Shakespeare and I remember his name and who he wa
+    → pairs type=list, count=16
+  Sentence   77/132  [413.2–414.6s]  He's safe for now.
+    → pairs type=list, count=4
+  Sentence   78/132  [415.7–418.0s]  Perhaps there are people who forget Shakespeare.
+    → pairs type=list, count=7
+  Sentence   79/132  [418.6–422.9s]  They would have to talk about the man who wrote "to be or no
+    → pairs type=list, count=16
+  Sentence   80/132  [424.1–433.5s]  No, not the film starring Jack Benny whose real name was Ben
+    → pairs type=list, count=25
+  Sentence   81/132  [434.2–444.2s]  Waukegan, Illinois was later immortalized as Green Town, Ill
+    → pairs type=list, count=30
+  Sentence   82/132  [444.5–447.1s]  I mean, of course, the man I'm thinking of.
+    → pairs type=list, count=9
+  Sentence   83/132  [448.8–451.2s]  I can see him in my head when I close my eyes.
+    → pairs type=list, count=12
+  Sentence   84/132  [452.6–455.3s]  I used to look at his photographs on the back of the books.
+    → pairs type=list, count=13
+  Sentence   85/132  [455.8–460.0s]  He looked mild, and he looked wise, and he looked kind.
+    → pairs type=list, count=11
+  Sentence   86/132  [461.1–486.2s]  He wrote a story about Poe to stop Poe being forgotten, abou
+    → pairs type=list, count=92
+  Sentence   87/132  [488.2–500.2s]  Poe, I know Poe, and Montresor, and Benjamin Kubelsky, and h
+    → pairs type=list, count=28
+  Sentence   88/132  [501.0–502.5s]  All these names in my head.
+    → pairs type=list, count=6
+  Sentence   89/132  [504.4–518.3s]  I was 12, I'd read the books, I'd seen the film, and the bur
+    → pairs type=list, count=45
+  Sentence   90/132  [518.6–520.0s]  We will commit them to memory.
+    → pairs type=list, count=6
+  Sentence   91/132  [520.0–520.9s]  We will become them.
+    → pairs type=list, count=4
+  Sentence   92/132  [520.9–522.2s]  We become authors.
+    → pairs type=list, count=3
+  Sentence   93/132  [522.2–524.6s]  We become their books.
+    → pairs type=list, count=4
+  Sentence   94/132  [526.5–527.2s]  I'm sorry.
+    → pairs type=list, count=2
+  Sentence   95/132  [527.7–537.1s]  I lost something there, like a path I was walking that dead 
+    → pairs type=list, count=35
+  Sentence   96/132  [538.9–540.3s]  You must learn a Shakespeare play.
+    → pairs type=list, count=6
+  Sentence   97/132  [541.1–543.3s]  I will think of you as Titus Andronicus.
+    → pairs type=list, count=8
+  Sentence   98/132  [544.0–561.1s]  Or you my friend you could learn an Agatha Christie novel, y
+    → pairs type=list, count=62
+  Sentence   99/132  [562.2–585.9s]  You can tell me, and the people who would burn the words, th
+    → pairs type=list, count=93
+  Sentence  100/132  [587.9–589.0s]  I learned your books.
+    → pairs type=list, count=4
+  Sentence  101/132  [589.7–595.3s]  Burn them into my mind in case the firemen came to town, but
+    → pairs type=list, count=18
+  Sentence  102/132  [596.0–603.7s]  I wait for it to return to me just as I waited for my dictio
+    → pairs type=list, count=30
+  Sentence  103/132  [604.9–611.3s]  All I have left is the space in my mind where you used to be
+    → pairs type=list, count=23
+  Sentence  104/132  [613.0–621.3s]  I was talking to a friend and I said, "Are these stories fam
+    → pairs type=list, count=23
+  Sentence  105/132  [621.5–625.0s]  The ones about the monsters coming home to the house with th
+    → pairs type=list, count=16
+  Sentence  106/132  [625.3–632.8s]  The ones about the lightning salesman and the wicked carniva
+    → pairs type=list, count=25
+  Sentence  107/132  [633.8–641.5s]  I told him all the words and he said he hadn't heard of them
+    → pairs type=list, count=21
+  Sentence  108/132  [643.0–651.8s]  I worry I was keeping them alive like the people in the snow
+    → pairs type=list, count=33
+  Sentence  109/132  [655.1–656.5s]  I think it's God's fault.
+    → pairs type=list, count=5
+  Sentence  110/132  [658.1–661.1s]  I mean he can't be expected to remember everything.
+    → pairs type=list, count=9
+  Sentence  111/132  [661.9–662.8s]  God can't.
+    → pairs type=list, count=2
+  Sentence  112/132  [664.2–664.9s]  Busy chap.
+    → pairs type=list, count=2
+  Sentence  113/132  [667.2–694.9s]  So perhaps he delegates things sometimes, just goes, "You, I
+    → pairs type=list, count=73
+  Sentence  114/132  [696.4–697.4s]  No more Jack Benny.
+    → pairs type=list, count=4
+  Sentence  115/132  [697.8–702.5s]  No more Waukegan, just a hole in your mind where a person or
+    → pairs type=list, count=18
+  Sentence  116/132  [704.3–704.9s]  I don't know.
+    → pairs type=list, count=3
+  Sentence  117/132  [706.6–707.7s]  I don't know where to look.
+    → pairs type=list, count=6
+  Sentence  118/132  [708.6–711.8s]  Have I lost an author just as once I lost a dictionary?
+    → pairs type=list, count=12
+  Sentence  119/132  [712.5–724.4s]  Or worse, did God give me this one small task and now I have
+    → pairs type=list, count=41
+  Sentence  120/132  [726.0–726.8s]  My dreams.
+    → pairs type=list, count=2
+  Sentence  121/132  [727.9–734.7s]  I do not know your dreams Perhaps you do not dream of a belt
+    → pairs type=list, count=23
+  Sentence  122/132  [735.6–741.9s]  Perhaps you do not know that Mars is heaven where our belove
+    → pairs type=list, count=24
+  Sentence  123/132  [742.4–745.8s]  You do not dream of a man arrested for the crime of being a 
+    → pairs type=list, count=15
+  Sentence  124/132  [747.7–748.9s]  I dream these things.
+    → pairs type=list, count=4
+  Sentence  125/132  [750.6–757.8s]  If he existed, then I'd lost him, lost his name, lost his bo
+    → pairs type=list, count=19
+  Sentence  126/132  [759.2–760.5s]  Lost the stories.
+    → pairs type=list, count=3
+  Sentence  127/132  [762.0–764.9s]  And I fear that I'm going mad for I cannot just be growing o
+    → pairs type=list, count=14
+  Sentence  128/132  [766.6–782.4s]  If I have failed in this one task, oh God, then only let me 
+    → pairs type=list, count=36
+  Sentence  129/132  [783.4–785.2s]  All of them will remember him.
+    → pairs type=list, count=6
+  Sentence  130/132  [785.6–798.9s]  His name will once more become synonymous with small America
+    → pairs type=list, count=35
+  Sentence  131/132  [800.8–806.3s]  I'm willing to pay that price if the empty space in the book
+    → pairs type=list, count=20
+  Sentence  132/132  [807.3–824.8s]  Before I go, dear God hear my prayer: A B C D E F G.
+    → pairs type=list, count=15
+
+Saved 2134 tokens → outputs/forgot/forgot_sentence_stress.json
+Stressed (364):   Man Ray wrote words not hope am am Everything in thought forward. feeling word taken big shared house. student own
+Unstressed (1770): This is a story that I wrote called The who Forgot Bradbury, and I it as a birthday present for

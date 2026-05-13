@@ -1,0 +1,150 @@
+=== tone_decoding neuro_analysis starting ===
+Loading data for 45 subjects...
+Denoising brain data via SRM reconstruction (k=30)...
+  Denoising complete. Downstream tasks run in voxel space on reconstructed data.
+Loading tone labels...
+  Tones: ['tone_H-L%', 'tone_HL-', 'tone_L-H%', 'tone_L-L%', 'tone_LH-', 'tone_LL-']
+  Train TRs: 1357  |  Test TRs: 358
+Fitting SRM (k=30) on CV stories for projection...
+  SRM space — X_train: (1357, 30)  X_test: (358, 30)
+Residualizing acoustic features from brain data...
+
+Running tone decoding (6 tones)...
+Tone decoding:   0%|          | 0/6 [00:00<?, ?it/s]/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1780: FutureWarning: The default value for l1_ratios will change from None to (0.0,) in version 1.10. From version 1.10 onwards, only array-like with values in [0, 1] will be allowed, None will be forbidden. To avoid this warning, explicitly set a value, e.g. l1_ratios=(0,).
+  warnings.warn(
+/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1823: FutureWarning: The fitted attributes of LogisticRegressionCV will be simplified in scikit-learn 1.10 to remove redundancy. Set`use_legacy_attributes=False` to enable the new behavior now, or set it to `True` to silence this warning during the transition period while keeping the deprecated behavior for the time being. The default value of use_legacy_attributes will change from True to False in scikit-learn 1.10. See the docstring of LogisticRegressionCV for more details.
+  warnings.warn(
+
+  Permutations (tone_H-L%):   0%|          | 0/1000 [00:00<?, ?it/s][A
+  Permutations (tone_H-L%):   6%|▋         | 63/1000 [00:00<00:01, 626.15it/s][A
+  Permutations (tone_H-L%):  13%|█▎        | 128/1000 [00:00<00:01, 636.59it/s][A
+  Permutations (tone_H-L%):  19%|█▉        | 193/1000 [00:00<00:01, 639.50it/s][A
+  Permutations (tone_H-L%):  26%|██▌       | 258/1000 [00:00<00:01, 641.99it/s][A
+  Permutations (tone_H-L%):  32%|███▏      | 323/1000 [00:00<00:01, 644.47it/s][A
+  Permutations (tone_H-L%):  39%|███▉      | 388/1000 [00:00<00:00, 643.64it/s][A
+  Permutations (tone_H-L%):  45%|████▌     | 453/1000 [00:00<00:00, 636.42it/s][A
+  Permutations (tone_H-L%):  52%|█████▏    | 518/1000 [00:00<00:00, 638.03it/s][A
+  Permutations (tone_H-L%):  58%|█████▊    | 583/1000 [00:00<00:00, 640.80it/s][A
+  Permutations (tone_H-L%):  65%|██████▍   | 648/1000 [00:01<00:00, 641.35it/s][A
+  Permutations (tone_H-L%):  71%|███████▏  | 713/1000 [00:01<00:00, 641.70it/s][A
+  Permutations (tone_H-L%):  78%|███████▊  | 778/1000 [00:01<00:00, 642.81it/s][A
+  Permutations (tone_H-L%):  84%|████████▍ | 843/1000 [00:01<00:00, 642.08it/s][A
+  Permutations (tone_H-L%):  91%|█████████ | 908/1000 [00:01<00:00, 641.48it/s][A
+  Permutations (tone_H-L%):  97%|█████████▋| 973/1000 [00:01<00:00, 640.59it/s][A
+                                                                               [ATone decoding:  17%|█▋        | 1/6 [00:03<00:16,  3.40s/it]/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1780: FutureWarning: The default value for l1_ratios will change from None to (0.0,) in version 1.10. From version 1.10 onwards, only array-like with values in [0, 1] will be allowed, None will be forbidden. To avoid this warning, explicitly set a value, e.g. l1_ratios=(0,).
+  warnings.warn(
+/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1823: FutureWarning: The fitted attributes of LogisticRegressionCV will be simplified in scikit-learn 1.10 to remove redundancy. Set`use_legacy_attributes=False` to enable the new behavior now, or set it to `True` to silence this warning during the transition period while keeping the deprecated behavior for the time being. The default value of use_legacy_attributes will change from True to False in scikit-learn 1.10. See the docstring of LogisticRegressionCV for more details.
+  warnings.warn(
+
+  Permutations (tone_HL-):   0%|          | 0/1000 [00:00<?, ?it/s][A
+  Permutations (tone_HL-):   6%|▌         | 61/1000 [00:00<00:01, 608.69it/s][A
+  Permutations (tone_HL-):  12%|█▏        | 124/1000 [00:00<00:01, 617.50it/s][A
+  Permutations (tone_HL-):  19%|█▊        | 186/1000 [00:00<00:01, 617.49it/s][A
+  Permutations (tone_HL-):  25%|██▍       | 249/1000 [00:00<00:01, 621.54it/s][A
+  Permutations (tone_HL-):  31%|███▏      | 314/1000 [00:00<00:01, 629.45it/s][A
+  Permutations (tone_HL-):  38%|███▊      | 379/1000 [00:00<00:00, 634.14it/s][A
+  Permutations (tone_HL-):  44%|████▍     | 444/1000 [00:00<00:00, 637.75it/s][A
+  Permutations (tone_HL-):  51%|█████     | 509/1000 [00:00<00:00, 640.41it/s][A
+  Permutations (tone_HL-):  57%|█████▋    | 574/1000 [00:00<00:00, 635.98it/s][A
+  Permutations (tone_HL-):  64%|██████▍   | 639/1000 [00:01<00:00, 637.70it/s][A
+  Permutations (tone_HL-):  70%|███████   | 704/1000 [00:01<00:00, 640.68it/s][A
+  Permutations (tone_HL-):  77%|███████▋  | 769/1000 [00:01<00:00, 642.81it/s][A
+  Permutations (tone_HL-):  83%|████████▎ | 834/1000 [00:01<00:00, 643.10it/s][A
+  Permutations (tone_HL-):  90%|████████▉ | 899/1000 [00:01<00:00, 643.03it/s][A
+  Permutations (tone_HL-):  96%|█████████▋| 964/1000 [00:01<00:00, 644.71it/s][A
+                                                                              [ATone decoding:  33%|███▎      | 2/6 [00:06<00:11,  2.99s/it]/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1780: FutureWarning: The default value for l1_ratios will change from None to (0.0,) in version 1.10. From version 1.10 onwards, only array-like with values in [0, 1] will be allowed, None will be forbidden. To avoid this warning, explicitly set a value, e.g. l1_ratios=(0,).
+  warnings.warn(
+/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1823: FutureWarning: The fitted attributes of LogisticRegressionCV will be simplified in scikit-learn 1.10 to remove redundancy. Set`use_legacy_attributes=False` to enable the new behavior now, or set it to `True` to silence this warning during the transition period while keeping the deprecated behavior for the time being. The default value of use_legacy_attributes will change from True to False in scikit-learn 1.10. See the docstring of LogisticRegressionCV for more details.
+  warnings.warn(
+
+  Permutations (tone_L-H%):   0%|          | 0/1000 [00:00<?, ?it/s][A
+  Permutations (tone_L-H%):   6%|▋         | 64/1000 [00:00<00:01, 638.02it/s][A
+  Permutations (tone_L-H%):  13%|█▎        | 129/1000 [00:00<00:01, 641.30it/s][A
+  Permutations (tone_L-H%):  19%|█▉        | 194/1000 [00:00<00:01, 640.49it/s][A
+  Permutations (tone_L-H%):  26%|██▌       | 259/1000 [00:00<00:01, 639.33it/s][A
+  Permutations (tone_L-H%):  32%|███▏      | 324/1000 [00:00<00:01, 640.14it/s][A
+  Permutations (tone_L-H%):  39%|███▉      | 389/1000 [00:00<00:00, 641.55it/s][A
+  Permutations (tone_L-H%):  45%|████▌     | 454/1000 [00:00<00:00, 641.21it/s][A
+  Permutations (tone_L-H%):  52%|█████▏    | 519/1000 [00:00<00:00, 639.30it/s][A
+  Permutations (tone_L-H%):  58%|█████▊    | 583/1000 [00:00<00:00, 638.06it/s][A
+  Permutations (tone_L-H%):  65%|██████▍   | 647/1000 [00:01<00:00, 637.80it/s][A
+  Permutations (tone_L-H%):  71%|███████   | 711/1000 [00:01<00:00, 636.86it/s][A
+  Permutations (tone_L-H%):  78%|███████▊  | 775/1000 [00:01<00:00, 636.54it/s][A
+  Permutations (tone_L-H%):  84%|████████▍ | 839/1000 [00:01<00:00, 636.60it/s][A
+  Permutations (tone_L-H%):  90%|█████████ | 903/1000 [00:01<00:00, 636.28it/s][A
+  Permutations (tone_L-H%):  97%|█████████▋| 967/1000 [00:01<00:00, 636.76it/s][A
+                                                                               [ATone decoding:  50%|█████     | 3/6 [00:07<00:07,  2.36s/it]/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1780: FutureWarning: The default value for l1_ratios will change from None to (0.0,) in version 1.10. From version 1.10 onwards, only array-like with values in [0, 1] will be allowed, None will be forbidden. To avoid this warning, explicitly set a value, e.g. l1_ratios=(0,).
+  warnings.warn(
+/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1823: FutureWarning: The fitted attributes of LogisticRegressionCV will be simplified in scikit-learn 1.10 to remove redundancy. Set`use_legacy_attributes=False` to enable the new behavior now, or set it to `True` to silence this warning during the transition period while keeping the deprecated behavior for the time being. The default value of use_legacy_attributes will change from True to False in scikit-learn 1.10. See the docstring of LogisticRegressionCV for more details.
+  warnings.warn(
+
+  Permutations (tone_L-L%):   0%|          | 0/1000 [00:00<?, ?it/s][A
+  Permutations (tone_L-L%):   6%|▋         | 65/1000 [00:00<00:01, 642.87it/s][A
+  Permutations (tone_L-L%):  13%|█▎        | 130/1000 [00:00<00:01, 643.68it/s][A
+  Permutations (tone_L-L%):  20%|█▉        | 195/1000 [00:00<00:01, 642.46it/s][A
+  Permutations (tone_L-L%):  26%|██▌       | 260/1000 [00:00<00:01, 642.54it/s][A
+  Permutations (tone_L-L%):  32%|███▎      | 325/1000 [00:00<00:01, 643.28it/s][A
+  Permutations (tone_L-L%):  39%|███▉      | 390/1000 [00:00<00:00, 643.15it/s][A
+  Permutations (tone_L-L%):  46%|████▌     | 455/1000 [00:00<00:00, 643.19it/s][A
+  Permutations (tone_L-L%):  52%|█████▏    | 520/1000 [00:00<00:00, 643.90it/s][A
+  Permutations (tone_L-L%):  58%|█████▊    | 585/1000 [00:00<00:00, 643.65it/s][A
+  Permutations (tone_L-L%):  65%|██████▌   | 650/1000 [00:01<00:00, 642.36it/s][A
+  Permutations (tone_L-L%):  72%|███████▏  | 715/1000 [00:01<00:00, 641.90it/s][A
+  Permutations (tone_L-L%):  78%|███████▊  | 780/1000 [00:01<00:00, 641.28it/s][A
+  Permutations (tone_L-L%):  84%|████████▍ | 845/1000 [00:01<00:00, 640.84it/s][A
+  Permutations (tone_L-L%):  91%|█████████ | 910/1000 [00:01<00:00, 639.98it/s][A
+  Permutations (tone_L-L%):  98%|█████████▊| 975/1000 [00:01<00:00, 641.28it/s][A
+                                                                               [ATone decoding:  67%|██████▋   | 4/6 [00:09<00:04,  2.06s/it]/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1780: FutureWarning: The default value for l1_ratios will change from None to (0.0,) in version 1.10. From version 1.10 onwards, only array-like with values in [0, 1] will be allowed, None will be forbidden. To avoid this warning, explicitly set a value, e.g. l1_ratios=(0,).
+  warnings.warn(
+/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1823: FutureWarning: The fitted attributes of LogisticRegressionCV will be simplified in scikit-learn 1.10 to remove redundancy. Set`use_legacy_attributes=False` to enable the new behavior now, or set it to `True` to silence this warning during the transition period while keeping the deprecated behavior for the time being. The default value of use_legacy_attributes will change from True to False in scikit-learn 1.10. See the docstring of LogisticRegressionCV for more details.
+  warnings.warn(
+
+  Permutations (tone_LH-):   0%|          | 0/1000 [00:00<?, ?it/s][A
+  Permutations (tone_LH-):   6%|▋         | 64/1000 [00:00<00:01, 630.79it/s][A
+  Permutations (tone_LH-):  13%|█▎        | 128/1000 [00:00<00:01, 635.84it/s][A
+  Permutations (tone_LH-):  19%|█▉        | 193/1000 [00:00<00:01, 640.39it/s][A
+  Permutations (tone_LH-):  26%|██▌       | 258/1000 [00:00<00:01, 639.62it/s][A
+  Permutations (tone_LH-):  32%|███▏      | 322/1000 [00:00<00:01, 637.31it/s][A
+  Permutations (tone_LH-):  39%|███▊      | 387/1000 [00:00<00:00, 639.03it/s][A
+  Permutations (tone_LH-):  45%|████▌     | 451/1000 [00:00<00:00, 638.99it/s][A
+  Permutations (tone_LH-):  52%|█████▏    | 516/1000 [00:00<00:00, 640.01it/s][A
+  Permutations (tone_LH-):  58%|█████▊    | 581/1000 [00:00<00:00, 639.22it/s][A
+  Permutations (tone_LH-):  65%|██████▍   | 646/1000 [00:01<00:00, 639.59it/s][A
+  Permutations (tone_LH-):  71%|███████   | 711/1000 [00:01<00:00, 641.30it/s][A
+  Permutations (tone_LH-):  78%|███████▊  | 776/1000 [00:01<00:00, 642.31it/s][A
+  Permutations (tone_LH-):  84%|████████▍ | 841/1000 [00:01<00:00, 641.10it/s][A
+  Permutations (tone_LH-):  91%|█████████ | 906/1000 [00:01<00:00, 640.88it/s][A
+  Permutations (tone_LH-):  97%|█████████▋| 971/1000 [00:01<00:00, 641.56it/s][A
+                                                                              [ATone decoding:  83%|████████▎ | 5/6 [00:10<00:01,  1.89s/it]/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1780: FutureWarning: The default value for l1_ratios will change from None to (0.0,) in version 1.10. From version 1.10 onwards, only array-like with values in [0, 1] will be allowed, None will be forbidden. To avoid this warning, explicitly set a value, e.g. l1_ratios=(0,).
+  warnings.warn(
+/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1823: FutureWarning: The fitted attributes of LogisticRegressionCV will be simplified in scikit-learn 1.10 to remove redundancy. Set`use_legacy_attributes=False` to enable the new behavior now, or set it to `True` to silence this warning during the transition period while keeping the deprecated behavior for the time being. The default value of use_legacy_attributes will change from True to False in scikit-learn 1.10. See the docstring of LogisticRegressionCV for more details.
+  warnings.warn(
+
+  Permutations (tone_LL-):   0%|          | 0/1000 [00:00<?, ?it/s][A
+  Permutations (tone_LL-):   6%|▋         | 64/1000 [00:00<00:01, 634.48it/s][A
+  Permutations (tone_LL-):  13%|█▎        | 129/1000 [00:00<00:01, 639.62it/s][A
+  Permutations (tone_LL-):  19%|█▉        | 194/1000 [00:00<00:01, 642.13it/s][A
+  Permutations (tone_LL-):  26%|██▌       | 259/1000 [00:00<00:01, 643.02it/s][A
+  Permutations (tone_LL-):  32%|███▏      | 324/1000 [00:00<00:01, 642.76it/s][A
+  Permutations (tone_LL-):  39%|███▉      | 389/1000 [00:00<00:00, 642.62it/s][A
+  Permutations (tone_LL-):  45%|████▌     | 454/1000 [00:00<00:00, 642.49it/s][A
+  Permutations (tone_LL-):  52%|█████▏    | 519/1000 [00:00<00:00, 643.08it/s][A
+  Permutations (tone_LL-):  58%|█████▊    | 584/1000 [00:00<00:00, 643.63it/s][A
+  Permutations (tone_LL-):  65%|██████▍   | 649/1000 [00:01<00:00, 643.06it/s][A
+  Permutations (tone_LL-):  71%|███████▏  | 714/1000 [00:01<00:00, 643.44it/s][A
+  Permutations (tone_LL-):  78%|███████▊  | 779/1000 [00:01<00:00, 643.55it/s][A
+  Permutations (tone_LL-):  84%|████████▍ | 844/1000 [00:01<00:00, 643.53it/s][A
+  Permutations (tone_LL-):  91%|█████████ | 909/1000 [00:01<00:00, 643.33it/s][A
+  Permutations (tone_LL-):  97%|█████████▋| 974/1000 [00:01<00:00, 643.68it/s][A
+                                                                              [ATone decoding: 100%|██████████| 6/6 [00:12<00:00,  1.79s/it]Tone decoding: 100%|██████████| 6/6 [00:12<00:00,  2.08s/it]
+Tone                AUROC  AUPRC Baseline   Prev    p_fdr  sig
+----------------------------------------------------------------------------------
+tone_H-L%           0.531  0.125    0.501  0.103   0.5680     
+tone_HL-            0.378  0.045    0.502  0.056   0.9250     
+tone_L-H%           0.538  0.180    0.497  0.151   0.5680     
+tone_L-L%           0.505  0.619    0.503  0.631   0.7005     
+tone_LH-            0.630  0.090    0.496  0.039   0.3900     
+tone_LL-            0.485  0.466    0.501  0.469   0.8340     
+
+Tone decoding complete. Results saved in ./results/tone_decoding
+=== tone_decoding neuro_analysis complete ===

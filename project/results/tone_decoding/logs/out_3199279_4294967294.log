@@ -1,0 +1,860 @@
+=== tone_decoding neuro_analysis starting ===
+Loading data for 45 subjects...
+Loading tone labels...
+  Tones: ['tone_H-L%', 'tone_HL-', 'tone_L-H%', 'tone_L-L%', 'tone_LH-', 'tone_LL-']
+  Train TRs: 1357  |  Test TRs: 358
+  Voxel space — X_train: (1357, 12906)  X_test: (358, 12906)
+Residualizing acoustic features from brain data...
+
+Running tone decoding (6 tones)...
+Tone decoding:   0%|          | 0/6 [00:00<?, ?it/s]/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1780: FutureWarning: The default value for l1_ratios will change from None to (0.0,) in version 1.10. From version 1.10 onwards, only array-like with values in [0, 1] will be allowed, None will be forbidden. To avoid this warning, explicitly set a value, e.g. l1_ratios=(0,).
+  warnings.warn(
+/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1823: FutureWarning: The fitted attributes of LogisticRegressionCV will be simplified in scikit-learn 1.10 to remove redundancy. Set`use_legacy_attributes=False` to enable the new behavior now, or set it to `True` to silence this warning during the transition period while keeping the deprecated behavior for the time being. The default value of use_legacy_attributes will change from True to False in scikit-learn 1.10. See the docstring of LogisticRegressionCV for more details.
+  warnings.warn(
+
+  Permutations (tone_H-L%):   0%|          | 0/1000 [00:00<?, ?it/s][A
+  Permutations (tone_H-L%):   1%|          | 7/1000 [00:00<00:14, 68.00it/s][A
+  Permutations (tone_H-L%):   1%|▏         | 14/1000 [00:00<00:14, 67.83it/s][A
+  Permutations (tone_H-L%):   2%|▏         | 21/1000 [00:00<00:14, 68.11it/s][A
+  Permutations (tone_H-L%):   3%|▎         | 28/1000 [00:00<00:14, 68.19it/s][A
+  Permutations (tone_H-L%):   4%|▎         | 35/1000 [00:00<00:14, 68.11it/s][A
+  Permutations (tone_H-L%):   4%|▍         | 42/1000 [00:00<00:14, 67.76it/s][A
+  Permutations (tone_H-L%):   5%|▍         | 49/1000 [00:00<00:14, 67.63it/s][A
+  Permutations (tone_H-L%):   6%|▌         | 56/1000 [00:00<00:13, 67.63it/s][A
+  Permutations (tone_H-L%):   6%|▋         | 63/1000 [00:00<00:13, 67.34it/s][A
+  Permutations (tone_H-L%):   7%|▋         | 70/1000 [00:01<00:13, 67.29it/s][A
+  Permutations (tone_H-L%):   8%|▊         | 77/1000 [00:01<00:13, 67.13it/s][A
+  Permutations (tone_H-L%):   8%|▊         | 84/1000 [00:01<00:13, 66.28it/s][A
+  Permutations (tone_H-L%):   9%|▉         | 91/1000 [00:01<00:13, 65.60it/s][A
+  Permutations (tone_H-L%):  10%|▉         | 98/1000 [00:01<00:13, 65.28it/s][A
+  Permutations (tone_H-L%):  10%|█         | 105/1000 [00:01<00:13, 65.09it/s][A
+  Permutations (tone_H-L%):  11%|█         | 112/1000 [00:01<00:13, 65.19it/s][A
+  Permutations (tone_H-L%):  12%|█▏        | 119/1000 [00:01<00:13, 65.48it/s][A
+  Permutations (tone_H-L%):  13%|█▎        | 126/1000 [00:01<00:13, 65.89it/s][A
+  Permutations (tone_H-L%):  13%|█▎        | 133/1000 [00:01<00:13, 65.81it/s][A
+  Permutations (tone_H-L%):  14%|█▍        | 140/1000 [00:02<00:13, 65.73it/s][A
+  Permutations (tone_H-L%):  15%|█▍        | 147/1000 [00:02<00:12, 66.17it/s][A
+  Permutations (tone_H-L%):  16%|█▌        | 155/1000 [00:02<00:12, 67.71it/s][A
+  Permutations (tone_H-L%):  16%|█▋        | 163/1000 [00:02<00:12, 68.97it/s][A
+  Permutations (tone_H-L%):  17%|█▋        | 171/1000 [00:02<00:11, 69.77it/s][A
+  Permutations (tone_H-L%):  18%|█▊        | 179/1000 [00:02<00:11, 70.20it/s][A
+  Permutations (tone_H-L%):  19%|█▊        | 187/1000 [00:02<00:11, 70.61it/s][A
+  Permutations (tone_H-L%):  20%|█▉        | 195/1000 [00:02<00:11, 71.04it/s][A
+  Permutations (tone_H-L%):  20%|██        | 203/1000 [00:02<00:11, 71.22it/s][A
+  Permutations (tone_H-L%):  21%|██        | 211/1000 [00:03<00:11, 71.10it/s][A
+  Permutations (tone_H-L%):  22%|██▏       | 219/1000 [00:03<00:10, 71.21it/s][A
+  Permutations (tone_H-L%):  23%|██▎       | 227/1000 [00:03<00:10, 71.25it/s][A
+  Permutations (tone_H-L%):  24%|██▎       | 235/1000 [00:03<00:10, 71.32it/s][A
+  Permutations (tone_H-L%):  24%|██▍       | 243/1000 [00:03<00:10, 71.66it/s][A
+  Permutations (tone_H-L%):  25%|██▌       | 251/1000 [00:03<00:10, 71.44it/s][A
+  Permutations (tone_H-L%):  26%|██▌       | 259/1000 [00:03<00:10, 71.50it/s][A
+  Permutations (tone_H-L%):  27%|██▋       | 267/1000 [00:03<00:10, 71.49it/s][A
+  Permutations (tone_H-L%):  28%|██▊       | 275/1000 [00:03<00:10, 71.57it/s][A
+  Permutations (tone_H-L%):  28%|██▊       | 283/1000 [00:04<00:09, 71.82it/s][A
+  Permutations (tone_H-L%):  29%|██▉       | 291/1000 [00:04<00:09, 72.30it/s][A
+  Permutations (tone_H-L%):  30%|██▉       | 299/1000 [00:04<00:09, 72.36it/s][A
+  Permutations (tone_H-L%):  31%|███       | 307/1000 [00:04<00:09, 71.99it/s][A
+  Permutations (tone_H-L%):  32%|███▏      | 315/1000 [00:04<00:09, 73.10it/s][A
+  Permutations (tone_H-L%):  32%|███▏      | 323/1000 [00:04<00:09, 73.93it/s][A
+  Permutations (tone_H-L%):  33%|███▎      | 331/1000 [00:04<00:09, 74.28it/s][A
+  Permutations (tone_H-L%):  34%|███▍      | 339/1000 [00:04<00:08, 74.89it/s][A
+  Permutations (tone_H-L%):  35%|███▍      | 347/1000 [00:04<00:08, 75.19it/s][A
+  Permutations (tone_H-L%):  36%|███▌      | 355/1000 [00:05<00:08, 75.38it/s][A
+  Permutations (tone_H-L%):  36%|███▋      | 363/1000 [00:05<00:08, 74.95it/s][A
+  Permutations (tone_H-L%):  37%|███▋      | 371/1000 [00:05<00:08, 75.36it/s][A
+  Permutations (tone_H-L%):  38%|███▊      | 379/1000 [00:05<00:08, 75.69it/s][A
+  Permutations (tone_H-L%):  39%|███▊      | 387/1000 [00:05<00:08, 75.21it/s][A
+  Permutations (tone_H-L%):  40%|███▉      | 395/1000 [00:05<00:08, 75.36it/s][A
+  Permutations (tone_H-L%):  40%|████      | 403/1000 [00:05<00:07, 75.44it/s][A
+  Permutations (tone_H-L%):  41%|████      | 411/1000 [00:05<00:07, 75.50it/s][A
+  Permutations (tone_H-L%):  42%|████▏     | 419/1000 [00:05<00:07, 75.55it/s][A
+  Permutations (tone_H-L%):  43%|████▎     | 427/1000 [00:06<00:07, 75.84it/s][A
+  Permutations (tone_H-L%):  44%|████▎     | 435/1000 [00:06<00:07, 75.63it/s][A
+  Permutations (tone_H-L%):  44%|████▍     | 443/1000 [00:06<00:07, 75.71it/s][A
+  Permutations (tone_H-L%):  45%|████▌     | 451/1000 [00:06<00:07, 76.12it/s][A
+  Permutations (tone_H-L%):  46%|████▌     | 459/1000 [00:06<00:07, 76.09it/s][A
+  Permutations (tone_H-L%):  47%|████▋     | 467/1000 [00:06<00:07, 73.55it/s][A
+  Permutations (tone_H-L%):  48%|████▊     | 475/1000 [00:06<00:07, 71.35it/s][A
+  Permutations (tone_H-L%):  48%|████▊     | 483/1000 [00:06<00:07, 69.95it/s][A
+  Permutations (tone_H-L%):  49%|████▉     | 491/1000 [00:06<00:07, 68.97it/s][A
+  Permutations (tone_H-L%):  50%|████▉     | 498/1000 [00:07<00:07, 68.63it/s][A
+  Permutations (tone_H-L%):  50%|█████     | 505/1000 [00:07<00:07, 68.28it/s][A
+  Permutations (tone_H-L%):  51%|█████     | 512/1000 [00:07<00:07, 68.09it/s][A
+  Permutations (tone_H-L%):  52%|█████▏    | 519/1000 [00:07<00:07, 67.87it/s][A
+  Permutations (tone_H-L%):  53%|█████▎    | 526/1000 [00:07<00:06, 67.99it/s][A
+  Permutations (tone_H-L%):  53%|█████▎    | 533/1000 [00:07<00:06, 67.84it/s][A
+  Permutations (tone_H-L%):  54%|█████▍    | 540/1000 [00:07<00:06, 67.94it/s][A
+  Permutations (tone_H-L%):  55%|█████▍    | 547/1000 [00:07<00:06, 68.02it/s][A
+  Permutations (tone_H-L%):  55%|█████▌    | 554/1000 [00:07<00:06, 68.15it/s][A
+  Permutations (tone_H-L%):  56%|█████▌    | 561/1000 [00:07<00:06, 68.05it/s][A
+  Permutations (tone_H-L%):  57%|█████▋    | 568/1000 [00:08<00:06, 68.06it/s][A
+  Permutations (tone_H-L%):  57%|█████▊    | 575/1000 [00:08<00:06, 68.12it/s][A
+  Permutations (tone_H-L%):  58%|█████▊    | 582/1000 [00:08<00:06, 68.01it/s][A
+  Permutations (tone_H-L%):  59%|█████▉    | 589/1000 [00:08<00:06, 68.01it/s][A
+  Permutations (tone_H-L%):  60%|█████▉    | 596/1000 [00:08<00:05, 67.90it/s][A
+  Permutations (tone_H-L%):  60%|██████    | 603/1000 [00:08<00:05, 68.03it/s][A
+  Permutations (tone_H-L%):  61%|██████    | 610/1000 [00:08<00:05, 67.98it/s][A
+  Permutations (tone_H-L%):  62%|██████▏   | 617/1000 [00:08<00:05, 67.81it/s][A
+  Permutations (tone_H-L%):  62%|██████▏   | 624/1000 [00:08<00:05, 66.80it/s][A
+  Permutations (tone_H-L%):  63%|██████▎   | 631/1000 [00:08<00:05, 66.02it/s][A
+  Permutations (tone_H-L%):  64%|██████▍   | 638/1000 [00:09<00:05, 65.73it/s][A
+  Permutations (tone_H-L%):  64%|██████▍   | 645/1000 [00:09<00:05, 65.04it/s][A
+  Permutations (tone_H-L%):  65%|██████▌   | 652/1000 [00:09<00:05, 64.90it/s][A
+  Permutations (tone_H-L%):  66%|██████▌   | 659/1000 [00:09<00:05, 65.14it/s][A
+  Permutations (tone_H-L%):  67%|██████▋   | 666/1000 [00:09<00:05, 65.60it/s][A
+  Permutations (tone_H-L%):  67%|██████▋   | 673/1000 [00:09<00:04, 65.52it/s][A
+  Permutations (tone_H-L%):  68%|██████▊   | 680/1000 [00:09<00:04, 65.11it/s][A
+  Permutations (tone_H-L%):  69%|██████▊   | 687/1000 [00:09<00:04, 65.01it/s][A
+  Permutations (tone_H-L%):  69%|██████▉   | 694/1000 [00:09<00:04, 66.23it/s][A
+  Permutations (tone_H-L%):  70%|███████   | 702/1000 [00:10<00:04, 67.75it/s][A
+  Permutations (tone_H-L%):  71%|███████   | 710/1000 [00:10<00:04, 68.94it/s][A
+  Permutations (tone_H-L%):  72%|███████▏  | 718/1000 [00:10<00:04, 69.46it/s][A
+  Permutations (tone_H-L%):  72%|███████▎  | 725/1000 [00:10<00:03, 69.47it/s][A
+  Permutations (tone_H-L%):  73%|███████▎  | 733/1000 [00:10<00:03, 70.05it/s][A
+  Permutations (tone_H-L%):  74%|███████▍  | 741/1000 [00:10<00:03, 70.25it/s][A
+  Permutations (tone_H-L%):  75%|███████▍  | 749/1000 [00:10<00:03, 70.53it/s][A
+  Permutations (tone_H-L%):  76%|███████▌  | 757/1000 [00:10<00:03, 70.57it/s][A
+  Permutations (tone_H-L%):  76%|███████▋  | 765/1000 [00:10<00:03, 70.74it/s][A
+  Permutations (tone_H-L%):  77%|███████▋  | 773/1000 [00:11<00:03, 70.76it/s][A
+  Permutations (tone_H-L%):  78%|███████▊  | 781/1000 [00:11<00:03, 70.77it/s][A
+  Permutations (tone_H-L%):  79%|███████▉  | 789/1000 [00:11<00:02, 71.04it/s][A
+  Permutations (tone_H-L%):  80%|███████▉  | 797/1000 [00:11<00:02, 71.01it/s][A
+  Permutations (tone_H-L%):  80%|████████  | 805/1000 [00:11<00:02, 71.33it/s][A
+  Permutations (tone_H-L%):  81%|████████▏ | 813/1000 [00:11<00:02, 71.26it/s][A
+  Permutations (tone_H-L%):  82%|████████▏ | 821/1000 [00:11<00:02, 71.24it/s][A
+  Permutations (tone_H-L%):  83%|████████▎ | 829/1000 [00:11<00:02, 71.91it/s][A
+  Permutations (tone_H-L%):  84%|████████▎ | 837/1000 [00:11<00:02, 71.31it/s][A
+  Permutations (tone_H-L%):  84%|████████▍ | 845/1000 [00:12<00:02, 71.32it/s][A
+  Permutations (tone_H-L%):  85%|████████▌ | 853/1000 [00:12<00:02, 71.86it/s][A
+  Permutations (tone_H-L%):  86%|████████▌ | 861/1000 [00:12<00:01, 72.76it/s][A
+  Permutations (tone_H-L%):  87%|████████▋ | 869/1000 [00:12<00:01, 73.47it/s][A
+  Permutations (tone_H-L%):  88%|████████▊ | 877/1000 [00:12<00:01, 74.31it/s][A
+  Permutations (tone_H-L%):  88%|████████▊ | 885/1000 [00:12<00:01, 74.75it/s][A
+  Permutations (tone_H-L%):  89%|████████▉ | 893/1000 [00:12<00:01, 74.83it/s][A
+  Permutations (tone_H-L%):  90%|█████████ | 901/1000 [00:12<00:01, 74.83it/s][A
+  Permutations (tone_H-L%):  91%|█████████ | 909/1000 [00:12<00:01, 75.30it/s][A
+  Permutations (tone_H-L%):  92%|█████████▏| 917/1000 [00:13<00:01, 75.51it/s][A
+  Permutations (tone_H-L%):  92%|█████████▎| 925/1000 [00:13<00:00, 75.71it/s][A
+  Permutations (tone_H-L%):  93%|█████████▎| 933/1000 [00:13<00:00, 76.12it/s][A
+  Permutations (tone_H-L%):  94%|█████████▍| 941/1000 [00:13<00:00, 76.39it/s][A
+  Permutations (tone_H-L%):  95%|█████████▍| 949/1000 [00:13<00:00, 76.01it/s][A
+  Permutations (tone_H-L%):  96%|█████████▌| 957/1000 [00:13<00:00, 76.49it/s][A
+  Permutations (tone_H-L%):  96%|█████████▋| 965/1000 [00:13<00:00, 76.18it/s][A
+  Permutations (tone_H-L%):  97%|█████████▋| 973/1000 [00:13<00:00, 76.13it/s][A
+  Permutations (tone_H-L%):  98%|█████████▊| 981/1000 [00:13<00:00, 76.36it/s][A
+  Permutations (tone_H-L%):  99%|█████████▉| 989/1000 [00:13<00:00, 76.96it/s][A
+  Permutations (tone_H-L%): 100%|█████████▉| 997/1000 [00:14<00:00, 77.27it/s][A
+                                                                              [ATone decoding:  17%|█▋        | 1/6 [00:24<02:03, 24.67s/it]/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1780: FutureWarning: The default value for l1_ratios will change from None to (0.0,) in version 1.10. From version 1.10 onwards, only array-like with values in [0, 1] will be allowed, None will be forbidden. To avoid this warning, explicitly set a value, e.g. l1_ratios=(0,).
+  warnings.warn(
+/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1823: FutureWarning: The fitted attributes of LogisticRegressionCV will be simplified in scikit-learn 1.10 to remove redundancy. Set`use_legacy_attributes=False` to enable the new behavior now, or set it to `True` to silence this warning during the transition period while keeping the deprecated behavior for the time being. The default value of use_legacy_attributes will change from True to False in scikit-learn 1.10. See the docstring of LogisticRegressionCV for more details.
+  warnings.warn(
+
+  Permutations (tone_HL-):   0%|          | 0/1000 [00:00<?, ?it/s][A
+  Permutations (tone_HL-):   1%|          | 7/1000 [00:00<00:14, 67.36it/s][A
+  Permutations (tone_HL-):   1%|▏         | 14/1000 [00:00<00:14, 67.27it/s][A
+  Permutations (tone_HL-):   2%|▏         | 21/1000 [00:00<00:14, 67.52it/s][A
+  Permutations (tone_HL-):   3%|▎         | 28/1000 [00:00<00:14, 67.69it/s][A
+  Permutations (tone_HL-):   4%|▎         | 35/1000 [00:00<00:14, 67.91it/s][A
+  Permutations (tone_HL-):   4%|▍         | 42/1000 [00:00<00:14, 67.84it/s][A
+  Permutations (tone_HL-):   5%|▍         | 49/1000 [00:00<00:14, 67.91it/s][A
+  Permutations (tone_HL-):   6%|▌         | 56/1000 [00:00<00:13, 67.62it/s][A
+  Permutations (tone_HL-):   6%|▋         | 63/1000 [00:00<00:14, 65.95it/s][A
+  Permutations (tone_HL-):   7%|▋         | 70/1000 [00:01<00:14, 64.72it/s][A
+  Permutations (tone_HL-):   8%|▊         | 77/1000 [00:01<00:14, 62.42it/s][A
+  Permutations (tone_HL-):   8%|▊         | 84/1000 [00:01<00:15, 60.87it/s][A
+  Permutations (tone_HL-):   9%|▉         | 91/1000 [00:01<00:15, 60.09it/s][A
+  Permutations (tone_HL-):  10%|▉         | 98/1000 [00:01<00:15, 59.49it/s][A
+  Permutations (tone_HL-):  10%|█         | 105/1000 [00:01<00:14, 61.06it/s][A
+  Permutations (tone_HL-):  11%|█         | 112/1000 [00:01<00:14, 61.05it/s][A
+  Permutations (tone_HL-):  12%|█▏        | 119/1000 [00:01<00:14, 61.82it/s][A
+  Permutations (tone_HL-):  13%|█▎        | 126/1000 [00:01<00:13, 63.01it/s][A
+  Permutations (tone_HL-):  13%|█▎        | 133/1000 [00:02<00:13, 64.82it/s][A
+  Permutations (tone_HL-):  14%|█▍        | 140/1000 [00:02<00:13, 66.10it/s][A
+  Permutations (tone_HL-):  15%|█▍        | 147/1000 [00:02<00:12, 67.08it/s][A
+  Permutations (tone_HL-):  15%|█▌        | 154/1000 [00:02<00:12, 67.38it/s][A
+  Permutations (tone_HL-):  16%|█▌        | 162/1000 [00:02<00:12, 68.54it/s][A
+  Permutations (tone_HL-):  17%|█▋        | 170/1000 [00:02<00:12, 69.03it/s][A
+  Permutations (tone_HL-):  18%|█▊        | 177/1000 [00:02<00:11, 69.17it/s][A
+  Permutations (tone_HL-):  18%|█▊        | 185/1000 [00:02<00:11, 69.59it/s][A
+  Permutations (tone_HL-):  19%|█▉        | 193/1000 [00:02<00:11, 69.76it/s][A
+  Permutations (tone_HL-):  20%|██        | 201/1000 [00:03<00:11, 70.01it/s][A
+  Permutations (tone_HL-):  21%|██        | 208/1000 [00:03<00:11, 69.74it/s][A
+  Permutations (tone_HL-):  22%|██▏       | 215/1000 [00:03<00:11, 69.68it/s][A
+  Permutations (tone_HL-):  22%|██▏       | 223/1000 [00:03<00:11, 69.84it/s][A
+  Permutations (tone_HL-):  23%|██▎       | 230/1000 [00:03<00:11, 69.80it/s][A
+  Permutations (tone_HL-):  24%|██▍       | 238/1000 [00:03<00:10, 70.11it/s][A
+  Permutations (tone_HL-):  25%|██▍       | 246/1000 [00:03<00:10, 70.40it/s][A
+  Permutations (tone_HL-):  25%|██▌       | 254/1000 [00:03<00:10, 70.35it/s][A
+  Permutations (tone_HL-):  26%|██▌       | 262/1000 [00:03<00:10, 70.76it/s][A
+  Permutations (tone_HL-):  27%|██▋       | 270/1000 [00:04<00:10, 70.96it/s][A
+  Permutations (tone_HL-):  28%|██▊       | 278/1000 [00:04<00:10, 70.77it/s][A
+  Permutations (tone_HL-):  29%|██▊       | 286/1000 [00:04<00:09, 71.84it/s][A
+  Permutations (tone_HL-):  29%|██▉       | 294/1000 [00:04<00:09, 73.02it/s][A
+  Permutations (tone_HL-):  30%|███       | 302/1000 [00:04<00:09, 73.75it/s][A
+  Permutations (tone_HL-):  31%|███       | 310/1000 [00:04<00:09, 73.94it/s][A
+  Permutations (tone_HL-):  32%|███▏      | 318/1000 [00:04<00:09, 74.42it/s][A
+  Permutations (tone_HL-):  33%|███▎      | 326/1000 [00:04<00:09, 74.18it/s][A
+  Permutations (tone_HL-):  33%|███▎      | 334/1000 [00:04<00:08, 74.23it/s][A
+  Permutations (tone_HL-):  34%|███▍      | 342/1000 [00:04<00:08, 74.50it/s][A
+  Permutations (tone_HL-):  35%|███▌      | 350/1000 [00:05<00:08, 74.45it/s][A
+  Permutations (tone_HL-):  36%|███▌      | 358/1000 [00:05<00:08, 74.44it/s][A
+  Permutations (tone_HL-):  37%|███▋      | 366/1000 [00:05<00:08, 74.05it/s][A
+  Permutations (tone_HL-):  37%|███▋      | 374/1000 [00:05<00:08, 74.86it/s][A
+  Permutations (tone_HL-):  38%|███▊      | 382/1000 [00:05<00:08, 74.65it/s][A
+  Permutations (tone_HL-):  39%|███▉      | 390/1000 [00:05<00:08, 74.05it/s][A
+  Permutations (tone_HL-):  40%|███▉      | 398/1000 [00:05<00:08, 74.06it/s][A
+  Permutations (tone_HL-):  41%|████      | 406/1000 [00:05<00:08, 74.12it/s][A
+  Permutations (tone_HL-):  41%|████▏     | 414/1000 [00:05<00:07, 74.08it/s][A
+  Permutations (tone_HL-):  42%|████▏     | 422/1000 [00:06<00:07, 74.41it/s][A
+  Permutations (tone_HL-):  43%|████▎     | 430/1000 [00:06<00:07, 74.66it/s][A
+  Permutations (tone_HL-):  44%|████▍     | 438/1000 [00:06<00:07, 73.12it/s][A
+  Permutations (tone_HL-):  45%|████▍     | 446/1000 [00:06<00:07, 70.84it/s][A
+  Permutations (tone_HL-):  45%|████▌     | 454/1000 [00:06<00:08, 66.78it/s][A
+  Permutations (tone_HL-):  46%|████▌     | 461/1000 [00:06<00:08, 65.55it/s][A
+  Permutations (tone_HL-):  47%|████▋     | 468/1000 [00:06<00:08, 65.74it/s][A
+  Permutations (tone_HL-):  48%|████▊     | 475/1000 [00:06<00:07, 65.68it/s][A
+  Permutations (tone_HL-):  48%|████▊     | 482/1000 [00:06<00:07, 65.64it/s][A
+  Permutations (tone_HL-):  49%|████▉     | 489/1000 [00:07<00:07, 64.24it/s][A
+  Permutations (tone_HL-):  50%|████▉     | 496/1000 [00:07<00:07, 63.46it/s][A
+  Permutations (tone_HL-):  50%|█████     | 503/1000 [00:07<00:07, 64.67it/s][A
+  Permutations (tone_HL-):  51%|█████     | 510/1000 [00:07<00:07, 65.64it/s][A
+  Permutations (tone_HL-):  52%|█████▏    | 517/1000 [00:07<00:07, 65.95it/s][A
+  Permutations (tone_HL-):  52%|█████▏    | 524/1000 [00:07<00:07, 66.46it/s][A
+  Permutations (tone_HL-):  53%|█████▎    | 531/1000 [00:07<00:07, 66.64it/s][A
+  Permutations (tone_HL-):  54%|█████▍    | 538/1000 [00:07<00:06, 66.95it/s][A
+  Permutations (tone_HL-):  55%|█████▍    | 545/1000 [00:07<00:06, 66.76it/s][A
+  Permutations (tone_HL-):  55%|█████▌    | 552/1000 [00:08<00:06, 67.23it/s][A
+  Permutations (tone_HL-):  56%|█████▌    | 559/1000 [00:08<00:06, 67.32it/s][A
+  Permutations (tone_HL-):  57%|█████▋    | 566/1000 [00:08<00:06, 67.41it/s][A
+  Permutations (tone_HL-):  57%|█████▋    | 573/1000 [00:08<00:06, 67.55it/s][A
+  Permutations (tone_HL-):  58%|█████▊    | 580/1000 [00:08<00:06, 67.52it/s][A
+  Permutations (tone_HL-):  59%|█████▊    | 587/1000 [00:08<00:06, 65.02it/s][A
+  Permutations (tone_HL-):  59%|█████▉    | 594/1000 [00:08<00:06, 63.61it/s][A
+  Permutations (tone_HL-):  60%|██████    | 601/1000 [00:08<00:06, 63.97it/s][A
+  Permutations (tone_HL-):  61%|██████    | 608/1000 [00:08<00:06, 64.18it/s][A
+  Permutations (tone_HL-):  62%|██████▏   | 615/1000 [00:09<00:05, 64.23it/s][A
+  Permutations (tone_HL-):  62%|██████▏   | 622/1000 [00:09<00:05, 64.38it/s][A
+  Permutations (tone_HL-):  63%|██████▎   | 629/1000 [00:09<00:05, 64.74it/s][A
+  Permutations (tone_HL-):  64%|██████▎   | 636/1000 [00:09<00:05, 65.28it/s][A
+  Permutations (tone_HL-):  64%|██████▍   | 643/1000 [00:09<00:05, 64.99it/s][A
+  Permutations (tone_HL-):  65%|██████▌   | 650/1000 [00:09<00:05, 65.04it/s][A
+  Permutations (tone_HL-):  66%|██████▌   | 657/1000 [00:09<00:05, 65.54it/s][A
+  Permutations (tone_HL-):  66%|██████▋   | 664/1000 [00:09<00:05, 66.20it/s][A
+  Permutations (tone_HL-):  67%|██████▋   | 672/1000 [00:09<00:04, 67.52it/s][A
+  Permutations (tone_HL-):  68%|██████▊   | 680/1000 [00:09<00:04, 68.67it/s][A
+  Permutations (tone_HL-):  69%|██████▉   | 688/1000 [00:10<00:04, 69.33it/s][A
+  Permutations (tone_HL-):  70%|██████▉   | 695/1000 [00:10<00:04, 69.49it/s][A
+  Permutations (tone_HL-):  70%|███████   | 703/1000 [00:10<00:04, 70.02it/s][A
+  Permutations (tone_HL-):  71%|███████   | 711/1000 [00:10<00:04, 70.58it/s][A
+  Permutations (tone_HL-):  72%|███████▏  | 719/1000 [00:10<00:03, 70.69it/s][A
+  Permutations (tone_HL-):  73%|███████▎  | 727/1000 [00:10<00:03, 70.66it/s][A
+  Permutations (tone_HL-):  74%|███████▎  | 735/1000 [00:10<00:03, 70.69it/s][A
+  Permutations (tone_HL-):  74%|███████▍  | 743/1000 [00:10<00:03, 70.64it/s][A
+  Permutations (tone_HL-):  75%|███████▌  | 751/1000 [00:10<00:03, 70.78it/s][A
+  Permutations (tone_HL-):  76%|███████▌  | 759/1000 [00:11<00:03, 70.82it/s][A
+  Permutations (tone_HL-):  77%|███████▋  | 767/1000 [00:11<00:03, 70.86it/s][A
+  Permutations (tone_HL-):  78%|███████▊  | 775/1000 [00:11<00:03, 70.77it/s][A
+  Permutations (tone_HL-):  78%|███████▊  | 783/1000 [00:11<00:03, 70.95it/s][A
+  Permutations (tone_HL-):  79%|███████▉  | 791/1000 [00:11<00:02, 70.76it/s][A
+  Permutations (tone_HL-):  80%|███████▉  | 799/1000 [00:11<00:02, 71.00it/s][A
+  Permutations (tone_HL-):  81%|████████  | 807/1000 [00:11<00:02, 71.16it/s][A
+  Permutations (tone_HL-):  82%|████████▏ | 815/1000 [00:11<00:02, 72.17it/s][A
+  Permutations (tone_HL-):  82%|████████▏ | 823/1000 [00:11<00:02, 72.77it/s][A
+  Permutations (tone_HL-):  83%|████████▎ | 831/1000 [00:12<00:02, 73.43it/s][A
+  Permutations (tone_HL-):  84%|████████▍ | 839/1000 [00:12<00:02, 73.72it/s][A
+  Permutations (tone_HL-):  85%|████████▍ | 847/1000 [00:12<00:02, 73.95it/s][A
+  Permutations (tone_HL-):  86%|████████▌ | 855/1000 [00:12<00:01, 74.17it/s][A
+  Permutations (tone_HL-):  86%|████████▋ | 863/1000 [00:12<00:01, 74.12it/s][A
+  Permutations (tone_HL-):  87%|████████▋ | 871/1000 [00:12<00:01, 74.54it/s][A
+  Permutations (tone_HL-):  88%|████████▊ | 879/1000 [00:12<00:01, 75.05it/s][A
+  Permutations (tone_HL-):  89%|████████▊ | 887/1000 [00:12<00:01, 74.98it/s][A
+  Permutations (tone_HL-):  90%|████████▉ | 895/1000 [00:12<00:01, 74.87it/s][A
+  Permutations (tone_HL-):  90%|█████████ | 903/1000 [00:13<00:01, 74.93it/s][A
+  Permutations (tone_HL-):  91%|█████████ | 911/1000 [00:13<00:01, 75.25it/s][A
+  Permutations (tone_HL-):  92%|█████████▏| 919/1000 [00:13<00:01, 75.53it/s][A
+  Permutations (tone_HL-):  93%|█████████▎| 927/1000 [00:13<00:00, 75.77it/s][A
+  Permutations (tone_HL-):  94%|█████████▎| 935/1000 [00:13<00:00, 76.13it/s][A
+  Permutations (tone_HL-):  94%|█████████▍| 943/1000 [00:13<00:00, 76.03it/s][A
+  Permutations (tone_HL-):  95%|█████████▌| 951/1000 [00:13<00:00, 74.75it/s][A
+  Permutations (tone_HL-):  96%|█████████▌| 959/1000 [00:13<00:00, 75.03it/s][A
+  Permutations (tone_HL-):  97%|█████████▋| 967/1000 [00:13<00:00, 75.26it/s][A
+  Permutations (tone_HL-):  98%|█████████▊| 975/1000 [00:14<00:00, 73.86it/s][A
+  Permutations (tone_HL-):  98%|█████████▊| 983/1000 [00:14<00:00, 72.45it/s][A
+  Permutations (tone_HL-):  99%|█████████▉| 991/1000 [00:14<00:00, 70.62it/s][A
+  Permutations (tone_HL-): 100%|█████████▉| 999/1000 [00:14<00:00, 69.72it/s][A
+                                                                             [ATone decoding:  33%|███▎      | 2/6 [00:48<01:35, 24.00s/it]/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1780: FutureWarning: The default value for l1_ratios will change from None to (0.0,) in version 1.10. From version 1.10 onwards, only array-like with values in [0, 1] will be allowed, None will be forbidden. To avoid this warning, explicitly set a value, e.g. l1_ratios=(0,).
+  warnings.warn(
+/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1823: FutureWarning: The fitted attributes of LogisticRegressionCV will be simplified in scikit-learn 1.10 to remove redundancy. Set`use_legacy_attributes=False` to enable the new behavior now, or set it to `True` to silence this warning during the transition period while keeping the deprecated behavior for the time being. The default value of use_legacy_attributes will change from True to False in scikit-learn 1.10. See the docstring of LogisticRegressionCV for more details.
+  warnings.warn(
+
+  Permutations (tone_L-H%):   0%|          | 0/1000 [00:00<?, ?it/s][A
+  Permutations (tone_L-H%):   1%|          | 7/1000 [00:00<00:14, 68.08it/s][A
+  Permutations (tone_L-H%):   1%|▏         | 14/1000 [00:00<00:14, 65.88it/s][A
+  Permutations (tone_L-H%):   2%|▏         | 21/1000 [00:00<00:14, 65.47it/s][A
+  Permutations (tone_L-H%):   3%|▎         | 28/1000 [00:00<00:14, 65.43it/s][A
+  Permutations (tone_L-H%):   4%|▎         | 35/1000 [00:00<00:14, 65.60it/s][A
+  Permutations (tone_L-H%):   4%|▍         | 42/1000 [00:00<00:14, 65.34it/s][A
+  Permutations (tone_L-H%):   5%|▍         | 49/1000 [00:00<00:14, 65.26it/s][A
+  Permutations (tone_L-H%):   6%|▌         | 56/1000 [00:00<00:14, 65.17it/s][A
+  Permutations (tone_L-H%):   6%|▋         | 63/1000 [00:00<00:14, 65.48it/s][A
+  Permutations (tone_L-H%):   7%|▋         | 70/1000 [00:01<00:14, 65.62it/s][A
+  Permutations (tone_L-H%):   8%|▊         | 77/1000 [00:01<00:14, 65.75it/s][A
+  Permutations (tone_L-H%):   8%|▊         | 84/1000 [00:01<00:13, 65.91it/s][A
+  Permutations (tone_L-H%):   9%|▉         | 91/1000 [00:01<00:13, 66.08it/s][A
+  Permutations (tone_L-H%):  10%|▉         | 98/1000 [00:01<00:13, 65.75it/s][A
+  Permutations (tone_L-H%):  10%|█         | 105/1000 [00:01<00:13, 65.51it/s][A
+  Permutations (tone_L-H%):  11%|█         | 112/1000 [00:01<00:13, 65.60it/s][A
+  Permutations (tone_L-H%):  12%|█▏        | 119/1000 [00:01<00:13, 65.90it/s][A
+  Permutations (tone_L-H%):  13%|█▎        | 126/1000 [00:01<00:13, 66.07it/s][A
+  Permutations (tone_L-H%):  13%|█▎        | 133/1000 [00:02<00:13, 66.07it/s][A
+  Permutations (tone_L-H%):  14%|█▍        | 140/1000 [00:02<00:13, 65.05it/s][A
+  Permutations (tone_L-H%):  15%|█▍        | 147/1000 [00:02<00:13, 64.18it/s][A
+  Permutations (tone_L-H%):  15%|█▌        | 154/1000 [00:02<00:13, 63.71it/s][A
+  Permutations (tone_L-H%):  16%|█▌        | 161/1000 [00:02<00:13, 63.56it/s][A
+  Permutations (tone_L-H%):  17%|█▋        | 168/1000 [00:02<00:13, 63.50it/s][A
+  Permutations (tone_L-H%):  18%|█▊        | 175/1000 [00:02<00:13, 63.31it/s][A
+  Permutations (tone_L-H%):  18%|█▊        | 182/1000 [00:02<00:12, 63.05it/s][A
+  Permutations (tone_L-H%):  19%|█▉        | 189/1000 [00:02<00:12, 63.45it/s][A
+  Permutations (tone_L-H%):  20%|█▉        | 196/1000 [00:03<00:12, 63.53it/s][A
+  Permutations (tone_L-H%):  20%|██        | 203/1000 [00:03<00:12, 63.80it/s][A
+  Permutations (tone_L-H%):  21%|██        | 210/1000 [00:03<00:12, 63.52it/s][A
+  Permutations (tone_L-H%):  22%|██▏       | 217/1000 [00:03<00:12, 63.94it/s][A
+  Permutations (tone_L-H%):  22%|██▏       | 224/1000 [00:03<00:12, 64.52it/s][A
+  Permutations (tone_L-H%):  23%|██▎       | 231/1000 [00:03<00:11, 65.64it/s][A
+  Permutations (tone_L-H%):  24%|██▍       | 238/1000 [00:03<00:11, 66.31it/s][A
+  Permutations (tone_L-H%):  24%|██▍       | 245/1000 [00:03<00:11, 67.18it/s][A
+  Permutations (tone_L-H%):  25%|██▌       | 252/1000 [00:03<00:11, 67.43it/s][A
+  Permutations (tone_L-H%):  26%|██▌       | 259/1000 [00:03<00:10, 67.64it/s][A
+  Permutations (tone_L-H%):  27%|██▋       | 266/1000 [00:04<00:10, 67.89it/s][A
+  Permutations (tone_L-H%):  27%|██▋       | 273/1000 [00:04<00:10, 67.65it/s][A
+  Permutations (tone_L-H%):  28%|██▊       | 280/1000 [00:04<00:10, 67.94it/s][A
+  Permutations (tone_L-H%):  29%|██▊       | 287/1000 [00:04<00:10, 68.33it/s][A
+  Permutations (tone_L-H%):  29%|██▉       | 294/1000 [00:04<00:10, 68.47it/s][A
+  Permutations (tone_L-H%):  30%|███       | 301/1000 [00:04<00:10, 68.23it/s][A
+  Permutations (tone_L-H%):  31%|███       | 308/1000 [00:04<00:10, 68.34it/s][A
+  Permutations (tone_L-H%):  32%|███▏      | 315/1000 [00:04<00:09, 68.63it/s][A
+  Permutations (tone_L-H%):  32%|███▏      | 322/1000 [00:04<00:09, 68.45it/s][A
+  Permutations (tone_L-H%):  33%|███▎      | 329/1000 [00:04<00:09, 68.25it/s][A
+  Permutations (tone_L-H%):  34%|███▎      | 336/1000 [00:05<00:09, 68.43it/s][A
+  Permutations (tone_L-H%):  34%|███▍      | 343/1000 [00:05<00:09, 68.45it/s][A
+  Permutations (tone_L-H%):  35%|███▌      | 350/1000 [00:05<00:09, 67.83it/s][A
+  Permutations (tone_L-H%):  36%|███▌      | 358/1000 [00:05<00:09, 68.53it/s][A
+  Permutations (tone_L-H%):  37%|███▋      | 366/1000 [00:05<00:09, 69.48it/s][A
+  Permutations (tone_L-H%):  37%|███▋      | 374/1000 [00:05<00:08, 70.80it/s][A
+  Permutations (tone_L-H%):  38%|███▊      | 382/1000 [00:05<00:08, 70.63it/s][A
+  Permutations (tone_L-H%):  39%|███▉      | 390/1000 [00:05<00:08, 70.80it/s][A
+  Permutations (tone_L-H%):  40%|███▉      | 398/1000 [00:05<00:08, 71.52it/s][A
+  Permutations (tone_L-H%):  41%|████      | 406/1000 [00:06<00:08, 71.89it/s][A
+  Permutations (tone_L-H%):  41%|████▏     | 414/1000 [00:06<00:08, 71.46it/s][A
+  Permutations (tone_L-H%):  42%|████▏     | 422/1000 [00:06<00:08, 71.42it/s][A
+  Permutations (tone_L-H%):  43%|████▎     | 430/1000 [00:06<00:07, 71.54it/s][A
+  Permutations (tone_L-H%):  44%|████▍     | 438/1000 [00:06<00:07, 71.66it/s][A
+  Permutations (tone_L-H%):  45%|████▍     | 446/1000 [00:06<00:07, 72.28it/s][A
+  Permutations (tone_L-H%):  45%|████▌     | 454/1000 [00:06<00:07, 72.09it/s][A
+  Permutations (tone_L-H%):  46%|████▌     | 462/1000 [00:06<00:07, 72.54it/s][A
+  Permutations (tone_L-H%):  47%|████▋     | 470/1000 [00:06<00:07, 72.48it/s][A
+  Permutations (tone_L-H%):  48%|████▊     | 478/1000 [00:07<00:07, 72.64it/s][A
+  Permutations (tone_L-H%):  49%|████▊     | 486/1000 [00:07<00:07, 72.86it/s][A
+  Permutations (tone_L-H%):  49%|████▉     | 494/1000 [00:07<00:06, 73.07it/s][A
+  Permutations (tone_L-H%):  50%|█████     | 502/1000 [00:07<00:06, 73.58it/s][A
+  Permutations (tone_L-H%):  51%|█████     | 510/1000 [00:07<00:06, 73.40it/s][A
+  Permutations (tone_L-H%):  52%|█████▏    | 518/1000 [00:07<00:06, 71.56it/s][A
+  Permutations (tone_L-H%):  53%|█████▎    | 526/1000 [00:07<00:06, 70.79it/s][A
+  Permutations (tone_L-H%):  53%|█████▎    | 534/1000 [00:07<00:06, 69.47it/s][A
+  Permutations (tone_L-H%):  54%|█████▍    | 541/1000 [00:07<00:06, 68.20it/s][A
+  Permutations (tone_L-H%):  55%|█████▍    | 548/1000 [00:08<00:06, 67.33it/s][A
+  Permutations (tone_L-H%):  56%|█████▌    | 555/1000 [00:08<00:06, 66.85it/s][A
+  Permutations (tone_L-H%):  56%|█████▌    | 562/1000 [00:08<00:06, 66.37it/s][A
+  Permutations (tone_L-H%):  57%|█████▋    | 569/1000 [00:08<00:06, 66.22it/s][A
+  Permutations (tone_L-H%):  58%|█████▊    | 576/1000 [00:08<00:06, 66.13it/s][A
+  Permutations (tone_L-H%):  58%|█████▊    | 583/1000 [00:08<00:06, 65.89it/s][A
+  Permutations (tone_L-H%):  59%|█████▉    | 590/1000 [00:08<00:06, 65.93it/s][A
+  Permutations (tone_L-H%):  60%|█████▉    | 597/1000 [00:08<00:06, 65.95it/s][A
+  Permutations (tone_L-H%):  60%|██████    | 604/1000 [00:08<00:05, 66.00it/s][A
+  Permutations (tone_L-H%):  61%|██████    | 611/1000 [00:09<00:05, 65.91it/s][A
+  Permutations (tone_L-H%):  62%|██████▏   | 618/1000 [00:09<00:05, 66.09it/s][A
+  Permutations (tone_L-H%):  62%|██████▎   | 625/1000 [00:09<00:05, 66.18it/s][A
+  Permutations (tone_L-H%):  63%|██████▎   | 632/1000 [00:09<00:05, 66.30it/s][A
+  Permutations (tone_L-H%):  64%|██████▍   | 639/1000 [00:09<00:05, 66.37it/s][A
+  Permutations (tone_L-H%):  65%|██████▍   | 646/1000 [00:09<00:05, 66.27it/s][A
+  Permutations (tone_L-H%):  65%|██████▌   | 653/1000 [00:09<00:05, 66.19it/s][A
+  Permutations (tone_L-H%):  66%|██████▌   | 660/1000 [00:09<00:05, 65.00it/s][A
+  Permutations (tone_L-H%):  67%|██████▋   | 667/1000 [00:09<00:05, 64.38it/s][A
+  Permutations (tone_L-H%):  67%|██████▋   | 674/1000 [00:10<00:05, 63.79it/s][A
+  Permutations (tone_L-H%):  68%|██████▊   | 681/1000 [00:10<00:05, 63.65it/s][A
+  Permutations (tone_L-H%):  69%|██████▉   | 688/1000 [00:10<00:04, 63.46it/s][A
+  Permutations (tone_L-H%):  70%|██████▉   | 695/1000 [00:10<00:04, 63.23it/s][A
+  Permutations (tone_L-H%):  70%|███████   | 702/1000 [00:10<00:04, 63.30it/s][A
+  Permutations (tone_L-H%):  71%|███████   | 709/1000 [00:10<00:04, 63.59it/s][A
+  Permutations (tone_L-H%):  72%|███████▏  | 716/1000 [00:10<00:04, 63.82it/s][A
+  Permutations (tone_L-H%):  72%|███████▏  | 723/1000 [00:10<00:04, 63.69it/s][A
+  Permutations (tone_L-H%):  73%|███████▎  | 730/1000 [00:10<00:04, 63.72it/s][A
+  Permutations (tone_L-H%):  74%|███████▎  | 737/1000 [00:10<00:04, 64.44it/s][A
+  Permutations (tone_L-H%):  74%|███████▍  | 744/1000 [00:11<00:03, 64.76it/s][A
+  Permutations (tone_L-H%):  75%|███████▌  | 751/1000 [00:11<00:03, 65.14it/s][A
+  Permutations (tone_L-H%):  76%|███████▌  | 758/1000 [00:11<00:03, 66.21it/s][A
+  Permutations (tone_L-H%):  76%|███████▋  | 765/1000 [00:11<00:03, 66.83it/s][A
+  Permutations (tone_L-H%):  77%|███████▋  | 772/1000 [00:11<00:03, 67.49it/s][A
+  Permutations (tone_L-H%):  78%|███████▊  | 779/1000 [00:11<00:03, 67.77it/s][A
+  Permutations (tone_L-H%):  79%|███████▊  | 786/1000 [00:11<00:03, 68.04it/s][A
+  Permutations (tone_L-H%):  79%|███████▉  | 793/1000 [00:11<00:03, 68.30it/s][A
+  Permutations (tone_L-H%):  80%|████████  | 800/1000 [00:11<00:02, 68.69it/s][A
+  Permutations (tone_L-H%):  81%|████████  | 807/1000 [00:12<00:02, 68.77it/s][A
+  Permutations (tone_L-H%):  81%|████████▏ | 814/1000 [00:12<00:02, 68.74it/s][A
+  Permutations (tone_L-H%):  82%|████████▏ | 821/1000 [00:12<00:02, 68.41it/s][A
+  Permutations (tone_L-H%):  83%|████████▎ | 828/1000 [00:12<00:02, 68.62it/s][A
+  Permutations (tone_L-H%):  84%|████████▎ | 835/1000 [00:12<00:02, 68.24it/s][A
+  Permutations (tone_L-H%):  84%|████████▍ | 842/1000 [00:12<00:02, 67.88it/s][A
+  Permutations (tone_L-H%):  85%|████████▍ | 849/1000 [00:12<00:02, 67.71it/s][A
+  Permutations (tone_L-H%):  86%|████████▌ | 856/1000 [00:12<00:02, 67.92it/s][A
+  Permutations (tone_L-H%):  86%|████████▋ | 863/1000 [00:12<00:02, 67.73it/s][A
+  Permutations (tone_L-H%):  87%|████████▋ | 870/1000 [00:12<00:01, 67.33it/s][A
+  Permutations (tone_L-H%):  88%|████████▊ | 878/1000 [00:13<00:01, 68.33it/s][A
+  Permutations (tone_L-H%):  89%|████████▊ | 886/1000 [00:13<00:01, 69.74it/s][A
+  Permutations (tone_L-H%):  89%|████████▉ | 894/1000 [00:13<00:01, 70.49it/s][A
+  Permutations (tone_L-H%):  90%|█████████ | 902/1000 [00:13<00:01, 71.20it/s][A
+  Permutations (tone_L-H%):  91%|█████████ | 910/1000 [00:13<00:01, 71.78it/s][A
+  Permutations (tone_L-H%):  92%|█████████▏| 918/1000 [00:13<00:01, 72.19it/s][A
+  Permutations (tone_L-H%):  93%|█████████▎| 926/1000 [00:13<00:01, 72.52it/s][A
+  Permutations (tone_L-H%):  93%|█████████▎| 934/1000 [00:13<00:00, 73.37it/s][A
+  Permutations (tone_L-H%):  94%|█████████▍| 942/1000 [00:13<00:00, 73.56it/s][A
+  Permutations (tone_L-H%):  95%|█████████▌| 950/1000 [00:14<00:00, 73.13it/s][A
+  Permutations (tone_L-H%):  96%|█████████▌| 958/1000 [00:14<00:00, 73.66it/s][A
+  Permutations (tone_L-H%):  97%|█████████▋| 966/1000 [00:14<00:00, 73.44it/s][A
+  Permutations (tone_L-H%):  97%|█████████▋| 974/1000 [00:14<00:00, 73.76it/s][A
+  Permutations (tone_L-H%):  98%|█████████▊| 982/1000 [00:14<00:00, 73.94it/s][A
+  Permutations (tone_L-H%):  99%|█████████▉| 990/1000 [00:14<00:00, 74.27it/s][A
+  Permutations (tone_L-H%): 100%|█████████▉| 998/1000 [00:14<00:00, 74.69it/s][A
+                                                                              [ATone decoding:  50%|█████     | 3/6 [01:10<01:09, 23.12s/it]/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1780: FutureWarning: The default value for l1_ratios will change from None to (0.0,) in version 1.10. From version 1.10 onwards, only array-like with values in [0, 1] will be allowed, None will be forbidden. To avoid this warning, explicitly set a value, e.g. l1_ratios=(0,).
+  warnings.warn(
+/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1823: FutureWarning: The fitted attributes of LogisticRegressionCV will be simplified in scikit-learn 1.10 to remove redundancy. Set`use_legacy_attributes=False` to enable the new behavior now, or set it to `True` to silence this warning during the transition period while keeping the deprecated behavior for the time being. The default value of use_legacy_attributes will change from True to False in scikit-learn 1.10. See the docstring of LogisticRegressionCV for more details.
+  warnings.warn(
+
+  Permutations (tone_L-L%):   0%|          | 0/1000 [00:00<?, ?it/s][A
+  Permutations (tone_L-L%):   1%|          | 7/1000 [00:00<00:15, 65.99it/s][A
+  Permutations (tone_L-L%):   1%|▏         | 14/1000 [00:00<00:14, 66.37it/s][A
+  Permutations (tone_L-L%):   2%|▏         | 21/1000 [00:00<00:14, 66.52it/s][A
+  Permutations (tone_L-L%):   3%|▎         | 28/1000 [00:00<00:14, 66.78it/s][A
+  Permutations (tone_L-L%):   4%|▎         | 35/1000 [00:00<00:14, 66.94it/s][A
+  Permutations (tone_L-L%):   4%|▍         | 42/1000 [00:00<00:14, 65.67it/s][A
+  Permutations (tone_L-L%):   5%|▍         | 49/1000 [00:00<00:14, 65.03it/s][A
+  Permutations (tone_L-L%):   6%|▌         | 56/1000 [00:00<00:14, 64.58it/s][A
+  Permutations (tone_L-L%):   6%|▋         | 63/1000 [00:00<00:14, 64.35it/s][A
+  Permutations (tone_L-L%):   7%|▋         | 70/1000 [00:01<00:14, 64.22it/s][A
+  Permutations (tone_L-L%):   8%|▊         | 77/1000 [00:01<00:14, 64.20it/s][A
+  Permutations (tone_L-L%):   8%|▊         | 84/1000 [00:01<00:14, 64.10it/s][A
+  Permutations (tone_L-L%):   9%|▉         | 91/1000 [00:01<00:14, 64.32it/s][A
+  Permutations (tone_L-L%):  10%|▉         | 98/1000 [00:01<00:13, 64.52it/s][A
+  Permutations (tone_L-L%):  10%|█         | 105/1000 [00:01<00:13, 64.45it/s][A
+  Permutations (tone_L-L%):  11%|█         | 112/1000 [00:01<00:13, 64.25it/s][A
+  Permutations (tone_L-L%):  12%|█▏        | 119/1000 [00:01<00:13, 64.59it/s][A
+  Permutations (tone_L-L%):  13%|█▎        | 126/1000 [00:01<00:13, 64.92it/s][A
+  Permutations (tone_L-L%):  13%|█▎        | 133/1000 [00:02<00:13, 65.54it/s][A
+  Permutations (tone_L-L%):  14%|█▍        | 140/1000 [00:02<00:12, 66.80it/s][A
+  Permutations (tone_L-L%):  15%|█▍        | 147/1000 [00:02<00:12, 67.41it/s][A
+  Permutations (tone_L-L%):  15%|█▌        | 154/1000 [00:02<00:12, 67.50it/s][A
+  Permutations (tone_L-L%):  16%|█▌        | 162/1000 [00:02<00:12, 68.52it/s][A
+  Permutations (tone_L-L%):  17%|█▋        | 170/1000 [00:02<00:11, 69.17it/s][A
+  Permutations (tone_L-L%):  18%|█▊        | 177/1000 [00:02<00:11, 69.24it/s][A
+  Permutations (tone_L-L%):  18%|█▊        | 184/1000 [00:02<00:11, 68.97it/s][A
+  Permutations (tone_L-L%):  19%|█▉        | 191/1000 [00:02<00:11, 69.15it/s][A
+  Permutations (tone_L-L%):  20%|█▉        | 198/1000 [00:02<00:11, 69.05it/s][A
+  Permutations (tone_L-L%):  20%|██        | 205/1000 [00:03<00:11, 69.17it/s][A
+  Permutations (tone_L-L%):  21%|██        | 212/1000 [00:03<00:11, 68.93it/s][A
+  Permutations (tone_L-L%):  22%|██▏       | 219/1000 [00:03<00:11, 69.05it/s][A
+  Permutations (tone_L-L%):  23%|██▎       | 226/1000 [00:03<00:11, 69.24it/s][A
+  Permutations (tone_L-L%):  23%|██▎       | 234/1000 [00:03<00:11, 69.47it/s][A
+  Permutations (tone_L-L%):  24%|██▍       | 242/1000 [00:03<00:10, 70.17it/s][A
+  Permutations (tone_L-L%):  25%|██▌       | 250/1000 [00:03<00:10, 70.01it/s][A
+  Permutations (tone_L-L%):  26%|██▌       | 258/1000 [00:03<00:10, 69.99it/s][A
+  Permutations (tone_L-L%):  27%|██▋       | 266/1000 [00:03<00:10, 71.14it/s][A
+  Permutations (tone_L-L%):  27%|██▋       | 274/1000 [00:04<00:10, 72.15it/s][A
+  Permutations (tone_L-L%):  28%|██▊       | 282/1000 [00:04<00:09, 72.83it/s][A
+  Permutations (tone_L-L%):  29%|██▉       | 290/1000 [00:04<00:09, 73.76it/s][A
+  Permutations (tone_L-L%):  30%|██▉       | 298/1000 [00:04<00:09, 74.15it/s][A
+  Permutations (tone_L-L%):  31%|███       | 306/1000 [00:04<00:09, 74.26it/s][A
+  Permutations (tone_L-L%):  31%|███▏      | 314/1000 [00:04<00:09, 74.96it/s][A
+  Permutations (tone_L-L%):  32%|███▏      | 322/1000 [00:04<00:09, 74.72it/s][A
+  Permutations (tone_L-L%):  33%|███▎      | 330/1000 [00:04<00:08, 74.54it/s][A
+  Permutations (tone_L-L%):  34%|███▍      | 338/1000 [00:04<00:08, 74.92it/s][A
+  Permutations (tone_L-L%):  35%|███▍      | 346/1000 [00:05<00:08, 74.95it/s][A
+  Permutations (tone_L-L%):  35%|███▌      | 354/1000 [00:05<00:08, 74.80it/s][A
+  Permutations (tone_L-L%):  36%|███▌      | 362/1000 [00:05<00:08, 74.06it/s][A
+  Permutations (tone_L-L%):  37%|███▋      | 370/1000 [00:05<00:08, 74.26it/s][A
+  Permutations (tone_L-L%):  38%|███▊      | 378/1000 [00:05<00:08, 74.49it/s][A
+  Permutations (tone_L-L%):  39%|███▊      | 386/1000 [00:05<00:08, 74.19it/s][A
+  Permutations (tone_L-L%):  39%|███▉      | 394/1000 [00:05<00:08, 74.17it/s][A
+  Permutations (tone_L-L%):  40%|████      | 402/1000 [00:05<00:08, 74.27it/s][A
+  Permutations (tone_L-L%):  41%|████      | 410/1000 [00:05<00:07, 74.46it/s][A
+  Permutations (tone_L-L%):  42%|████▏     | 418/1000 [00:05<00:07, 74.32it/s][A
+  Permutations (tone_L-L%):  43%|████▎     | 426/1000 [00:06<00:07, 74.77it/s][A
+  Permutations (tone_L-L%):  43%|████▎     | 434/1000 [00:06<00:07, 72.93it/s][A
+  Permutations (tone_L-L%):  44%|████▍     | 442/1000 [00:06<00:07, 72.01it/s][A
+  Permutations (tone_L-L%):  45%|████▌     | 450/1000 [00:06<00:07, 71.37it/s][A
+  Permutations (tone_L-L%):  46%|████▌     | 458/1000 [00:06<00:07, 69.59it/s][A
+  Permutations (tone_L-L%):  46%|████▋     | 465/1000 [00:06<00:07, 68.42it/s][A
+  Permutations (tone_L-L%):  47%|████▋     | 472/1000 [00:06<00:07, 67.70it/s][A
+  Permutations (tone_L-L%):  48%|████▊     | 479/1000 [00:06<00:07, 67.41it/s][A
+  Permutations (tone_L-L%):  49%|████▊     | 486/1000 [00:06<00:07, 67.16it/s][A
+  Permutations (tone_L-L%):  49%|████▉     | 493/1000 [00:07<00:07, 66.96it/s][A
+  Permutations (tone_L-L%):  50%|█████     | 500/1000 [00:07<00:07, 67.10it/s][A
+  Permutations (tone_L-L%):  51%|█████     | 507/1000 [00:07<00:07, 67.16it/s][A
+  Permutations (tone_L-L%):  51%|█████▏    | 514/1000 [00:07<00:07, 67.00it/s][A
+  Permutations (tone_L-L%):  52%|█████▏    | 521/1000 [00:07<00:07, 67.07it/s][A
+  Permutations (tone_L-L%):  53%|█████▎    | 528/1000 [00:07<00:07, 67.06it/s][A
+  Permutations (tone_L-L%):  54%|█████▎    | 535/1000 [00:07<00:06, 67.05it/s][A
+  Permutations (tone_L-L%):  54%|█████▍    | 542/1000 [00:07<00:06, 67.19it/s][A
+  Permutations (tone_L-L%):  55%|█████▍    | 549/1000 [00:07<00:06, 67.27it/s][A
+  Permutations (tone_L-L%):  56%|█████▌    | 556/1000 [00:08<00:06, 67.29it/s][A
+  Permutations (tone_L-L%):  56%|█████▋    | 563/1000 [00:08<00:06, 67.16it/s][A
+  Permutations (tone_L-L%):  57%|█████▋    | 570/1000 [00:08<00:06, 66.72it/s][A
+  Permutations (tone_L-L%):  58%|█████▊    | 577/1000 [00:08<00:06, 65.72it/s][A
+  Permutations (tone_L-L%):  58%|█████▊    | 584/1000 [00:08<00:06, 64.88it/s][A
+  Permutations (tone_L-L%):  59%|█████▉    | 591/1000 [00:08<00:06, 64.29it/s][A
+  Permutations (tone_L-L%):  60%|█████▉    | 598/1000 [00:08<00:06, 63.95it/s][A
+  Permutations (tone_L-L%):  60%|██████    | 605/1000 [00:08<00:06, 63.68it/s][A
+  Permutations (tone_L-L%):  61%|██████    | 612/1000 [00:08<00:06, 63.53it/s][A
+  Permutations (tone_L-L%):  62%|██████▏   | 619/1000 [00:09<00:06, 63.40it/s][A
+  Permutations (tone_L-L%):  63%|██████▎   | 626/1000 [00:09<00:05, 63.76it/s][A
+  Permutations (tone_L-L%):  63%|██████▎   | 633/1000 [00:09<00:05, 64.26it/s][A
+  Permutations (tone_L-L%):  64%|██████▍   | 640/1000 [00:09<00:05, 64.10it/s][A
+  Permutations (tone_L-L%):  65%|██████▍   | 647/1000 [00:09<00:05, 64.17it/s][A
+  Permutations (tone_L-L%):  65%|██████▌   | 654/1000 [00:09<00:05, 64.86it/s][A
+  Permutations (tone_L-L%):  66%|██████▌   | 661/1000 [00:09<00:05, 65.64it/s][A
+  Permutations (tone_L-L%):  67%|██████▋   | 668/1000 [00:09<00:05, 65.89it/s][A
+  Permutations (tone_L-L%):  68%|██████▊   | 675/1000 [00:09<00:04, 66.59it/s][A
+  Permutations (tone_L-L%):  68%|██████▊   | 683/1000 [00:09<00:04, 67.59it/s][A
+  Permutations (tone_L-L%):  69%|██████▉   | 690/1000 [00:10<00:04, 68.14it/s][A
+  Permutations (tone_L-L%):  70%|██████▉   | 697/1000 [00:10<00:04, 68.28it/s][A
+  Permutations (tone_L-L%):  70%|███████   | 704/1000 [00:10<00:04, 68.62it/s][A
+  Permutations (tone_L-L%):  71%|███████   | 712/1000 [00:10<00:04, 69.25it/s][A
+  Permutations (tone_L-L%):  72%|███████▏  | 719/1000 [00:10<00:04, 69.25it/s][A
+  Permutations (tone_L-L%):  73%|███████▎  | 726/1000 [00:10<00:03, 69.19it/s][A
+  Permutations (tone_L-L%):  73%|███████▎  | 734/1000 [00:10<00:03, 69.43it/s][A
+  Permutations (tone_L-L%):  74%|███████▍  | 741/1000 [00:10<00:03, 69.42it/s][A
+  Permutations (tone_L-L%):  75%|███████▍  | 749/1000 [00:10<00:03, 69.76it/s][A
+  Permutations (tone_L-L%):  76%|███████▌  | 756/1000 [00:11<00:03, 69.55it/s][A
+  Permutations (tone_L-L%):  76%|███████▋  | 763/1000 [00:11<00:03, 69.61it/s][A
+  Permutations (tone_L-L%):  77%|███████▋  | 771/1000 [00:11<00:03, 70.32it/s][A
+  Permutations (tone_L-L%):  78%|███████▊  | 779/1000 [00:11<00:03, 70.39it/s][A
+  Permutations (tone_L-L%):  79%|███████▊  | 787/1000 [00:11<00:03, 70.07it/s][A
+  Permutations (tone_L-L%):  80%|███████▉  | 795/1000 [00:11<00:02, 70.98it/s][A
+  Permutations (tone_L-L%):  80%|████████  | 803/1000 [00:11<00:02, 72.34it/s][A
+  Permutations (tone_L-L%):  81%|████████  | 811/1000 [00:11<00:02, 72.69it/s][A
+  Permutations (tone_L-L%):  82%|████████▏ | 819/1000 [00:11<00:02, 73.08it/s][A
+  Permutations (tone_L-L%):  83%|████████▎ | 827/1000 [00:12<00:02, 73.49it/s][A
+  Permutations (tone_L-L%):  84%|████████▎ | 835/1000 [00:12<00:02, 73.33it/s][A
+  Permutations (tone_L-L%):  84%|████████▍ | 843/1000 [00:12<00:02, 73.32it/s][A
+  Permutations (tone_L-L%):  85%|████████▌ | 851/1000 [00:12<00:02, 73.14it/s][A
+  Permutations (tone_L-L%):  86%|████████▌ | 859/1000 [00:12<00:01, 73.34it/s][A
+  Permutations (tone_L-L%):  87%|████████▋ | 867/1000 [00:12<00:01, 73.16it/s][A
+  Permutations (tone_L-L%):  88%|████████▊ | 875/1000 [00:12<00:01, 73.55it/s][A
+  Permutations (tone_L-L%):  88%|████████▊ | 883/1000 [00:12<00:01, 74.13it/s][A
+  Permutations (tone_L-L%):  89%|████████▉ | 891/1000 [00:12<00:01, 73.73it/s][A
+  Permutations (tone_L-L%):  90%|████████▉ | 899/1000 [00:12<00:01, 73.97it/s][A
+  Permutations (tone_L-L%):  91%|█████████ | 907/1000 [00:13<00:01, 74.14it/s][A
+  Permutations (tone_L-L%):  92%|█████████▏| 915/1000 [00:13<00:01, 74.16it/s][A
+  Permutations (tone_L-L%):  92%|█████████▏| 923/1000 [00:13<00:01, 74.53it/s][A
+  Permutations (tone_L-L%):  93%|█████████▎| 931/1000 [00:13<00:00, 74.69it/s][A
+  Permutations (tone_L-L%):  94%|█████████▍| 939/1000 [00:13<00:00, 74.85it/s][A
+  Permutations (tone_L-L%):  95%|█████████▍| 947/1000 [00:13<00:00, 74.56it/s][A
+  Permutations (tone_L-L%):  96%|█████████▌| 955/1000 [00:13<00:00, 74.69it/s][A
+  Permutations (tone_L-L%):  96%|█████████▋| 963/1000 [00:13<00:00, 74.41it/s][A
+  Permutations (tone_L-L%):  97%|█████████▋| 971/1000 [00:13<00:00, 72.87it/s][A
+  Permutations (tone_L-L%):  98%|█████████▊| 979/1000 [00:14<00:00, 71.72it/s][A
+  Permutations (tone_L-L%):  99%|█████████▊| 987/1000 [00:14<00:00, 70.16it/s][A
+  Permutations (tone_L-L%): 100%|█████████▉| 995/1000 [00:14<00:00, 68.62it/s][A
+                                                                              [ATone decoding:  67%|██████▋   | 4/6 [01:34<00:47, 23.55s/it]/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1780: FutureWarning: The default value for l1_ratios will change from None to (0.0,) in version 1.10. From version 1.10 onwards, only array-like with values in [0, 1] will be allowed, None will be forbidden. To avoid this warning, explicitly set a value, e.g. l1_ratios=(0,).
+  warnings.warn(
+/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1823: FutureWarning: The fitted attributes of LogisticRegressionCV will be simplified in scikit-learn 1.10 to remove redundancy. Set`use_legacy_attributes=False` to enable the new behavior now, or set it to `True` to silence this warning during the transition period while keeping the deprecated behavior for the time being. The default value of use_legacy_attributes will change from True to False in scikit-learn 1.10. See the docstring of LogisticRegressionCV for more details.
+  warnings.warn(
+
+  Permutations (tone_LH-):   0%|          | 0/1000 [00:00<?, ?it/s][A
+  Permutations (tone_LH-):   1%|          | 7/1000 [00:00<00:14, 68.41it/s][A
+  Permutations (tone_LH-):   1%|▏         | 14/1000 [00:00<00:14, 66.79it/s][A
+  Permutations (tone_LH-):   2%|▏         | 21/1000 [00:00<00:14, 67.05it/s][A
+  Permutations (tone_LH-):   3%|▎         | 28/1000 [00:00<00:14, 66.98it/s][A
+  Permutations (tone_LH-):   4%|▎         | 35/1000 [00:00<00:14, 67.16it/s][A
+  Permutations (tone_LH-):   4%|▍         | 42/1000 [00:00<00:14, 67.01it/s][A
+  Permutations (tone_LH-):   5%|▍         | 49/1000 [00:00<00:14, 67.08it/s][A
+  Permutations (tone_LH-):   6%|▌         | 56/1000 [00:00<00:14, 67.08it/s][A
+  Permutations (tone_LH-):   6%|▋         | 63/1000 [00:00<00:13, 67.24it/s][A
+  Permutations (tone_LH-):   7%|▋         | 70/1000 [00:01<00:13, 67.38it/s][A
+  Permutations (tone_LH-):   8%|▊         | 77/1000 [00:01<00:13, 67.48it/s][A
+  Permutations (tone_LH-):   8%|▊         | 84/1000 [00:01<00:13, 67.51it/s][A
+  Permutations (tone_LH-):   9%|▉         | 91/1000 [00:01<00:13, 67.58it/s][A
+  Permutations (tone_LH-):  10%|▉         | 98/1000 [00:01<00:13, 67.60it/s][A
+  Permutations (tone_LH-):  10%|█         | 105/1000 [00:01<00:13, 67.38it/s][A
+  Permutations (tone_LH-):  11%|█         | 112/1000 [00:01<00:13, 67.45it/s][A
+  Permutations (tone_LH-):  12%|█▏        | 119/1000 [00:01<00:13, 67.53it/s][A
+  Permutations (tone_LH-):  13%|█▎        | 126/1000 [00:01<00:13, 66.28it/s][A
+  Permutations (tone_LH-):  13%|█▎        | 133/1000 [00:01<00:13, 65.63it/s][A
+  Permutations (tone_LH-):  14%|█▍        | 140/1000 [00:02<00:13, 65.35it/s][A
+  Permutations (tone_LH-):  15%|█▍        | 147/1000 [00:02<00:13, 64.92it/s][A
+  Permutations (tone_LH-):  15%|█▌        | 154/1000 [00:02<00:13, 64.72it/s][A
+  Permutations (tone_LH-):  16%|█▌        | 161/1000 [00:02<00:12, 64.62it/s][A
+  Permutations (tone_LH-):  17%|█▋        | 168/1000 [00:02<00:12, 64.62it/s][A
+  Permutations (tone_LH-):  18%|█▊        | 175/1000 [00:02<00:12, 64.71it/s][A
+  Permutations (tone_LH-):  18%|█▊        | 182/1000 [00:02<00:12, 65.03it/s][A
+  Permutations (tone_LH-):  19%|█▉        | 189/1000 [00:02<00:12, 65.44it/s][A
+  Permutations (tone_LH-):  20%|█▉        | 196/1000 [00:02<00:12, 65.17it/s][A
+  Permutations (tone_LH-):  20%|██        | 203/1000 [00:03<00:12, 65.18it/s][A
+  Permutations (tone_LH-):  21%|██        | 210/1000 [00:03<00:11, 65.87it/s][A
+  Permutations (tone_LH-):  22%|██▏       | 217/1000 [00:03<00:11, 66.56it/s][A
+  Permutations (tone_LH-):  22%|██▏       | 224/1000 [00:03<00:11, 66.78it/s][A
+  Permutations (tone_LH-):  23%|██▎       | 231/1000 [00:03<00:11, 67.39it/s][A
+  Permutations (tone_LH-):  24%|██▍       | 239/1000 [00:03<00:11, 68.38it/s][A
+  Permutations (tone_LH-):  25%|██▍       | 247/1000 [00:03<00:10, 68.92it/s][A
+  Permutations (tone_LH-):  25%|██▌       | 254/1000 [00:03<00:10, 69.17it/s][A
+  Permutations (tone_LH-):  26%|██▌       | 261/1000 [00:03<00:10, 69.17it/s][A
+  Permutations (tone_LH-):  27%|██▋       | 268/1000 [00:04<00:10, 69.25it/s][A
+  Permutations (tone_LH-):  28%|██▊       | 275/1000 [00:04<00:10, 69.32it/s][A
+  Permutations (tone_LH-):  28%|██▊       | 282/1000 [00:04<00:10, 69.34it/s][A
+  Permutations (tone_LH-):  29%|██▉       | 290/1000 [00:04<00:10, 69.71it/s][A
+  Permutations (tone_LH-):  30%|██▉       | 298/1000 [00:04<00:10, 69.93it/s][A
+  Permutations (tone_LH-):  30%|███       | 305/1000 [00:04<00:09, 69.94it/s][A
+  Permutations (tone_LH-):  31%|███▏      | 313/1000 [00:04<00:09, 70.28it/s][A
+  Permutations (tone_LH-):  32%|███▏      | 321/1000 [00:04<00:09, 70.69it/s][A
+  Permutations (tone_LH-):  33%|███▎      | 329/1000 [00:04<00:09, 70.71it/s][A
+  Permutations (tone_LH-):  34%|███▎      | 337/1000 [00:04<00:09, 70.86it/s][A
+  Permutations (tone_LH-):  34%|███▍      | 345/1000 [00:05<00:09, 70.92it/s][A
+  Permutations (tone_LH-):  35%|███▌      | 353/1000 [00:05<00:08, 71.92it/s][A
+  Permutations (tone_LH-):  36%|███▌      | 361/1000 [00:05<00:08, 72.32it/s][A
+  Permutations (tone_LH-):  37%|███▋      | 369/1000 [00:05<00:08, 73.03it/s][A
+  Permutations (tone_LH-):  38%|███▊      | 377/1000 [00:05<00:08, 73.76it/s][A
+  Permutations (tone_LH-):  38%|███▊      | 385/1000 [00:05<00:08, 73.66it/s][A
+  Permutations (tone_LH-):  39%|███▉      | 393/1000 [00:05<00:08, 73.75it/s][A
+  Permutations (tone_LH-):  40%|████      | 401/1000 [00:05<00:08, 74.18it/s][A
+  Permutations (tone_LH-):  41%|████      | 409/1000 [00:05<00:07, 74.49it/s][A
+  Permutations (tone_LH-):  42%|████▏     | 417/1000 [00:06<00:07, 74.37it/s][A
+  Permutations (tone_LH-):  42%|████▎     | 425/1000 [00:06<00:07, 74.88it/s][A
+  Permutations (tone_LH-):  43%|████▎     | 433/1000 [00:06<00:07, 74.61it/s][A
+  Permutations (tone_LH-):  44%|████▍     | 441/1000 [00:06<00:07, 74.72it/s][A
+  Permutations (tone_LH-):  45%|████▍     | 449/1000 [00:06<00:07, 75.27it/s][A
+  Permutations (tone_LH-):  46%|████▌     | 457/1000 [00:06<00:07, 75.31it/s][A
+  Permutations (tone_LH-):  46%|████▋     | 465/1000 [00:06<00:07, 75.20it/s][A
+  Permutations (tone_LH-):  47%|████▋     | 473/1000 [00:06<00:07, 74.97it/s][A
+  Permutations (tone_LH-):  48%|████▊     | 481/1000 [00:06<00:06, 75.04it/s][A
+  Permutations (tone_LH-):  49%|████▉     | 489/1000 [00:07<00:06, 75.02it/s][A
+  Permutations (tone_LH-):  50%|████▉     | 497/1000 [00:07<00:06, 75.14it/s][A
+  Permutations (tone_LH-):  50%|█████     | 505/1000 [00:07<00:06, 75.04it/s][A
+  Permutations (tone_LH-):  51%|█████▏    | 513/1000 [00:07<00:06, 74.89it/s][A
+  Permutations (tone_LH-):  52%|█████▏    | 521/1000 [00:07<00:06, 73.88it/s][A
+  Permutations (tone_LH-):  53%|█████▎    | 529/1000 [00:07<00:06, 72.32it/s][A
+  Permutations (tone_LH-):  54%|█████▎    | 537/1000 [00:07<00:06, 71.66it/s][A
+  Permutations (tone_LH-):  55%|█████▍    | 545/1000 [00:07<00:06, 70.96it/s][A
+  Permutations (tone_LH-):  55%|█████▌    | 553/1000 [00:07<00:06, 69.46it/s][A
+  Permutations (tone_LH-):  56%|█████▌    | 560/1000 [00:08<00:06, 68.59it/s][A
+  Permutations (tone_LH-):  57%|█████▋    | 567/1000 [00:08<00:06, 68.07it/s][A
+  Permutations (tone_LH-):  57%|█████▋    | 574/1000 [00:08<00:06, 67.78it/s][A
+  Permutations (tone_LH-):  58%|█████▊    | 581/1000 [00:08<00:06, 67.42it/s][A
+  Permutations (tone_LH-):  59%|█████▉    | 588/1000 [00:08<00:06, 67.19it/s][A
+  Permutations (tone_LH-):  60%|█████▉    | 595/1000 [00:08<00:06, 66.90it/s][A
+  Permutations (tone_LH-):  60%|██████    | 602/1000 [00:08<00:05, 66.86it/s][A
+  Permutations (tone_LH-):  61%|██████    | 609/1000 [00:08<00:05, 66.99it/s][A
+  Permutations (tone_LH-):  62%|██████▏   | 616/1000 [00:08<00:05, 67.24it/s][A
+  Permutations (tone_LH-):  62%|██████▏   | 623/1000 [00:08<00:05, 67.29it/s][A
+  Permutations (tone_LH-):  63%|██████▎   | 630/1000 [00:09<00:05, 67.21it/s][A
+  Permutations (tone_LH-):  64%|██████▎   | 637/1000 [00:09<00:05, 67.05it/s][A
+  Permutations (tone_LH-):  64%|██████▍   | 644/1000 [00:09<00:05, 66.85it/s][A
+  Permutations (tone_LH-):  65%|██████▌   | 651/1000 [00:09<00:05, 66.98it/s][A
+  Permutations (tone_LH-):  66%|██████▌   | 658/1000 [00:09<00:05, 66.40it/s][A
+  Permutations (tone_LH-):  66%|██████▋   | 665/1000 [00:09<00:05, 65.43it/s][A
+  Permutations (tone_LH-):  67%|██████▋   | 672/1000 [00:09<00:05, 64.73it/s][A
+  Permutations (tone_LH-):  68%|██████▊   | 679/1000 [00:09<00:04, 64.44it/s][A
+  Permutations (tone_LH-):  69%|██████▊   | 686/1000 [00:09<00:04, 64.26it/s][A
+  Permutations (tone_LH-):  69%|██████▉   | 693/1000 [00:10<00:04, 64.27it/s][A
+  Permutations (tone_LH-):  70%|███████   | 700/1000 [00:10<00:04, 64.30it/s][A
+  Permutations (tone_LH-):  71%|███████   | 707/1000 [00:10<00:04, 64.30it/s][A
+  Permutations (tone_LH-):  71%|███████▏  | 714/1000 [00:10<00:04, 64.60it/s][A
+  Permutations (tone_LH-):  72%|███████▏  | 721/1000 [00:10<00:04, 64.83it/s][A
+  Permutations (tone_LH-):  73%|███████▎  | 728/1000 [00:10<00:04, 64.82it/s][A
+  Permutations (tone_LH-):  74%|███████▎  | 735/1000 [00:10<00:04, 64.70it/s][A
+  Permutations (tone_LH-):  74%|███████▍  | 742/1000 [00:10<00:03, 65.08it/s][A
+  Permutations (tone_LH-):  75%|███████▍  | 749/1000 [00:10<00:03, 66.04it/s][A
+  Permutations (tone_LH-):  76%|███████▌  | 756/1000 [00:11<00:03, 66.42it/s][A
+  Permutations (tone_LH-):  76%|███████▋  | 763/1000 [00:11<00:03, 66.59it/s][A
+  Permutations (tone_LH-):  77%|███████▋  | 770/1000 [00:11<00:03, 66.82it/s][A
+  Permutations (tone_LH-):  78%|███████▊  | 777/1000 [00:11<00:03, 67.43it/s][A
+  Permutations (tone_LH-):  78%|███████▊  | 784/1000 [00:11<00:03, 68.07it/s][A
+  Permutations (tone_LH-):  79%|███████▉  | 792/1000 [00:11<00:03, 69.03it/s][A
+  Permutations (tone_LH-):  80%|████████  | 800/1000 [00:11<00:02, 69.75it/s][A
+  Permutations (tone_LH-):  81%|████████  | 808/1000 [00:11<00:02, 69.90it/s][A
+  Permutations (tone_LH-):  82%|████████▏ | 816/1000 [00:11<00:02, 70.04it/s][A
+  Permutations (tone_LH-):  82%|████████▏ | 824/1000 [00:11<00:02, 70.09it/s][A
+  Permutations (tone_LH-):  83%|████████▎ | 832/1000 [00:12<00:02, 70.11it/s][A
+  Permutations (tone_LH-):  84%|████████▍ | 840/1000 [00:12<00:02, 69.96it/s][A
+  Permutations (tone_LH-):  85%|████████▍ | 847/1000 [00:12<00:02, 69.93it/s][A
+  Permutations (tone_LH-):  86%|████████▌ | 855/1000 [00:12<00:02, 70.26it/s][A
+  Permutations (tone_LH-):  86%|████████▋ | 863/1000 [00:12<00:01, 70.43it/s][A
+  Permutations (tone_LH-):  87%|████████▋ | 871/1000 [00:12<00:01, 70.52it/s][A
+  Permutations (tone_LH-):  88%|████████▊ | 879/1000 [00:12<00:01, 70.66it/s][A
+  Permutations (tone_LH-):  89%|████████▊ | 887/1000 [00:12<00:01, 71.72it/s][A
+  Permutations (tone_LH-):  90%|████████▉ | 895/1000 [00:12<00:01, 72.60it/s][A
+  Permutations (tone_LH-):  90%|█████████ | 903/1000 [00:13<00:01, 73.28it/s][A
+  Permutations (tone_LH-):  91%|█████████ | 911/1000 [00:13<00:01, 73.98it/s][A
+  Permutations (tone_LH-):  92%|█████████▏| 919/1000 [00:13<00:01, 74.53it/s][A
+  Permutations (tone_LH-):  93%|█████████▎| 927/1000 [00:13<00:00, 74.96it/s][A
+  Permutations (tone_LH-):  94%|█████████▎| 935/1000 [00:13<00:00, 75.63it/s][A
+  Permutations (tone_LH-):  94%|█████████▍| 943/1000 [00:13<00:00, 75.43it/s][A
+  Permutations (tone_LH-):  95%|█████████▌| 951/1000 [00:13<00:00, 75.10it/s][A
+  Permutations (tone_LH-):  96%|█████████▌| 959/1000 [00:13<00:00, 75.47it/s][A
+  Permutations (tone_LH-):  97%|█████████▋| 967/1000 [00:13<00:00, 75.24it/s][A
+  Permutations (tone_LH-):  98%|█████████▊| 975/1000 [00:14<00:00, 75.27it/s][A
+  Permutations (tone_LH-):  98%|█████████▊| 983/1000 [00:14<00:00, 74.99it/s][A
+  Permutations (tone_LH-):  99%|█████████▉| 991/1000 [00:14<00:00, 75.59it/s][A
+  Permutations (tone_LH-): 100%|█████████▉| 999/1000 [00:14<00:00, 76.04it/s][A
+                                                                             [ATone decoding:  83%|████████▎ | 5/6 [01:56<00:22, 22.92s/it]/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1780: FutureWarning: The default value for l1_ratios will change from None to (0.0,) in version 1.10. From version 1.10 onwards, only array-like with values in [0, 1] will be allowed, None will be forbidden. To avoid this warning, explicitly set a value, e.g. l1_ratios=(0,).
+  warnings.warn(
+/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1823: FutureWarning: The fitted attributes of LogisticRegressionCV will be simplified in scikit-learn 1.10 to remove redundancy. Set`use_legacy_attributes=False` to enable the new behavior now, or set it to `True` to silence this warning during the transition period while keeping the deprecated behavior for the time being. The default value of use_legacy_attributes will change from True to False in scikit-learn 1.10. See the docstring of LogisticRegressionCV for more details.
+  warnings.warn(
+
+  Permutations (tone_LL-):   0%|          | 0/1000 [00:00<?, ?it/s][A
+  Permutations (tone_LL-):   1%|          | 7/1000 [00:00<00:14, 68.68it/s][A
+  Permutations (tone_LL-):   1%|▏         | 14/1000 [00:00<00:14, 68.45it/s][A
+  Permutations (tone_LL-):   2%|▏         | 21/1000 [00:00<00:14, 68.05it/s][A
+  Permutations (tone_LL-):   3%|▎         | 28/1000 [00:00<00:14, 66.70it/s][A
+  Permutations (tone_LL-):   4%|▎         | 35/1000 [00:00<00:14, 66.31it/s][A
+  Permutations (tone_LL-):   4%|▍         | 42/1000 [00:00<00:14, 65.97it/s][A
+  Permutations (tone_LL-):   5%|▍         | 49/1000 [00:00<00:14, 65.84it/s][A
+  Permutations (tone_LL-):   6%|▌         | 56/1000 [00:00<00:14, 65.72it/s][A
+  Permutations (tone_LL-):   6%|▋         | 63/1000 [00:00<00:14, 65.61it/s][A
+  Permutations (tone_LL-):   7%|▋         | 70/1000 [00:01<00:14, 65.67it/s][A
+  Permutations (tone_LL-):   8%|▊         | 77/1000 [00:01<00:14, 65.93it/s][A
+  Permutations (tone_LL-):   8%|▊         | 84/1000 [00:01<00:13, 65.99it/s][A
+  Permutations (tone_LL-):   9%|▉         | 91/1000 [00:01<00:13, 66.06it/s][A
+  Permutations (tone_LL-):  10%|▉         | 98/1000 [00:01<00:13, 66.11it/s][A
+  Permutations (tone_LL-):  10%|█         | 105/1000 [00:01<00:13, 65.95it/s][A
+  Permutations (tone_LL-):  11%|█         | 112/1000 [00:01<00:13, 66.03it/s][A
+  Permutations (tone_LL-):  12%|█▏        | 119/1000 [00:01<00:13, 66.15it/s][A
+  Permutations (tone_LL-):  13%|█▎        | 126/1000 [00:01<00:13, 65.20it/s][A
+  Permutations (tone_LL-):  13%|█▎        | 133/1000 [00:02<00:13, 64.50it/s][A
+  Permutations (tone_LL-):  14%|█▍        | 140/1000 [00:02<00:13, 64.19it/s][A
+  Permutations (tone_LL-):  15%|█▍        | 147/1000 [00:02<00:13, 63.69it/s][A
+  Permutations (tone_LL-):  15%|█▌        | 154/1000 [00:02<00:13, 63.43it/s][A
+  Permutations (tone_LL-):  16%|█▌        | 161/1000 [00:02<00:13, 63.03it/s][A
+  Permutations (tone_LL-):  17%|█▋        | 168/1000 [00:02<00:13, 63.12it/s][A
+  Permutations (tone_LL-):  18%|█▊        | 175/1000 [00:02<00:13, 63.26it/s][A
+  Permutations (tone_LL-):  18%|█▊        | 182/1000 [00:02<00:12, 63.46it/s][A
+  Permutations (tone_LL-):  19%|█▉        | 189/1000 [00:02<00:12, 63.72it/s][A
+  Permutations (tone_LL-):  20%|█▉        | 196/1000 [00:03<00:12, 63.53it/s][A
+  Permutations (tone_LL-):  20%|██        | 203/1000 [00:03<00:12, 63.12it/s][A
+  Permutations (tone_LL-):  21%|██        | 210/1000 [00:03<00:12, 63.52it/s][A
+  Permutations (tone_LL-):  22%|██▏       | 217/1000 [00:03<00:12, 64.51it/s][A
+  Permutations (tone_LL-):  22%|██▏       | 224/1000 [00:03<00:11, 65.17it/s][A
+  Permutations (tone_LL-):  23%|██▎       | 231/1000 [00:03<00:11, 65.39it/s][A
+  Permutations (tone_LL-):  24%|██▍       | 238/1000 [00:03<00:11, 65.33it/s][A
+  Permutations (tone_LL-):  24%|██▍       | 245/1000 [00:03<00:11, 66.51it/s][A
+  Permutations (tone_LL-):  25%|██▌       | 252/1000 [00:03<00:11, 67.16it/s][A
+  Permutations (tone_LL-):  26%|██▌       | 259/1000 [00:03<00:10, 67.90it/s][A
+  Permutations (tone_LL-):  27%|██▋       | 266/1000 [00:04<00:10, 68.22it/s][A
+  Permutations (tone_LL-):  27%|██▋       | 273/1000 [00:04<00:10, 68.56it/s][A
+  Permutations (tone_LL-):  28%|██▊       | 280/1000 [00:04<00:10, 68.57it/s][A
+  Permutations (tone_LL-):  29%|██▊       | 287/1000 [00:04<00:10, 68.83it/s][A
+  Permutations (tone_LL-):  29%|██▉       | 294/1000 [00:04<00:10, 69.09it/s][A
+  Permutations (tone_LL-):  30%|███       | 302/1000 [00:04<00:10, 69.34it/s][A
+  Permutations (tone_LL-):  31%|███       | 309/1000 [00:04<00:09, 69.48it/s][A
+  Permutations (tone_LL-):  32%|███▏      | 317/1000 [00:04<00:09, 69.76it/s][A
+  Permutations (tone_LL-):  32%|███▏      | 324/1000 [00:04<00:09, 69.82it/s][A
+  Permutations (tone_LL-):  33%|███▎      | 331/1000 [00:04<00:09, 69.66it/s][A
+  Permutations (tone_LL-):  34%|███▍      | 338/1000 [00:05<00:09, 69.21it/s][A
+  Permutations (tone_LL-):  35%|███▍      | 346/1000 [00:05<00:09, 70.04it/s][A
+  Permutations (tone_LL-):  35%|███▌      | 354/1000 [00:05<00:09, 71.04it/s][A
+  Permutations (tone_LL-):  36%|███▌      | 362/1000 [00:05<00:08, 71.12it/s][A
+  Permutations (tone_LL-):  37%|███▋      | 370/1000 [00:05<00:08, 71.73it/s][A
+  Permutations (tone_LL-):  38%|███▊      | 378/1000 [00:05<00:08, 72.46it/s][A
+  Permutations (tone_LL-):  39%|███▊      | 386/1000 [00:05<00:08, 72.45it/s][A
+  Permutations (tone_LL-):  39%|███▉      | 394/1000 [00:05<00:08, 72.62it/s][A
+  Permutations (tone_LL-):  40%|████      | 402/1000 [00:05<00:08, 72.81it/s][A
+  Permutations (tone_LL-):  41%|████      | 410/1000 [00:06<00:08, 73.12it/s][A
+  Permutations (tone_LL-):  42%|████▏     | 418/1000 [00:06<00:07, 73.03it/s][A
+  Permutations (tone_LL-):  43%|████▎     | 426/1000 [00:06<00:07, 73.58it/s][A
+  Permutations (tone_LL-):  43%|████▎     | 434/1000 [00:06<00:07, 73.03it/s][A
+  Permutations (tone_LL-):  44%|████▍     | 442/1000 [00:06<00:07, 73.32it/s][A
+  Permutations (tone_LL-):  45%|████▌     | 450/1000 [00:06<00:07, 73.75it/s][A
+  Permutations (tone_LL-):  46%|████▌     | 458/1000 [00:06<00:07, 73.88it/s][A
+  Permutations (tone_LL-):  47%|████▋     | 466/1000 [00:06<00:07, 73.53it/s][A
+  Permutations (tone_LL-):  47%|████▋     | 474/1000 [00:06<00:07, 73.59it/s][A
+  Permutations (tone_LL-):  48%|████▊     | 482/1000 [00:07<00:07, 73.46it/s][A
+  Permutations (tone_LL-):  49%|████▉     | 490/1000 [00:07<00:06, 73.78it/s][A
+  Permutations (tone_LL-):  50%|████▉     | 498/1000 [00:07<00:06, 73.91it/s][A
+  Permutations (tone_LL-):  51%|█████     | 506/1000 [00:07<00:06, 73.90it/s][A
+  Permutations (tone_LL-):  51%|█████▏    | 514/1000 [00:07<00:06, 73.29it/s][A
+  Permutations (tone_LL-):  52%|█████▏    | 522/1000 [00:07<00:06, 71.88it/s][A
+  Permutations (tone_LL-):  53%|█████▎    | 530/1000 [00:07<00:06, 70.60it/s][A
+  Permutations (tone_LL-):  54%|█████▍    | 538/1000 [00:07<00:06, 69.81it/s][A
+  Permutations (tone_LL-):  55%|█████▍    | 545/1000 [00:07<00:06, 69.27it/s][A
+  Permutations (tone_LL-):  55%|█████▌    | 552/1000 [00:08<00:06, 67.95it/s][A
+  Permutations (tone_LL-):  56%|█████▌    | 559/1000 [00:08<00:06, 66.97it/s][A
+  Permutations (tone_LL-):  57%|█████▋    | 566/1000 [00:08<00:06, 66.61it/s][A
+  Permutations (tone_LL-):  57%|█████▋    | 573/1000 [00:08<00:06, 66.47it/s][A
+  Permutations (tone_LL-):  58%|█████▊    | 580/1000 [00:08<00:06, 65.85it/s][A
+  Permutations (tone_LL-):  59%|█████▊    | 587/1000 [00:08<00:06, 65.73it/s][A
+  Permutations (tone_LL-):  59%|█████▉    | 594/1000 [00:08<00:06, 65.48it/s][A
+  Permutations (tone_LL-):  60%|██████    | 601/1000 [00:08<00:06, 65.79it/s][A
+  Permutations (tone_LL-):  61%|██████    | 608/1000 [00:08<00:05, 65.58it/s][A
+  Permutations (tone_LL-):  62%|██████▏   | 615/1000 [00:09<00:05, 65.38it/s][A
+  Permutations (tone_LL-):  62%|██████▏   | 622/1000 [00:09<00:05, 65.37it/s][A
+  Permutations (tone_LL-):  63%|██████▎   | 629/1000 [00:09<00:05, 65.46it/s][A
+  Permutations (tone_LL-):  64%|██████▎   | 636/1000 [00:09<00:05, 65.55it/s][A
+  Permutations (tone_LL-):  64%|██████▍   | 643/1000 [00:09<00:05, 65.01it/s][A
+  Permutations (tone_LL-):  65%|██████▌   | 650/1000 [00:09<00:05, 64.29it/s][A
+  Permutations (tone_LL-):  66%|██████▌   | 657/1000 [00:09<00:05, 63.67it/s][A
+  Permutations (tone_LL-):  66%|██████▋   | 664/1000 [00:09<00:05, 63.18it/s][A
+  Permutations (tone_LL-):  67%|██████▋   | 671/1000 [00:09<00:05, 62.81it/s][A
+  Permutations (tone_LL-):  68%|██████▊   | 678/1000 [00:10<00:05, 62.88it/s][A
+  Permutations (tone_LL-):  68%|██████▊   | 685/1000 [00:10<00:05, 62.89it/s][A
+  Permutations (tone_LL-):  69%|██████▉   | 692/1000 [00:10<00:04, 62.67it/s][A
+  Permutations (tone_LL-):  70%|██████▉   | 699/1000 [00:10<00:04, 62.93it/s][A
+  Permutations (tone_LL-):  71%|███████   | 706/1000 [00:10<00:04, 63.12it/s][A
+  Permutations (tone_LL-):  71%|███████▏  | 713/1000 [00:10<00:04, 63.57it/s][A
+  Permutations (tone_LL-):  72%|███████▏  | 720/1000 [00:10<00:04, 63.88it/s][A
+  Permutations (tone_LL-):  73%|███████▎  | 727/1000 [00:10<00:04, 63.71it/s][A
+  Permutations (tone_LL-):  73%|███████▎  | 734/1000 [00:10<00:04, 63.67it/s][A
+  Permutations (tone_LL-):  74%|███████▍  | 741/1000 [00:11<00:04, 64.60it/s][A
+  Permutations (tone_LL-):  75%|███████▍  | 748/1000 [00:11<00:03, 65.33it/s][A
+  Permutations (tone_LL-):  76%|███████▌  | 755/1000 [00:11<00:03, 65.67it/s][A
+  Permutations (tone_LL-):  76%|███████▌  | 762/1000 [00:11<00:03, 65.81it/s][A
+  Permutations (tone_LL-):  77%|███████▋  | 769/1000 [00:11<00:03, 66.22it/s][A
+  Permutations (tone_LL-):  78%|███████▊  | 776/1000 [00:11<00:03, 67.01it/s][A
+  Permutations (tone_LL-):  78%|███████▊  | 783/1000 [00:11<00:03, 67.57it/s][A
+  Permutations (tone_LL-):  79%|███████▉  | 790/1000 [00:11<00:03, 68.18it/s][A
+  Permutations (tone_LL-):  80%|███████▉  | 797/1000 [00:11<00:02, 68.60it/s][A
+  Permutations (tone_LL-):  80%|████████  | 805/1000 [00:11<00:02, 69.11it/s][A
+  Permutations (tone_LL-):  81%|████████  | 812/1000 [00:12<00:02, 69.02it/s][A
+  Permutations (tone_LL-):  82%|████████▏ | 819/1000 [00:12<00:02, 69.06it/s][A
+  Permutations (tone_LL-):  83%|████████▎ | 826/1000 [00:12<00:02, 69.03it/s][A
+  Permutations (tone_LL-):  83%|████████▎ | 833/1000 [00:12<00:02, 69.08it/s][A
+  Permutations (tone_LL-):  84%|████████▍ | 840/1000 [00:12<00:02, 69.14it/s][A
+  Permutations (tone_LL-):  85%|████████▍ | 848/1000 [00:12<00:02, 69.38it/s][A
+  Permutations (tone_LL-):  86%|████████▌ | 855/1000 [00:12<00:02, 69.09it/s][A
+  Permutations (tone_LL-):  86%|████████▋ | 863/1000 [00:12<00:01, 69.77it/s][A
+  Permutations (tone_LL-):  87%|████████▋ | 871/1000 [00:12<00:01, 71.01it/s][A
+  Permutations (tone_LL-):  88%|████████▊ | 879/1000 [00:12<00:01, 72.07it/s][A
+  Permutations (tone_LL-):  89%|████████▊ | 887/1000 [00:13<00:01, 72.42it/s][A
+  Permutations (tone_LL-):  90%|████████▉ | 895/1000 [00:13<00:01, 72.58it/s][A
+  Permutations (tone_LL-):  90%|█████████ | 903/1000 [00:13<00:01, 72.79it/s][A
+  Permutations (tone_LL-):  91%|█████████ | 911/1000 [00:13<00:01, 73.22it/s][A
+  Permutations (tone_LL-):  92%|█████████▏| 919/1000 [00:13<00:01, 73.61it/s][A
+  Permutations (tone_LL-):  93%|█████████▎| 927/1000 [00:13<00:00, 73.89it/s][A
+  Permutations (tone_LL-):  94%|█████████▎| 935/1000 [00:13<00:00, 74.47it/s][A
+  Permutations (tone_LL-):  94%|█████████▍| 943/1000 [00:13<00:00, 74.40it/s][A
+  Permutations (tone_LL-):  95%|█████████▌| 951/1000 [00:13<00:00, 73.98it/s][A
+  Permutations (tone_LL-):  96%|█████████▌| 959/1000 [00:14<00:00, 74.47it/s][A
+  Permutations (tone_LL-):  97%|█████████▋| 967/1000 [00:14<00:00, 74.36it/s][A
+  Permutations (tone_LL-):  98%|█████████▊| 975/1000 [00:14<00:00, 74.40it/s][A
+  Permutations (tone_LL-):  98%|█████████▊| 983/1000 [00:14<00:00, 74.36it/s][A
+  Permutations (tone_LL-):  99%|█████████▉| 991/1000 [00:14<00:00, 74.51it/s][A
+  Permutations (tone_LL-): 100%|█████████▉| 999/1000 [00:14<00:00, 74.22it/s][A
+                                                                             [ATone decoding: 100%|██████████| 6/6 [02:19<00:00, 23.07s/it]Tone decoding: 100%|██████████| 6/6 [02:19<00:00, 23.27s/it]
+Tone                AUROC  AUPRC Baseline   Prev    p_fdr  sig
+----------------------------------------------------------------------------------
+tone_H-L%           0.484  0.101    0.500  0.103   0.9880     
+tone_HL-            0.377  0.045    0.505  0.056   0.9880     
+tone_L-H%           0.416  0.125    0.497  0.151   0.9880     
+tone_L-L%           0.487  0.616    0.502  0.631   0.9880     
+tone_LH-            0.643  0.116    0.498  0.039   0.1680     
+tone_LL-            0.513  0.519    0.499  0.469   0.9880     
+
+Tone decoding complete. Results saved in ./results/tone_decoding
+=== tone_decoding neuro_analysis complete ===

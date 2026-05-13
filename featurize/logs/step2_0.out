@@ -1,0 +1,123 @@
+=== [piemanpni] sentence stress ===
+Using device: cpu
+Loading align.json…
+Loading transcript…
+Segmenting sentences…
+  55 sentences matched.
+Loading audio…
+Loading WhiStress model…
+loading model from: /scratch/network/kg8941/brain_prosody/featurize/WhiStress/whistress/weights
+  Sentence    0/54  [8.7–19.3s]  I began my illustrious career as a hard-boiled reporter in t
+    → pairs type=list, count=23
+  Sentence    1/54  [19.6–35.6s]  And one day, I’m walking toward the campus center and out co
+    → pairs type=list, count=34
+  Sentence    2/54  [36.3–70.3s]  So, I whip out my notebook and I march right up to him, I sa
+    → pairs type=list, count=99
+  Sentence    3/54  [71.9–73.4s]  And then runs away.
+    → pairs type=list, count=4
+  Sentence    4/54  [75.1–77.5s]  The Dean is covered with cream.
+    → pairs type=list, count=6
+  Sentence    5/54  [78.4–93.9s]  So, I give him a moment, and then I say, “Dean McGowan, woul
+    → pairs type=list, count=48
+  Sentence    6/54  [94.2–96.0s]  He’s a guy named Jim Dwyer.
+    → pairs type=list, count=6
+  Sentence    7/54  [96.0–99.5s]  He’s a senior and he’s a big guy, and he’s going to go on to
+    → pairs type=list, count=19
+  Sentence    8/54  [99.6–102.0s]  So, I tell him what I’ve seen, and I pitch him my story.
+    → pairs type=list, count=13
+  Sentence    9/54  [102.2–105.3s]  And he says, “Dean McGowan, that guy’s a dick.
+    → pairs type=list, count=9
+  Sentence   10/54  [105.9–110.2s]  Write it up.” And now I’m pounding out my story, and I know 
+    → pairs type=list, count=15
+  Sentence   11/54  [111.2–118.5s]  But then I start to make it better, by adding an element of 
+    → pairs type=list, count=14
+  Sentence   12/54  [118.8–124.9s]  Now, reporters call this “making stuff up,” and they, they r
+    → pairs type=list, count=13
+  Sentence   13/54  [125.9–134.5s]  But I had just seen the line crossed between assault with a 
+    → pairs type=list, count=24
+  Sentence   14/54  [134.5–137.6s]  So, the first thing I did is I gave the figure a name.
+    → pairs type=list, count=13
+  Sentence   15/54  [137.9–141.0s]  I called him Pie Man; capital P, capital M.
+    → pairs type=list, count=9
+  Sentence   16/54  [141.4–148.5s]  And I described him as a cape-wearing masked avenger, althou
+    → pairs type=list, count=14
+  Sentence   17/54  [149.3–154.8s]  And I said that as he fled the scene, he clicked his heels w
+    → pairs type=list, count=16
+  Sentence   18/54  [156.2–159.9s]  And then I gave him a catchphrase in Latin.
+    → pairs type=list, count=9
+  Sentence   19/54  [161.3–172.4s]  I said that, as he sped away, he cried, “Ego sum non an best
+    → pairs type=list, count=25
+  Sentence   20/54  [173.6–179.7s]  Uh, Fordham was a Catholic school and we all thought Latin w
+    → pairs type=list, count=18
+  Sentence   21/54  [180.4–188.7s]  And when I finish my story, I, I raced back to Dwyer, and I 
+    → pairs type=list, count=30
+  Sentence   22/54  [189.5–194.4s]  Page one.” Few days later, I get a letter.
+    → pairs type=list, count=9
+  Sentence   23/54  [194.8–198.8s]  I open it up and it says, “Dear Jim, good story.
+    → pairs type=list, count=11
+  Sentence   24/54  [198.8–199.9s]  Nice details.
+    → pairs type=list, count=2
+  Sentence   25/54  [200.9–209.9s]  If you want to see me again in action, be on the steps of Du
+    → pairs type=list, count=24
+  Sentence   26/54  [211.7–219.7s]  And I was there with a photographer for the Ram, and, sure e
+    → pairs type=list, count=20
+  Sentence   27/54  [219.8–227.4s]  And, now, Sheila Beale was different from the rest of us fla
+    → pairs type=list, count=17
+  Sentence   28/54  [228.0–230.7s]  Sheila was well-bred.
+    → pairs type=list, count=3
+  Sentence   29/54  [230.9–233.6s]  Sheila had school spirit.
+    → pairs type=list, count=4
+  Sentence   30/54  [234.7–239.0s]  Sheila was exactly the kind of student that Dean McGown want
+    → pairs type=list, count=13
+  Sentence   31/54  [239.8–253.1s]  And, actually, Sheila and the dean had recently collaborated
+    → pairs type=list, count=34
+  Sentence   32/54  [255.4–258.9s]  So, I think you know what happens next.
+    → pairs type=list, count=8
+  Sentence   33/54  [260.5–284.9s]  Pie Man emerged from behind a late night library drop box, m
+    → pairs type=list, count=60
+  Sentence   34/54  [285.6–288.6s]  And that’s what made him a sensation on campus.
+    → pairs type=list, count=9
+  Sentence   35/54  [289.1–293.8s]  People started dressing like him at parties and quoting him 
+    → pairs type=list, count=12
+  Sentence   36/54  [294.3–299.7s]  The Ram ran five major stories about Pie Man for the rest of
+    → pairs type=list, count=20
+  Sentence   37/54  [300.9–308.4s]  And on the last day of campus—sorry, the last day of classes
+    → pairs type=list, count=21
+  Sentence   38/54  [308.5–316.2s]  And as I walked in, I, I saw outta the corner of my eye Ange
+    → pairs type=list, count=29
+  Sentence   39/54  [316.2–320.0s]  And, now, Angela and I had been flirting for months.
+    → pairs type=list, count=10
+  Sentence   40/54  [320.7–330.9s]  Or, she had been—I, I actually had been flirting with her, a
+    → pairs type=list, count=27
+  Sentence   41/54  [331.7–337.8s]  So, I saw her there and made a mental note to do nothing abo
+    → pairs type=list, count=26
+  Sentence   42/54  [338.1–340.9s]  And I felt a a tap on my shoulder.
+    → pairs type=list, count=9
+  Sentence   43/54  [341.3–343.7s]  I turned around and it was her.
+    → pairs type=list, count=7
+  Sentence   44/54  [343.7–344.7s]  It was Angela.
+    → pairs type=list, count=3
+  Sentence   45/54  [345.7–353.9s]  And she said, “Jim, we were just talking about how you alway
+    → pairs type=list, count=22
+  Sentence   46/54  [354.4–366.9s]  So, we were wondering: are you Pie Man?” And I knew, I knew 
+    → pairs type=list, count=30
+  Sentence   47/54  [368.5–371.4s]  And wasn’t I really Pie Man?
+    → pairs type=list, count=6
+  Sentence   48/54  [372.5–374.9s]  Hadn’t I brought him into existence?
+    → pairs type=list, count=6
+  Sentence   49/54  [375.1–377.4s]  Didn’t she only know about him because of me?
+    → pairs type=list, count=9
+  Sentence   50/54  [378.7–385.2s]  But, actually, Angela had asked me a straightforward questio
+    → pairs type=list, count=15
+  Sentence   51/54  [385.5–386.6s]  I was not Pie Man.
+    → pairs type=list, count=5
+  Sentence   52/54  [386.8–390.0s]  As far as I knew, I had never met the guy out of costume.
+    → pairs type=list, count=14
+  Sentence   53/54  [391.6–404.2s]  So, I said, “Yes, Angela, I am Pie Man.” And she looked at m
+    → pairs type=list, count=24
+  Sentence   54/54  [405.5–408.4s]  Now buy me a beer and tell me all about it.”
+    → pairs type=list, count=11
+
+Saved 981 tokens → outputs/piemanpni/piemanpni_sentence_stress.json
+Stressed (103):   toiled Ram, elusive Dean traditionally—the—Fordham��s talking figure guy covered ��Dean comment attack?�� screw you.�� Dwyer. senior big he��s him story.
+Unstressed (878): I began my illustrious career as a hard-boiled reporter in the Bronx where I for the uh, Fordham University��s student

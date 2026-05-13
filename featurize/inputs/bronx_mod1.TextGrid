@@ -1,0 +1,5456 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 560.9995625 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "silences" 
+        xmin = 0 
+        xmax = 560.9995625 
+        intervals: size = 693 
+        intervals [1]:
+            xmin = 0 
+            xmax = 15.299781249999995 
+            text = "SIL" 
+        intervals [2]:
+            xmin = 15.299781249999995 
+            xmax = 20.475781249999997 
+            text = "" 
+        intervals [3]:
+            xmin = 20.475781249999997 
+            xmax = 20.859781249999997 
+            text = "SIL" 
+        intervals [4]:
+            xmin = 20.859781249999997 
+            xmax = 21.595781249999995 
+            text = "" 
+        intervals [5]:
+            xmin = 21.595781249999995 
+            xmax = 21.899781249999997 
+            text = "SIL" 
+        intervals [6]:
+            xmin = 21.899781249999997 
+            xmax = 22.763781249999997 
+            text = "" 
+        intervals [7]:
+            xmin = 22.763781249999997 
+            xmax = 22.899781249999997 
+            text = "SIL" 
+        intervals [8]:
+            xmin = 22.899781249999997 
+            xmax = 23.259781249999996 
+            text = "" 
+        intervals [9]:
+            xmin = 23.259781249999996 
+            xmax = 23.411781249999997 
+            text = "SIL" 
+        intervals [10]:
+            xmin = 23.411781249999997 
+            xmax = 23.883781249999995 
+            text = "" 
+        intervals [11]:
+            xmin = 23.883781249999995 
+            xmax = 25.139781249999995 
+            text = "SIL" 
+        intervals [12]:
+            xmin = 25.139781249999995 
+            xmax = 26.099781249999996 
+            text = "" 
+        intervals [13]:
+            xmin = 26.099781249999996 
+            xmax = 26.531781249999998 
+            text = "SIL" 
+        intervals [14]:
+            xmin = 26.531781249999998 
+            xmax = 27.179781249999998 
+            text = "" 
+        intervals [15]:
+            xmin = 27.179781249999998 
+            xmax = 27.451781249999996 
+            text = "SIL" 
+        intervals [16]:
+            xmin = 27.451781249999996 
+            xmax = 28.811781249999996 
+            text = "" 
+        intervals [17]:
+            xmin = 28.811781249999996 
+            xmax = 28.915781249999995 
+            text = "SIL" 
+        intervals [18]:
+            xmin = 28.915781249999995 
+            xmax = 28.987781249999998 
+            text = "" 
+        intervals [19]:
+            xmin = 28.987781249999998 
+            xmax = 29.283781249999997 
+            text = "SIL" 
+        intervals [20]:
+            xmin = 29.283781249999997 
+            xmax = 29.395781249999995 
+            text = "" 
+        intervals [21]:
+            xmin = 29.395781249999995 
+            xmax = 29.499781249999998 
+            text = "SIL" 
+        intervals [22]:
+            xmin = 29.499781249999998 
+            xmax = 30.163781249999996 
+            text = "" 
+        intervals [23]:
+            xmin = 30.163781249999996 
+            xmax = 30.531781249999998 
+            text = "SIL" 
+        intervals [24]:
+            xmin = 30.531781249999998 
+            xmax = 31.72378125 
+            text = "" 
+        intervals [25]:
+            xmin = 31.72378125 
+            xmax = 32.003781249999996 
+            text = "SIL" 
+        intervals [26]:
+            xmin = 32.003781249999996 
+            xmax = 33.107781249999995 
+            text = "" 
+        intervals [27]:
+            xmin = 33.107781249999995 
+            xmax = 33.47578124999999 
+            text = "SIL" 
+        intervals [28]:
+            xmin = 33.47578124999999 
+            xmax = 33.643781249999996 
+            text = "" 
+        intervals [29]:
+            xmin = 33.643781249999996 
+            xmax = 33.86778124999999 
+            text = "SIL" 
+        intervals [30]:
+            xmin = 33.86778124999999 
+            xmax = 34.403781249999994 
+            text = "" 
+        intervals [31]:
+            xmin = 34.403781249999994 
+            xmax = 34.747781249999996 
+            text = "SIL" 
+        intervals [32]:
+            xmin = 34.747781249999996 
+            xmax = 35.20378124999999 
+            text = "" 
+        intervals [33]:
+            xmin = 35.20378124999999 
+            xmax = 35.387781249999996 
+            text = "SIL" 
+        intervals [34]:
+            xmin = 35.387781249999996 
+            xmax = 35.659781249999995 
+            text = "" 
+        intervals [35]:
+            xmin = 35.659781249999995 
+            xmax = 36.21978124999999 
+            text = "SIL" 
+        intervals [36]:
+            xmin = 36.21978124999999 
+            xmax = 36.86778124999999 
+            text = "" 
+        intervals [37]:
+            xmin = 36.86778124999999 
+            xmax = 36.99578124999999 
+            text = "SIL" 
+        intervals [38]:
+            xmin = 36.99578124999999 
+            xmax = 37.555781249999995 
+            text = "" 
+        intervals [39]:
+            xmin = 37.555781249999995 
+            xmax = 37.851781249999995 
+            text = "SIL" 
+        intervals [40]:
+            xmin = 37.851781249999995 
+            xmax = 39.54778124999999 
+            text = "" 
+        intervals [41]:
+            xmin = 39.54778124999999 
+            xmax = 39.875781249999996 
+            text = "SIL" 
+        intervals [42]:
+            xmin = 39.875781249999996 
+            xmax = 41.427781249999995 
+            text = "" 
+        intervals [43]:
+            xmin = 41.427781249999995 
+            xmax = 41.96378125 
+            text = "SIL" 
+        intervals [44]:
+            xmin = 41.96378125 
+            xmax = 42.75578124999999 
+            text = "" 
+        intervals [45]:
+            xmin = 42.75578124999999 
+            xmax = 43.34778124999999 
+            text = "SIL" 
+        intervals [46]:
+            xmin = 43.34778124999999 
+            xmax = 44.195781249999996 
+            text = "" 
+        intervals [47]:
+            xmin = 44.195781249999996 
+            xmax = 45.451781249999996 
+            text = "SIL" 
+        intervals [48]:
+            xmin = 45.451781249999996 
+            xmax = 48.107781249999995 
+            text = "" 
+        intervals [49]:
+            xmin = 48.107781249999995 
+            xmax = 48.955781249999994 
+            text = "SIL" 
+        intervals [50]:
+            xmin = 48.955781249999994 
+            xmax = 53.15578125 
+            text = "" 
+        intervals [51]:
+            xmin = 53.15578125 
+            xmax = 53.73178124999999 
+            text = "SIL" 
+        intervals [52]:
+            xmin = 53.73178124999999 
+            xmax = 54.05978124999999 
+            text = "" 
+        intervals [53]:
+            xmin = 54.05978124999999 
+            xmax = 55.05978124999999 
+            text = "SIL" 
+        intervals [54]:
+            xmin = 55.05978124999999 
+            xmax = 55.195781249999996 
+            text = "" 
+        intervals [55]:
+            xmin = 55.195781249999996 
+            xmax = 55.363781249999995 
+            text = "SIL" 
+        intervals [56]:
+            xmin = 55.363781249999995 
+            xmax = 56.699781249999994 
+            text = "" 
+        intervals [57]:
+            xmin = 56.699781249999994 
+            xmax = 56.81978124999999 
+            text = "SIL" 
+        intervals [58]:
+            xmin = 56.81978124999999 
+            xmax = 57.43578124999999 
+            text = "" 
+        intervals [59]:
+            xmin = 57.43578124999999 
+            xmax = 58.60378124999999 
+            text = "SIL" 
+        intervals [60]:
+            xmin = 58.60378124999999 
+            xmax = 59.80378124999999 
+            text = "" 
+        intervals [61]:
+            xmin = 59.80378124999999 
+            xmax = 60.515781249999996 
+            text = "SIL" 
+        intervals [62]:
+            xmin = 60.515781249999996 
+            xmax = 61.195781249999996 
+            text = "" 
+        intervals [63]:
+            xmin = 61.195781249999996 
+            xmax = 61.37178124999999 
+            text = "SIL" 
+        intervals [64]:
+            xmin = 61.37178124999999 
+            xmax = 61.93178124999999 
+            text = "" 
+        intervals [65]:
+            xmin = 61.93178124999999 
+            xmax = 62.915781249999995 
+            text = "SIL" 
+        intervals [66]:
+            xmin = 62.915781249999995 
+            xmax = 62.94778124999999 
+            text = "" 
+        intervals [67]:
+            xmin = 62.94778124999999 
+            xmax = 63.05978124999999 
+            text = "SIL" 
+        intervals [68]:
+            xmin = 63.05978124999999 
+            xmax = 63.48378124999999 
+            text = "" 
+        intervals [69]:
+            xmin = 63.48378124999999 
+            xmax = 64.05178125 
+            text = "SIL" 
+        intervals [70]:
+            xmin = 64.05178125 
+            xmax = 65.03578125 
+            text = "" 
+        intervals [71]:
+            xmin = 65.03578125 
+            xmax = 65.74778125 
+            text = "SIL" 
+        intervals [72]:
+            xmin = 65.74778125 
+            xmax = 66.53978125 
+            text = "" 
+        intervals [73]:
+            xmin = 66.53978125 
+            xmax = 67.24378125 
+            text = "SIL" 
+        intervals [74]:
+            xmin = 67.24378125 
+            xmax = 68.46778125 
+            text = "" 
+        intervals [75]:
+            xmin = 68.46778125 
+            xmax = 69.16378125 
+            text = "SIL" 
+        intervals [76]:
+            xmin = 69.16378125 
+            xmax = 70.15578125 
+            text = "" 
+        intervals [77]:
+            xmin = 70.15578125 
+            xmax = 70.41978125 
+            text = "SIL" 
+        intervals [78]:
+            xmin = 70.41978125 
+            xmax = 70.70778125 
+            text = "" 
+        intervals [79]:
+            xmin = 70.70778125 
+            xmax = 71.64378125 
+            text = "SIL" 
+        intervals [80]:
+            xmin = 71.64378125 
+            xmax = 72.08378125 
+            text = "" 
+        intervals [81]:
+            xmin = 72.08378125 
+            xmax = 73.63578125000001 
+            text = "SIL" 
+        intervals [82]:
+            xmin = 73.63578125000001 
+            xmax = 73.74778125 
+            text = "" 
+        intervals [83]:
+            xmin = 73.74778125 
+            xmax = 73.86778125000001 
+            text = "SIL" 
+        intervals [84]:
+            xmin = 73.86778125000001 
+            xmax = 74.64378125 
+            text = "" 
+        intervals [85]:
+            xmin = 74.64378125 
+            xmax = 74.75578125 
+            text = "SIL" 
+        intervals [86]:
+            xmin = 74.75578125 
+            xmax = 78.33178125 
+            text = "" 
+        intervals [87]:
+            xmin = 78.33178125 
+            xmax = 78.73178125 
+            text = "SIL" 
+        intervals [88]:
+            xmin = 78.73178125 
+            xmax = 80.13978125 
+            text = "" 
+        intervals [89]:
+            xmin = 80.13978125 
+            xmax = 81.14778125 
+            text = "SIL" 
+        intervals [90]:
+            xmin = 81.14778125 
+            xmax = 82.23578125 
+            text = "" 
+        intervals [91]:
+            xmin = 82.23578125 
+            xmax = 82.86778125000001 
+            text = "SIL" 
+        intervals [92]:
+            xmin = 82.86778125000001 
+            xmax = 84.60378125 
+            text = "" 
+        intervals [93]:
+            xmin = 84.60378125 
+            xmax = 84.77978125 
+            text = "SIL" 
+        intervals [94]:
+            xmin = 84.77978125 
+            xmax = 86.46778125 
+            text = "" 
+        intervals [95]:
+            xmin = 86.46778125 
+            xmax = 86.63578125000001 
+            text = "SIL" 
+        intervals [96]:
+            xmin = 86.63578125000001 
+            xmax = 87.38778125 
+            text = "" 
+        intervals [97]:
+            xmin = 87.38778125 
+            xmax = 87.75578125 
+            text = "SIL" 
+        intervals [98]:
+            xmin = 87.75578125 
+            xmax = 90.75578125 
+            text = "" 
+        intervals [99]:
+            xmin = 90.75578125 
+            xmax = 91.25178125000001 
+            text = "SIL" 
+        intervals [100]:
+            xmin = 91.25178125000001 
+            xmax = 92.41978125 
+            text = "" 
+        intervals [101]:
+            xmin = 92.41978125 
+            xmax = 93.11578125 
+            text = "SIL" 
+        intervals [102]:
+            xmin = 93.11578125 
+            xmax = 95.69178125 
+            text = "" 
+        intervals [103]:
+            xmin = 95.69178125 
+            xmax = 96.31578125 
+            text = "SIL" 
+        intervals [104]:
+            xmin = 96.31578125 
+            xmax = 97.76378125000001 
+            text = "" 
+        intervals [105]:
+            xmin = 97.76378125000001 
+            xmax = 97.89178125000001 
+            text = "SIL" 
+        intervals [106]:
+            xmin = 97.89178125000001 
+            xmax = 98.63578125000001 
+            text = "" 
+        intervals [107]:
+            xmin = 98.63578125000001 
+            xmax = 98.78778125 
+            text = "SIL" 
+        intervals [108]:
+            xmin = 98.78778125 
+            xmax = 99.15578125 
+            text = "" 
+        intervals [109]:
+            xmin = 99.15578125 
+            xmax = 99.33978125 
+            text = "SIL" 
+        intervals [110]:
+            xmin = 99.33978125 
+            xmax = 100.02778125 
+            text = "" 
+        intervals [111]:
+            xmin = 100.02778125 
+            xmax = 100.13178125 
+            text = "SIL" 
+        intervals [112]:
+            xmin = 100.13178125 
+            xmax = 100.93178125 
+            text = "" 
+        intervals [113]:
+            xmin = 100.93178125 
+            xmax = 101.05178125 
+            text = "SIL" 
+        intervals [114]:
+            xmin = 101.05178125 
+            xmax = 102.19578125 
+            text = "" 
+        intervals [115]:
+            xmin = 102.19578125 
+            xmax = 102.58778125 
+            text = "SIL" 
+        intervals [116]:
+            xmin = 102.58778125 
+            xmax = 103.98778125 
+            text = "" 
+        intervals [117]:
+            xmin = 103.98778125 
+            xmax = 104.12378125000001 
+            text = "SIL" 
+        intervals [118]:
+            xmin = 104.12378125000001 
+            xmax = 106.63578125000001 
+            text = "" 
+        intervals [119]:
+            xmin = 106.63578125000001 
+            xmax = 107.06778125 
+            text = "SIL" 
+        intervals [120]:
+            xmin = 107.06778125 
+            xmax = 109.18778125 
+            text = "" 
+        intervals [121]:
+            xmin = 109.18778125 
+            xmax = 109.79578125 
+            text = "SIL" 
+        intervals [122]:
+            xmin = 109.79578125 
+            xmax = 110.60378125 
+            text = "" 
+        intervals [123]:
+            xmin = 110.60378125 
+            xmax = 110.72378125 
+            text = "SIL" 
+        intervals [124]:
+            xmin = 110.72378125 
+            xmax = 111.09978125 
+            text = "" 
+        intervals [125]:
+            xmin = 111.09978125 
+            xmax = 111.24378125 
+            text = "SIL" 
+        intervals [126]:
+            xmin = 111.24378125 
+            xmax = 111.75578125 
+            text = "" 
+        intervals [127]:
+            xmin = 111.75578125 
+            xmax = 111.89978125 
+            text = "SIL" 
+        intervals [128]:
+            xmin = 111.89978125 
+            xmax = 112.16378125 
+            text = "" 
+        intervals [129]:
+            xmin = 112.16378125 
+            xmax = 112.33978125 
+            text = "SIL" 
+        intervals [130]:
+            xmin = 112.33978125 
+            xmax = 113.09178125 
+            text = "" 
+        intervals [131]:
+            xmin = 113.09178125 
+            xmax = 113.19578125 
+            text = "SIL" 
+        intervals [132]:
+            xmin = 113.19578125 
+            xmax = 113.39578125 
+            text = "" 
+        intervals [133]:
+            xmin = 113.39578125 
+            xmax = 113.52378125 
+            text = "SIL" 
+        intervals [134]:
+            xmin = 113.52378125 
+            xmax = 114.04378125 
+            text = "" 
+        intervals [135]:
+            xmin = 114.04378125 
+            xmax = 114.66778125 
+            text = "SIL" 
+        intervals [136]:
+            xmin = 114.66778125 
+            xmax = 115.81178125 
+            text = "" 
+        intervals [137]:
+            xmin = 115.81178125 
+            xmax = 117.00378125 
+            text = "SIL" 
+        intervals [138]:
+            xmin = 117.00378125 
+            xmax = 117.03578125 
+            text = "" 
+        intervals [139]:
+            xmin = 117.03578125 
+            xmax = 117.29978125 
+            text = "SIL" 
+        intervals [140]:
+            xmin = 117.29978125 
+            xmax = 117.69178125 
+            text = "" 
+        intervals [141]:
+            xmin = 117.69178125 
+            xmax = 118.60378125 
+            text = "SIL" 
+        intervals [142]:
+            xmin = 118.60378125 
+            xmax = 119.45178125 
+            text = "" 
+        intervals [143]:
+            xmin = 119.45178125 
+            xmax = 120.67578125 
+            text = "SIL" 
+        intervals [144]:
+            xmin = 120.67578125 
+            xmax = 123.53178125000001 
+            text = "" 
+        intervals [145]:
+            xmin = 123.53178125000001 
+            xmax = 123.68378125 
+            text = "SIL" 
+        intervals [146]:
+            xmin = 123.68378125 
+            xmax = 124.03578125 
+            text = "" 
+        intervals [147]:
+            xmin = 124.03578125 
+            xmax = 124.56378125 
+            text = "SIL" 
+        intervals [148]:
+            xmin = 124.56378125 
+            xmax = 126.58778125 
+            text = "" 
+        intervals [149]:
+            xmin = 126.58778125 
+            xmax = 126.99578125000001 
+            text = "SIL" 
+        intervals [150]:
+            xmin = 126.99578125000001 
+            xmax = 128.42778124999998 
+            text = "" 
+        intervals [151]:
+            xmin = 128.42778124999998 
+            xmax = 128.55578125 
+            text = "SIL" 
+        intervals [152]:
+            xmin = 128.55578125 
+            xmax = 129.18778125 
+            text = "" 
+        intervals [153]:
+            xmin = 129.18778125 
+            xmax = 129.62778125 
+            text = "SIL" 
+        intervals [154]:
+            xmin = 129.62778125 
+            xmax = 130.12378124999998 
+            text = "" 
+        intervals [155]:
+            xmin = 130.12378124999998 
+            xmax = 130.45978125 
+            text = "SIL" 
+        intervals [156]:
+            xmin = 130.45978125 
+            xmax = 131.21178125 
+            text = "" 
+        intervals [157]:
+            xmin = 131.21178125 
+            xmax = 131.57178125 
+            text = "SIL" 
+        intervals [158]:
+            xmin = 131.57178125 
+            xmax = 132.21178125 
+            text = "" 
+        intervals [159]:
+            xmin = 132.21178125 
+            xmax = 132.45178124999998 
+            text = "SIL" 
+        intervals [160]:
+            xmin = 132.45178124999998 
+            xmax = 132.75578124999998 
+            text = "" 
+        intervals [161]:
+            xmin = 132.75578124999998 
+            xmax = 133.79578124999998 
+            text = "SIL" 
+        intervals [162]:
+            xmin = 133.79578124999998 
+            xmax = 135.57178125 
+            text = "" 
+        intervals [163]:
+            xmin = 135.57178125 
+            xmax = 135.69178125 
+            text = "SIL" 
+        intervals [164]:
+            xmin = 135.69178125 
+            xmax = 135.97978125 
+            text = "" 
+        intervals [165]:
+            xmin = 135.97978125 
+            xmax = 136.11578125 
+            text = "SIL" 
+        intervals [166]:
+            xmin = 136.11578125 
+            xmax = 137.36378125 
+            text = "" 
+        intervals [167]:
+            xmin = 137.36378125 
+            xmax = 137.48378125 
+            text = "SIL" 
+        intervals [168]:
+            xmin = 137.48378125 
+            xmax = 137.69178125 
+            text = "" 
+        intervals [169]:
+            xmin = 137.69178125 
+            xmax = 137.94778125 
+            text = "SIL" 
+        intervals [170]:
+            xmin = 137.94778125 
+            xmax = 138.10778125 
+            text = "" 
+        intervals [171]:
+            xmin = 138.10778125 
+            xmax = 138.21978124999998 
+            text = "SIL" 
+        intervals [172]:
+            xmin = 138.21978124999998 
+            xmax = 138.48378125 
+            text = "" 
+        intervals [173]:
+            xmin = 138.48378125 
+            xmax = 139.59578125 
+            text = "SIL" 
+        intervals [174]:
+            xmin = 139.59578125 
+            xmax = 140.02778124999998 
+            text = "" 
+        intervals [175]:
+            xmin = 140.02778124999998 
+            xmax = 140.83578125 
+            text = "SIL" 
+        intervals [176]:
+            xmin = 140.83578125 
+            xmax = 141.93178125 
+            text = "" 
+        intervals [177]:
+            xmin = 141.93178125 
+            xmax = 142.05978125 
+            text = "SIL" 
+        intervals [178]:
+            xmin = 142.05978125 
+            xmax = 143.05178124999998 
+            text = "" 
+        intervals [179]:
+            xmin = 143.05178124999998 
+            xmax = 143.33978125 
+            text = "SIL" 
+        intervals [180]:
+            xmin = 143.33978125 
+            xmax = 143.57978125 
+            text = "" 
+        intervals [181]:
+            xmin = 143.57978125 
+            xmax = 143.69978125 
+            text = "SIL" 
+        intervals [182]:
+            xmin = 143.69978125 
+            xmax = 144.09978124999998 
+            text = "" 
+        intervals [183]:
+            xmin = 144.09978124999998 
+            xmax = 145.16378125 
+            text = "SIL" 
+        intervals [184]:
+            xmin = 145.16378125 
+            xmax = 147.59578125 
+            text = "" 
+        intervals [185]:
+            xmin = 147.59578125 
+            xmax = 148.09978124999998 
+            text = "SIL" 
+        intervals [186]:
+            xmin = 148.09978124999998 
+            xmax = 149.09178125 
+            text = "" 
+        intervals [187]:
+            xmin = 149.09178125 
+            xmax = 149.28378124999998 
+            text = "SIL" 
+        intervals [188]:
+            xmin = 149.28378124999998 
+            xmax = 150.41978125 
+            text = "" 
+        intervals [189]:
+            xmin = 150.41978125 
+            xmax = 150.99578125 
+            text = "SIL" 
+        intervals [190]:
+            xmin = 150.99578125 
+            xmax = 152.46778125 
+            text = "" 
+        intervals [191]:
+            xmin = 152.46778125 
+            xmax = 152.60378125 
+            text = "SIL" 
+        intervals [192]:
+            xmin = 152.60378125 
+            xmax = 154.29978125 
+            text = "" 
+        intervals [193]:
+            xmin = 154.29978125 
+            xmax = 154.46778125 
+            text = "SIL" 
+        intervals [194]:
+            xmin = 154.46778125 
+            xmax = 155.24378124999998 
+            text = "" 
+        intervals [195]:
+            xmin = 155.24378124999998 
+            xmax = 155.81178125 
+            text = "SIL" 
+        intervals [196]:
+            xmin = 155.81178125 
+            xmax = 156.37178125 
+            text = "" 
+        intervals [197]:
+            xmin = 156.37178125 
+            xmax = 156.77978124999998 
+            text = "SIL" 
+        intervals [198]:
+            xmin = 156.77978124999998 
+            xmax = 160.29178124999999 
+            text = "" 
+        intervals [199]:
+            xmin = 160.29178124999999 
+            xmax = 160.40378124999998 
+            text = "SIL" 
+        intervals [200]:
+            xmin = 160.40378124999998 
+            xmax = 160.65978124999998 
+            text = "" 
+        intervals [201]:
+            xmin = 160.65978124999998 
+            xmax = 161.23578125 
+            text = "SIL" 
+        intervals [202]:
+            xmin = 161.23578125 
+            xmax = 162.42778124999998 
+            text = "" 
+        intervals [203]:
+            xmin = 162.42778124999998 
+            xmax = 162.59578125 
+            text = "SIL" 
+        intervals [204]:
+            xmin = 162.59578125 
+            xmax = 163.65178125 
+            text = "" 
+        intervals [205]:
+            xmin = 163.65178125 
+            xmax = 163.78778125 
+            text = "SIL" 
+        intervals [206]:
+            xmin = 163.78778125 
+            xmax = 164.13978125 
+            text = "" 
+        intervals [207]:
+            xmin = 164.13978125 
+            xmax = 164.24378124999998 
+            text = "SIL" 
+        intervals [208]:
+            xmin = 164.24378124999998 
+            xmax = 165.98778124999998 
+            text = "" 
+        intervals [209]:
+            xmin = 165.98778124999998 
+            xmax = 166.25978124999997 
+            text = "SIL" 
+        intervals [210]:
+            xmin = 166.25978124999997 
+            xmax = 166.48378125 
+            text = "" 
+        intervals [211]:
+            xmin = 166.48378125 
+            xmax = 166.59578125 
+            text = "SIL" 
+        intervals [212]:
+            xmin = 166.59578125 
+            xmax = 167.43578125 
+            text = "" 
+        intervals [213]:
+            xmin = 167.43578125 
+            xmax = 167.77978124999998 
+            text = "SIL" 
+        intervals [214]:
+            xmin = 167.77978124999998 
+            xmax = 168.76378125 
+            text = "" 
+        intervals [215]:
+            xmin = 168.76378125 
+            xmax = 169.21978124999998 
+            text = "SIL" 
+        intervals [216]:
+            xmin = 169.21978124999998 
+            xmax = 169.81978124999998 
+            text = "" 
+        intervals [217]:
+            xmin = 169.81978124999998 
+            xmax = 169.93978124999998 
+            text = "SIL" 
+        intervals [218]:
+            xmin = 169.93978124999998 
+            xmax = 171.09978124999998 
+            text = "" 
+        intervals [219]:
+            xmin = 171.09978124999998 
+            xmax = 171.89978125 
+            text = "SIL" 
+        intervals [220]:
+            xmin = 171.89978125 
+            xmax = 172.66778125 
+            text = "" 
+        intervals [221]:
+            xmin = 172.66778125 
+            xmax = 173.55578125 
+            text = "SIL" 
+        intervals [222]:
+            xmin = 173.55578125 
+            xmax = 174.21178125 
+            text = "" 
+        intervals [223]:
+            xmin = 174.21178125 
+            xmax = 174.35578124999998 
+            text = "SIL" 
+        intervals [224]:
+            xmin = 174.35578124999998 
+            xmax = 174.85978125 
+            text = "" 
+        intervals [225]:
+            xmin = 174.85978125 
+            xmax = 175.45178124999998 
+            text = "SIL" 
+        intervals [226]:
+            xmin = 175.45178124999998 
+            xmax = 175.81978124999998 
+            text = "" 
+        intervals [227]:
+            xmin = 175.81978124999998 
+            xmax = 175.93978124999998 
+            text = "SIL" 
+        intervals [228]:
+            xmin = 175.93978124999998 
+            xmax = 176.13178125 
+            text = "" 
+        intervals [229]:
+            xmin = 176.13178125 
+            xmax = 177.03578124999999 
+            text = "SIL" 
+        intervals [230]:
+            xmin = 177.03578124999999 
+            xmax = 177.68378124999998 
+            text = "" 
+        intervals [231]:
+            xmin = 177.68378124999998 
+            xmax = 178.09978124999998 
+            text = "SIL" 
+        intervals [232]:
+            xmin = 178.09978124999998 
+            xmax = 178.86778124999998 
+            text = "" 
+        intervals [233]:
+            xmin = 178.86778124999998 
+            xmax = 180.22778125 
+            text = "SIL" 
+        intervals [234]:
+            xmin = 180.22778125 
+            xmax = 181.08378125 
+            text = "" 
+        intervals [235]:
+            xmin = 181.08378125 
+            xmax = 182.93178125 
+            text = "SIL" 
+        intervals [236]:
+            xmin = 182.93178125 
+            xmax = 183.37978124999998 
+            text = "" 
+        intervals [237]:
+            xmin = 183.37978124999998 
+            xmax = 184.37178125 
+            text = "SIL" 
+        intervals [238]:
+            xmin = 184.37178125 
+            xmax = 184.92378125 
+            text = "" 
+        intervals [239]:
+            xmin = 184.92378125 
+            xmax = 185.53178125 
+            text = "SIL" 
+        intervals [240]:
+            xmin = 185.53178125 
+            xmax = 186.97178125 
+            text = "" 
+        intervals [241]:
+            xmin = 186.97178125 
+            xmax = 187.42778124999998 
+            text = "SIL" 
+        intervals [242]:
+            xmin = 187.42778124999998 
+            xmax = 187.76378125 
+            text = "" 
+        intervals [243]:
+            xmin = 187.76378125 
+            xmax = 189.28378124999998 
+            text = "SIL" 
+        intervals [244]:
+            xmin = 189.28378124999998 
+            xmax = 192.09978124999998 
+            text = "" 
+        intervals [245]:
+            xmin = 192.09978124999998 
+            xmax = 192.77178124999998 
+            text = "SIL" 
+        intervals [246]:
+            xmin = 192.77178124999998 
+            xmax = 193.65178125 
+            text = "" 
+        intervals [247]:
+            xmin = 193.65178125 
+            xmax = 193.87578125 
+            text = "SIL" 
+        intervals [248]:
+            xmin = 193.87578125 
+            xmax = 196.03578124999999 
+            text = "" 
+        intervals [249]:
+            xmin = 196.03578124999999 
+            xmax = 196.49978124999998 
+            text = "SIL" 
+        intervals [250]:
+            xmin = 196.49978124999998 
+            xmax = 197.54778124999999 
+            text = "" 
+        intervals [251]:
+            xmin = 197.54778124999999 
+            xmax = 197.84378124999998 
+            text = "SIL" 
+        intervals [252]:
+            xmin = 197.84378124999998 
+            xmax = 199.97978125 
+            text = "" 
+        intervals [253]:
+            xmin = 199.97978125 
+            xmax = 200.27578125 
+            text = "SIL" 
+        intervals [254]:
+            xmin = 200.27578125 
+            xmax = 202.25178125 
+            text = "" 
+        intervals [255]:
+            xmin = 202.25178125 
+            xmax = 202.83578125 
+            text = "SIL" 
+        intervals [256]:
+            xmin = 202.83578125 
+            xmax = 203.09978124999998 
+            text = "" 
+        intervals [257]:
+            xmin = 203.09978124999998 
+            xmax = 203.44378125 
+            text = "SIL" 
+        intervals [258]:
+            xmin = 203.44378125 
+            xmax = 204.73978125 
+            text = "" 
+        intervals [259]:
+            xmin = 204.73978125 
+            xmax = 205.15578125 
+            text = "SIL" 
+        intervals [260]:
+            xmin = 205.15578125 
+            xmax = 206.03578124999999 
+            text = "" 
+        intervals [261]:
+            xmin = 206.03578124999999 
+            xmax = 206.15578125 
+            text = "SIL" 
+        intervals [262]:
+            xmin = 206.15578125 
+            xmax = 207.65978124999998 
+            text = "" 
+        intervals [263]:
+            xmin = 207.65978124999998 
+            xmax = 207.85178125 
+            text = "SIL" 
+        intervals [264]:
+            xmin = 207.85178125 
+            xmax = 208.24378124999998 
+            text = "" 
+        intervals [265]:
+            xmin = 208.24378124999998 
+            xmax = 208.60378125 
+            text = "SIL" 
+        intervals [266]:
+            xmin = 208.60378125 
+            xmax = 211.97978125 
+            text = "" 
+        intervals [267]:
+            xmin = 211.97978125 
+            xmax = 212.56378124999998 
+            text = "SIL" 
+        intervals [268]:
+            xmin = 212.56378124999998 
+            xmax = 213.03578124999999 
+            text = "" 
+        intervals [269]:
+            xmin = 213.03578124999999 
+            xmax = 213.27578125 
+            text = "SIL" 
+        intervals [270]:
+            xmin = 213.27578125 
+            xmax = 213.46778125 
+            text = "" 
+        intervals [271]:
+            xmin = 213.46778125 
+            xmax = 213.57978125 
+            text = "SIL" 
+        intervals [272]:
+            xmin = 213.57978125 
+            xmax = 213.80378125 
+            text = "" 
+        intervals [273]:
+            xmin = 213.80378125 
+            xmax = 214.80378125 
+            text = "SIL" 
+        intervals [274]:
+            xmin = 214.80378125 
+            xmax = 215.58778124999998 
+            text = "" 
+        intervals [275]:
+            xmin = 215.58778124999998 
+            xmax = 215.73178124999998 
+            text = "SIL" 
+        intervals [276]:
+            xmin = 215.73178124999998 
+            xmax = 216.04378125 
+            text = "" 
+        intervals [277]:
+            xmin = 216.04378125 
+            xmax = 217.83578125 
+            text = "SIL" 
+        intervals [278]:
+            xmin = 217.83578125 
+            xmax = 219.04378125 
+            text = "" 
+        intervals [279]:
+            xmin = 219.04378125 
+            xmax = 219.49978124999998 
+            text = "SIL" 
+        intervals [280]:
+            xmin = 219.49978124999998 
+            xmax = 219.80378125 
+            text = "" 
+        intervals [281]:
+            xmin = 219.80378125 
+            xmax = 219.99578125 
+            text = "SIL" 
+        intervals [282]:
+            xmin = 219.99578125 
+            xmax = 220.46778125 
+            text = "" 
+        intervals [283]:
+            xmin = 220.46778125 
+            xmax = 220.57978125 
+            text = "SIL" 
+        intervals [284]:
+            xmin = 220.57978125 
+            xmax = 220.65978124999998 
+            text = "" 
+        intervals [285]:
+            xmin = 220.65978124999998 
+            xmax = 221.87578125 
+            text = "SIL" 
+        intervals [286]:
+            xmin = 221.87578125 
+            xmax = 223.97178125 
+            text = "" 
+        intervals [287]:
+            xmin = 223.97178125 
+            xmax = 224.14778124999998 
+            text = "SIL" 
+        intervals [288]:
+            xmin = 224.14778124999998 
+            xmax = 225.41178125 
+            text = "" 
+        intervals [289]:
+            xmin = 225.41178125 
+            xmax = 225.77978124999998 
+            text = "SIL" 
+        intervals [290]:
+            xmin = 225.77978124999998 
+            xmax = 227.45978125 
+            text = "" 
+        intervals [291]:
+            xmin = 227.45978125 
+            xmax = 227.83578125 
+            text = "SIL" 
+        intervals [292]:
+            xmin = 227.83578125 
+            xmax = 230.62778125 
+            text = "" 
+        intervals [293]:
+            xmin = 230.62778125 
+            xmax = 230.81178125 
+            text = "SIL" 
+        intervals [294]:
+            xmin = 230.81178125 
+            xmax = 231.25978125 
+            text = "" 
+        intervals [295]:
+            xmin = 231.25978125 
+            xmax = 231.36378125 
+            text = "SIL" 
+        intervals [296]:
+            xmin = 231.36378125 
+            xmax = 231.75578124999998 
+            text = "" 
+        intervals [297]:
+            xmin = 231.75578124999998 
+            xmax = 232.09178125 
+            text = "SIL" 
+        intervals [298]:
+            xmin = 232.09178125 
+            xmax = 232.81978124999998 
+            text = "" 
+        intervals [299]:
+            xmin = 232.81978124999998 
+            xmax = 232.97978125 
+            text = "SIL" 
+        intervals [300]:
+            xmin = 232.97978125 
+            xmax = 233.49978124999998 
+            text = "" 
+        intervals [301]:
+            xmin = 233.49978124999998 
+            xmax = 233.60378125 
+            text = "SIL" 
+        intervals [302]:
+            xmin = 233.60378125 
+            xmax = 233.75578124999998 
+            text = "" 
+        intervals [303]:
+            xmin = 233.75578124999998 
+            xmax = 234.77178125 
+            text = "SIL" 
+        intervals [304]:
+            xmin = 234.77178125 
+            xmax = 235.24378124999998 
+            text = "" 
+        intervals [305]:
+            xmin = 235.24378124999998 
+            xmax = 235.38778125 
+            text = "SIL" 
+        intervals [306]:
+            xmin = 235.38778125 
+            xmax = 236.85978125 
+            text = "" 
+        intervals [307]:
+            xmin = 236.85978125 
+            xmax = 236.99578125 
+            text = "SIL" 
+        intervals [308]:
+            xmin = 236.99578125 
+            xmax = 238.13978125 
+            text = "" 
+        intervals [309]:
+            xmin = 238.13978125 
+            xmax = 238.31578125 
+            text = "SIL" 
+        intervals [310]:
+            xmin = 238.31578125 
+            xmax = 239.03578124999999 
+            text = "" 
+        intervals [311]:
+            xmin = 239.03578124999999 
+            xmax = 239.53978125 
+            text = "SIL" 
+        intervals [312]:
+            xmin = 239.53978125 
+            xmax = 239.95578125 
+            text = "" 
+        intervals [313]:
+            xmin = 239.95578125 
+            xmax = 240.08378125 
+            text = "SIL" 
+        intervals [314]:
+            xmin = 240.08378125 
+            xmax = 241.98778124999998 
+            text = "" 
+        intervals [315]:
+            xmin = 241.98778124999998 
+            xmax = 242.32378125 
+            text = "SIL" 
+        intervals [316]:
+            xmin = 242.32378125 
+            xmax = 243.59578125 
+            text = "" 
+        intervals [317]:
+            xmin = 243.59578125 
+            xmax = 244.11578125 
+            text = "SIL" 
+        intervals [318]:
+            xmin = 244.11578125 
+            xmax = 246.37178125 
+            text = "" 
+        intervals [319]:
+            xmin = 246.37178125 
+            xmax = 246.99578125 
+            text = "SIL" 
+        intervals [320]:
+            xmin = 246.99578125 
+            xmax = 248.96378124999998 
+            text = "" 
+        intervals [321]:
+            xmin = 248.96378124999998 
+            xmax = 249.12378124999998 
+            text = "SIL" 
+        intervals [322]:
+            xmin = 249.12378124999998 
+            xmax = 251.17978125 
+            text = "" 
+        intervals [323]:
+            xmin = 251.17978125 
+            xmax = 251.31578125 
+            text = "SIL" 
+        intervals [324]:
+            xmin = 251.31578125 
+            xmax = 252.97178125 
+            text = "" 
+        intervals [325]:
+            xmin = 252.97178125 
+            xmax = 253.49978124999998 
+            text = "SIL" 
+        intervals [326]:
+            xmin = 253.49978124999998 
+            xmax = 254.13178125 
+            text = "" 
+        intervals [327]:
+            xmin = 254.13178125 
+            xmax = 254.23578125 
+            text = "SIL" 
+        intervals [328]:
+            xmin = 254.23578125 
+            xmax = 254.90778125 
+            text = "" 
+        intervals [329]:
+            xmin = 254.90778125 
+            xmax = 255.23578125 
+            text = "SIL" 
+        intervals [330]:
+            xmin = 255.23578125 
+            xmax = 255.75578124999998 
+            text = "" 
+        intervals [331]:
+            xmin = 255.75578124999998 
+            xmax = 255.89978125 
+            text = "SIL" 
+        intervals [332]:
+            xmin = 255.89978125 
+            xmax = 256.08378125 
+            text = "" 
+        intervals [333]:
+            xmin = 256.08378125 
+            xmax = 257.16378125 
+            text = "SIL" 
+        intervals [334]:
+            xmin = 257.16378125 
+            xmax = 258.09178125 
+            text = "" 
+        intervals [335]:
+            xmin = 258.09178125 
+            xmax = 258.49978125 
+            text = "SIL" 
+        intervals [336]:
+            xmin = 258.49978125 
+            xmax = 259.86778125 
+            text = "" 
+        intervals [337]:
+            xmin = 259.86778125 
+            xmax = 261.52378125 
+            text = "SIL" 
+        intervals [338]:
+            xmin = 261.52378125 
+            xmax = 264.20378125 
+            text = "" 
+        intervals [339]:
+            xmin = 264.20378125 
+            xmax = 264.30778125 
+            text = "SIL" 
+        intervals [340]:
+            xmin = 264.30778125 
+            xmax = 265.36378125000005 
+            text = "" 
+        intervals [341]:
+            xmin = 265.36378125000005 
+            xmax = 265.46778125000003 
+            text = "SIL" 
+        intervals [342]:
+            xmin = 265.46778125000003 
+            xmax = 265.88378125 
+            text = "" 
+        intervals [343]:
+            xmin = 265.88378125 
+            xmax = 266.45178125 
+            text = "SIL" 
+        intervals [344]:
+            xmin = 266.45178125 
+            xmax = 272.20378125 
+            text = "" 
+        intervals [345]:
+            xmin = 272.20378125 
+            xmax = 272.77178125 
+            text = "SIL" 
+        intervals [346]:
+            xmin = 272.77178125 
+            xmax = 275.23578125 
+            text = "" 
+        intervals [347]:
+            xmin = 275.23578125 
+            xmax = 275.87578125000005 
+            text = "SIL" 
+        intervals [348]:
+            xmin = 275.87578125000005 
+            xmax = 276.69178125 
+            text = "" 
+        intervals [349]:
+            xmin = 276.69178125 
+            xmax = 277.19578125000004 
+            text = "SIL" 
+        intervals [350]:
+            xmin = 277.19578125000004 
+            xmax = 279.81178125 
+            text = "" 
+        intervals [351]:
+            xmin = 279.81178125 
+            xmax = 279.94778125 
+            text = "SIL" 
+        intervals [352]:
+            xmin = 279.94778125 
+            xmax = 280.40378125 
+            text = "" 
+        intervals [353]:
+            xmin = 280.40378125 
+            xmax = 280.94778125 
+            text = "SIL" 
+        intervals [354]:
+            xmin = 280.94778125 
+            xmax = 282.24378125000004 
+            text = "" 
+        intervals [355]:
+            xmin = 282.24378125000004 
+            xmax = 282.42778125 
+            text = "SIL" 
+        intervals [356]:
+            xmin = 282.42778125 
+            xmax = 282.81178125 
+            text = "" 
+        intervals [357]:
+            xmin = 282.81178125 
+            xmax = 282.92378125000005 
+            text = "SIL" 
+        intervals [358]:
+            xmin = 282.92378125000005 
+            xmax = 283.65178125 
+            text = "" 
+        intervals [359]:
+            xmin = 283.65178125 
+            xmax = 285.08378125 
+            text = "SIL" 
+        intervals [360]:
+            xmin = 285.08378125 
+            xmax = 286.23578125 
+            text = "" 
+        intervals [361]:
+            xmin = 286.23578125 
+            xmax = 286.57978125 
+            text = "SIL" 
+        intervals [362]:
+            xmin = 286.57978125 
+            xmax = 287.76378125 
+            text = "" 
+        intervals [363]:
+            xmin = 287.76378125 
+            xmax = 288.01978125 
+            text = "SIL" 
+        intervals [364]:
+            xmin = 288.01978125 
+            xmax = 288.47578125 
+            text = "" 
+        intervals [365]:
+            xmin = 288.47578125 
+            xmax = 288.88378125 
+            text = "SIL" 
+        intervals [366]:
+            xmin = 288.88378125 
+            xmax = 289.19578125000004 
+            text = "" 
+        intervals [367]:
+            xmin = 289.19578125000004 
+            xmax = 289.29978125 
+            text = "SIL" 
+        intervals [368]:
+            xmin = 289.29978125 
+            xmax = 289.91578125 
+            text = "" 
+        intervals [369]:
+            xmin = 289.91578125 
+            xmax = 290.32378125 
+            text = "SIL" 
+        intervals [370]:
+            xmin = 290.32378125 
+            xmax = 290.89978125000005 
+            text = "" 
+        intervals [371]:
+            xmin = 290.89978125000005 
+            xmax = 291.73178125000004 
+            text = "SIL" 
+        intervals [372]:
+            xmin = 291.73178125000004 
+            xmax = 292.93978125 
+            text = "" 
+        intervals [373]:
+            xmin = 292.93978125 
+            xmax = 293.66778125 
+            text = "SIL" 
+        intervals [374]:
+            xmin = 293.66778125 
+            xmax = 296.19578125000004 
+            text = "" 
+        intervals [375]:
+            xmin = 296.19578125000004 
+            xmax = 296.71578125 
+            text = "SIL" 
+        intervals [376]:
+            xmin = 296.71578125 
+            xmax = 299.13978125 
+            text = "" 
+        intervals [377]:
+            xmin = 299.13978125 
+            xmax = 299.81178125 
+            text = "SIL" 
+        intervals [378]:
+            xmin = 299.81178125 
+            xmax = 300.52378125 
+            text = "" 
+        intervals [379]:
+            xmin = 300.52378125 
+            xmax = 300.88378125 
+            text = "SIL" 
+        intervals [380]:
+            xmin = 300.88378125 
+            xmax = 302.41978125 
+            text = "" 
+        intervals [381]:
+            xmin = 302.41978125 
+            xmax = 303.00378125000003 
+            text = "SIL" 
+        intervals [382]:
+            xmin = 303.00378125000003 
+            xmax = 305.40378125 
+            text = "" 
+        intervals [383]:
+            xmin = 305.40378125 
+            xmax = 306.50778125 
+            text = "SIL" 
+        intervals [384]:
+            xmin = 306.50778125 
+            xmax = 307.06778125 
+            text = "" 
+        intervals [385]:
+            xmin = 307.06778125 
+            xmax = 308.11578125 
+            text = "SIL" 
+        intervals [386]:
+            xmin = 308.11578125 
+            xmax = 309.13978125 
+            text = "" 
+        intervals [387]:
+            xmin = 309.13978125 
+            xmax = 309.24378125000004 
+            text = "SIL" 
+        intervals [388]:
+            xmin = 309.24378125000004 
+            xmax = 309.87578125000005 
+            text = "" 
+        intervals [389]:
+            xmin = 309.87578125000005 
+            xmax = 310.25178125 
+            text = "SIL" 
+        intervals [390]:
+            xmin = 310.25178125 
+            xmax = 311.02778125000003 
+            text = "" 
+        intervals [391]:
+            xmin = 311.02778125000003 
+            xmax = 312.17178125000004 
+            text = "SIL" 
+        intervals [392]:
+            xmin = 312.17178125000004 
+            xmax = 313.46778125000003 
+            text = "" 
+        intervals [393]:
+            xmin = 313.46778125000003 
+            xmax = 313.86778125 
+            text = "SIL" 
+        intervals [394]:
+            xmin = 313.86778125 
+            xmax = 314.85178125000004 
+            text = "" 
+        intervals [395]:
+            xmin = 314.85178125000004 
+            xmax = 315.17978125 
+            text = "SIL" 
+        intervals [396]:
+            xmin = 315.17978125 
+            xmax = 316.07578125000003 
+            text = "" 
+        intervals [397]:
+            xmin = 316.07578125000003 
+            xmax = 318.34778125 
+            text = "SIL" 
+        intervals [398]:
+            xmin = 318.34778125 
+            xmax = 324.60378125 
+            text = "" 
+        intervals [399]:
+            xmin = 324.60378125 
+            xmax = 325.02778125000003 
+            text = "SIL" 
+        intervals [400]:
+            xmin = 325.02778125000003 
+            xmax = 325.29178125000004 
+            text = "" 
+        intervals [401]:
+            xmin = 325.29178125000004 
+            xmax = 325.50778125 
+            text = "SIL" 
+        intervals [402]:
+            xmin = 325.50778125 
+            xmax = 327.52378125 
+            text = "" 
+        intervals [403]:
+            xmin = 327.52378125 
+            xmax = 327.93978125 
+            text = "SIL" 
+        intervals [404]:
+            xmin = 327.93978125 
+            xmax = 328.98778125 
+            text = "" 
+        intervals [405]:
+            xmin = 328.98778125 
+            xmax = 329.15578125 
+            text = "SIL" 
+        intervals [406]:
+            xmin = 329.15578125 
+            xmax = 331.25178125 
+            text = "" 
+        intervals [407]:
+            xmin = 331.25178125 
+            xmax = 331.42778125 
+            text = "SIL" 
+        intervals [408]:
+            xmin = 331.42778125 
+            xmax = 331.70778125000004 
+            text = "" 
+        intervals [409]:
+            xmin = 331.70778125000004 
+            xmax = 332.13178125 
+            text = "SIL" 
+        intervals [410]:
+            xmin = 332.13178125 
+            xmax = 332.59578125 
+            text = "" 
+        intervals [411]:
+            xmin = 332.59578125 
+            xmax = 332.99578125 
+            text = "SIL" 
+        intervals [412]:
+            xmin = 332.99578125 
+            xmax = 335.02778125000003 
+            text = "" 
+        intervals [413]:
+            xmin = 335.02778125000003 
+            xmax = 335.16378125 
+            text = "SIL" 
+        intervals [414]:
+            xmin = 335.16378125 
+            xmax = 336.29178125000004 
+            text = "" 
+        intervals [415]:
+            xmin = 336.29178125000004 
+            xmax = 336.45978125000005 
+            text = "SIL" 
+        intervals [416]:
+            xmin = 336.45978125000005 
+            xmax = 337.13178125 
+            text = "" 
+        intervals [417]:
+            xmin = 337.13178125 
+            xmax = 337.25178125 
+            text = "SIL" 
+        intervals [418]:
+            xmin = 337.25178125 
+            xmax = 338.09178125 
+            text = "" 
+        intervals [419]:
+            xmin = 338.09178125 
+            xmax = 338.63578125000004 
+            text = "SIL" 
+        intervals [420]:
+            xmin = 338.63578125000004 
+            xmax = 341.18778125 
+            text = "" 
+        intervals [421]:
+            xmin = 341.18778125 
+            xmax = 341.29978125 
+            text = "SIL" 
+        intervals [422]:
+            xmin = 341.29978125 
+            xmax = 341.62778125 
+            text = "" 
+        intervals [423]:
+            xmin = 341.62778125 
+            xmax = 341.81978125 
+            text = "SIL" 
+        intervals [424]:
+            xmin = 341.81978125 
+            xmax = 342.14778125000004 
+            text = "" 
+        intervals [425]:
+            xmin = 342.14778125000004 
+            xmax = 342.77178125 
+            text = "SIL" 
+        intervals [426]:
+            xmin = 342.77178125 
+            xmax = 343.00378125000003 
+            text = "" 
+        intervals [427]:
+            xmin = 343.00378125000003 
+            xmax = 343.11578125 
+            text = "SIL" 
+        intervals [428]:
+            xmin = 343.11578125 
+            xmax = 343.41978125 
+            text = "" 
+        intervals [429]:
+            xmin = 343.41978125 
+            xmax = 343.76378125 
+            text = "SIL" 
+        intervals [430]:
+            xmin = 343.76378125 
+            xmax = 344.18778125 
+            text = "" 
+        intervals [431]:
+            xmin = 344.18778125 
+            xmax = 344.61178125000004 
+            text = "SIL" 
+        intervals [432]:
+            xmin = 344.61178125000004 
+            xmax = 349.13178125 
+            text = "" 
+        intervals [433]:
+            xmin = 349.13178125 
+            xmax = 349.49978125 
+            text = "SIL" 
+        intervals [434]:
+            xmin = 349.49978125 
+            xmax = 351.17178125000004 
+            text = "" 
+        intervals [435]:
+            xmin = 351.17178125000004 
+            xmax = 351.75578125000004 
+            text = "SIL" 
+        intervals [436]:
+            xmin = 351.75578125000004 
+            xmax = 353.46778125000003 
+            text = "" 
+        intervals [437]:
+            xmin = 353.46778125000003 
+            xmax = 353.61178125000004 
+            text = "SIL" 
+        intervals [438]:
+            xmin = 353.61178125000004 
+            xmax = 353.97978125000003 
+            text = "" 
+        intervals [439]:
+            xmin = 353.97978125000003 
+            xmax = 354.17978125 
+            text = "SIL" 
+        intervals [440]:
+            xmin = 354.17978125 
+            xmax = 354.90778125 
+            text = "" 
+        intervals [441]:
+            xmin = 354.90778125 
+            xmax = 356.57178125 
+            text = "SIL" 
+        intervals [442]:
+            xmin = 356.57178125 
+            xmax = 357.13978125 
+            text = "" 
+        intervals [443]:
+            xmin = 357.13978125 
+            xmax = 357.81178125 
+            text = "SIL" 
+        intervals [444]:
+            xmin = 357.81178125 
+            xmax = 358.24378125000004 
+            text = "" 
+        intervals [445]:
+            xmin = 358.24378125000004 
+            xmax = 358.49978125 
+            text = "SIL" 
+        intervals [446]:
+            xmin = 358.49978125 
+            xmax = 358.53178125 
+            text = "" 
+        intervals [447]:
+            xmin = 358.53178125 
+            xmax = 358.77978125000004 
+            text = "SIL" 
+        intervals [448]:
+            xmin = 358.77978125000004 
+            xmax = 360.21178125 
+            text = "" 
+        intervals [449]:
+            xmin = 360.21178125 
+            xmax = 360.85178125000004 
+            text = "SIL" 
+        intervals [450]:
+            xmin = 360.85178125000004 
+            xmax = 361.92378125000005 
+            text = "" 
+        intervals [451]:
+            xmin = 361.92378125000005 
+            xmax = 362.07578125000003 
+            text = "SIL" 
+        intervals [452]:
+            xmin = 362.07578125000003 
+            xmax = 362.79578125 
+            text = "" 
+        intervals [453]:
+            xmin = 362.79578125 
+            xmax = 362.89978125000005 
+            text = "SIL" 
+        intervals [454]:
+            xmin = 362.89978125000005 
+            xmax = 363.04378125 
+            text = "" 
+        intervals [455]:
+            xmin = 363.04378125 
+            xmax = 363.17178125000004 
+            text = "SIL" 
+        intervals [456]:
+            xmin = 363.17178125000004 
+            xmax = 363.36378125000005 
+            text = "" 
+        intervals [457]:
+            xmin = 363.36378125000005 
+            xmax = 364.61978125 
+            text = "SIL" 
+        intervals [458]:
+            xmin = 364.61978125 
+            xmax = 364.79578125 
+            text = "" 
+        intervals [459]:
+            xmin = 364.79578125 
+            xmax = 364.91578125 
+            text = "SIL" 
+        intervals [460]:
+            xmin = 364.91578125 
+            xmax = 365.28378125 
+            text = "" 
+        intervals [461]:
+            xmin = 365.28378125 
+            xmax = 365.89978125000005 
+            text = "SIL" 
+        intervals [462]:
+            xmin = 365.89978125000005 
+            xmax = 366.64378125 
+            text = "" 
+        intervals [463]:
+            xmin = 366.64378125 
+            xmax = 367.91578125 
+            text = "SIL" 
+        intervals [464]:
+            xmin = 367.91578125 
+            xmax = 369.09978125000004 
+            text = "" 
+        intervals [465]:
+            xmin = 369.09978125000004 
+            xmax = 369.20378125 
+            text = "SIL" 
+        intervals [466]:
+            xmin = 369.20378125 
+            xmax = 371.02778125000003 
+            text = "" 
+        intervals [467]:
+            xmin = 371.02778125000003 
+            xmax = 371.25978125 
+            text = "SIL" 
+        intervals [468]:
+            xmin = 371.25978125 
+            xmax = 372.95578125000003 
+            text = "" 
+        intervals [469]:
+            xmin = 372.95578125000003 
+            xmax = 373.17178125000004 
+            text = "SIL" 
+        intervals [470]:
+            xmin = 373.17178125000004 
+            xmax = 374.17978125 
+            text = "" 
+        intervals [471]:
+            xmin = 374.17978125 
+            xmax = 375.09178125 
+            text = "SIL" 
+        intervals [472]:
+            xmin = 375.09178125 
+            xmax = 375.85978125 
+            text = "" 
+        intervals [473]:
+            xmin = 375.85978125 
+            xmax = 377.20378125 
+            text = "SIL" 
+        intervals [474]:
+            xmin = 377.20378125 
+            xmax = 378.94778125000005 
+            text = "" 
+        intervals [475]:
+            xmin = 378.94778125000005 
+            xmax = 379.61178125000004 
+            text = "SIL" 
+        intervals [476]:
+            xmin = 379.61178125000004 
+            xmax = 381.03578125 
+            text = "" 
+        intervals [477]:
+            xmin = 381.03578125 
+            xmax = 381.98778125 
+            text = "SIL" 
+        intervals [478]:
+            xmin = 381.98778125 
+            xmax = 384.57178125 
+            text = "" 
+        intervals [479]:
+            xmin = 384.57178125 
+            xmax = 384.77978125000004 
+            text = "SIL" 
+        intervals [480]:
+            xmin = 384.77978125000004 
+            xmax = 385.18778125 
+            text = "" 
+        intervals [481]:
+            xmin = 385.18778125 
+            xmax = 385.32378125 
+            text = "SIL" 
+        intervals [482]:
+            xmin = 385.32378125 
+            xmax = 385.70778125000004 
+            text = "" 
+        intervals [483]:
+            xmin = 385.70778125000004 
+            xmax = 385.94778125000005 
+            text = "SIL" 
+        intervals [484]:
+            xmin = 385.94778125000005 
+            xmax = 386.19578125000004 
+            text = "" 
+        intervals [485]:
+            xmin = 386.19578125000004 
+            xmax = 387.24378125000004 
+            text = "SIL" 
+        intervals [486]:
+            xmin = 387.24378125000004 
+            xmax = 388.53978125000003 
+            text = "" 
+        intervals [487]:
+            xmin = 388.53978125000003 
+            xmax = 389.65978125000004 
+            text = "SIL" 
+        intervals [488]:
+            xmin = 389.65978125000004 
+            xmax = 390.86778125 
+            text = "" 
+        intervals [489]:
+            xmin = 390.86778125 
+            xmax = 391.63578125000004 
+            text = "SIL" 
+        intervals [490]:
+            xmin = 391.63578125000004 
+            xmax = 392.35578125 
+            text = "" 
+        intervals [491]:
+            xmin = 392.35578125 
+            xmax = 392.55578125 
+            text = "SIL" 
+        intervals [492]:
+            xmin = 392.55578125 
+            xmax = 393.53178125 
+            text = "" 
+        intervals [493]:
+            xmin = 393.53178125 
+            xmax = 393.87578125000005 
+            text = "SIL" 
+        intervals [494]:
+            xmin = 393.87578125000005 
+            xmax = 394.53978125000003 
+            text = "" 
+        intervals [495]:
+            xmin = 394.53978125000003 
+            xmax = 395.73978125 
+            text = "SIL" 
+        intervals [496]:
+            xmin = 395.73978125 
+            xmax = 396.46778125000003 
+            text = "" 
+        intervals [497]:
+            xmin = 396.46778125000003 
+            xmax = 396.61178125000004 
+            text = "SIL" 
+        intervals [498]:
+            xmin = 396.61178125000004 
+            xmax = 396.64378125 
+            text = "" 
+        intervals [499]:
+            xmin = 396.64378125 
+            xmax = 397.49178125000003 
+            text = "SIL" 
+        intervals [500]:
+            xmin = 397.49178125000003 
+            xmax = 398.37178125 
+            text = "" 
+        intervals [501]:
+            xmin = 398.37178125 
+            xmax = 399.10778125 
+            text = "SIL" 
+        intervals [502]:
+            xmin = 399.10778125 
+            xmax = 399.95578125000003 
+            text = "" 
+        intervals [503]:
+            xmin = 399.95578125000003 
+            xmax = 400.09978125000004 
+            text = "SIL" 
+        intervals [504]:
+            xmin = 400.09978125000004 
+            xmax = 401.29178125000004 
+            text = "" 
+        intervals [505]:
+            xmin = 401.29178125000004 
+            xmax = 401.42778125 
+            text = "SIL" 
+        intervals [506]:
+            xmin = 401.42778125 
+            xmax = 402.48378125000005 
+            text = "" 
+        intervals [507]:
+            xmin = 402.48378125000005 
+            xmax = 403.40378125 
+            text = "SIL" 
+        intervals [508]:
+            xmin = 403.40378125 
+            xmax = 403.65178125 
+            text = "" 
+        intervals [509]:
+            xmin = 403.65178125 
+            xmax = 403.77978125000004 
+            text = "SIL" 
+        intervals [510]:
+            xmin = 403.77978125000004 
+            xmax = 406.05978125 
+            text = "" 
+        intervals [511]:
+            xmin = 406.05978125 
+            xmax = 406.54778125 
+            text = "SIL" 
+        intervals [512]:
+            xmin = 406.54778125 
+            xmax = 408.96378125 
+            text = "" 
+        intervals [513]:
+            xmin = 408.96378125 
+            xmax = 409.93978125 
+            text = "SIL" 
+        intervals [514]:
+            xmin = 409.93978125 
+            xmax = 410.30778125 
+            text = "" 
+        intervals [515]:
+            xmin = 410.30778125 
+            xmax = 410.43578125000005 
+            text = "SIL" 
+        intervals [516]:
+            xmin = 410.43578125000005 
+            xmax = 411.39578125 
+            text = "" 
+        intervals [517]:
+            xmin = 411.39578125 
+            xmax = 411.73178125000004 
+            text = "SIL" 
+        intervals [518]:
+            xmin = 411.73178125000004 
+            xmax = 412.86778125 
+            text = "" 
+        intervals [519]:
+            xmin = 412.86778125 
+            xmax = 413.06778125 
+            text = "SIL" 
+        intervals [520]:
+            xmin = 413.06778125 
+            xmax = 413.46778125000003 
+            text = "" 
+        intervals [521]:
+            xmin = 413.46778125000003 
+            xmax = 413.77178125 
+            text = "SIL" 
+        intervals [522]:
+            xmin = 413.77178125 
+            xmax = 413.89978125000005 
+            text = "" 
+        intervals [523]:
+            xmin = 413.89978125000005 
+            xmax = 414.00378125000003 
+            text = "SIL" 
+        intervals [524]:
+            xmin = 414.00378125000003 
+            xmax = 414.18778125 
+            text = "" 
+        intervals [525]:
+            xmin = 414.18778125 
+            xmax = 416.23578125 
+            text = "SIL" 
+        intervals [526]:
+            xmin = 416.23578125 
+            xmax = 419.63578125000004 
+            text = "" 
+        intervals [527]:
+            xmin = 419.63578125000004 
+            xmax = 419.76378125 
+            text = "SIL" 
+        intervals [528]:
+            xmin = 419.76378125 
+            xmax = 421.59578125 
+            text = "" 
+        intervals [529]:
+            xmin = 421.59578125 
+            xmax = 421.98778125 
+            text = "SIL" 
+        intervals [530]:
+            xmin = 421.98778125 
+            xmax = 422.46778125000003 
+            text = "" 
+        intervals [531]:
+            xmin = 422.46778125000003 
+            xmax = 422.86778125 
+            text = "SIL" 
+        intervals [532]:
+            xmin = 422.86778125 
+            xmax = 424.63578125000004 
+            text = "" 
+        intervals [533]:
+            xmin = 424.63578125000004 
+            xmax = 425.25978125 
+            text = "SIL" 
+        intervals [534]:
+            xmin = 425.25978125 
+            xmax = 426.85978125 
+            text = "" 
+        intervals [535]:
+            xmin = 426.85978125 
+            xmax = 427.29178125000004 
+            text = "SIL" 
+        intervals [536]:
+            xmin = 427.29178125000004 
+            xmax = 429.15578125 
+            text = "" 
+        intervals [537]:
+            xmin = 429.15578125 
+            xmax = 429.79578125 
+            text = "SIL" 
+        intervals [538]:
+            xmin = 429.79578125 
+            xmax = 432.07578125000003 
+            text = "" 
+        intervals [539]:
+            xmin = 432.07578125000003 
+            xmax = 432.59578125 
+            text = "SIL" 
+        intervals [540]:
+            xmin = 432.59578125 
+            xmax = 433.64378125 
+            text = "" 
+        intervals [541]:
+            xmin = 433.64378125 
+            xmax = 433.81978125 
+            text = "SIL" 
+        intervals [542]:
+            xmin = 433.81978125 
+            xmax = 435.09178125 
+            text = "" 
+        intervals [543]:
+            xmin = 435.09178125 
+            xmax = 435.49178125000003 
+            text = "SIL" 
+        intervals [544]:
+            xmin = 435.49178125000003 
+            xmax = 436.25178125 
+            text = "" 
+        intervals [545]:
+            xmin = 436.25178125 
+            xmax = 436.37978125 
+            text = "SIL" 
+        intervals [546]:
+            xmin = 436.37978125 
+            xmax = 436.86778125 
+            text = "" 
+        intervals [547]:
+            xmin = 436.86778125 
+            xmax = 436.97978125000003 
+            text = "SIL" 
+        intervals [548]:
+            xmin = 436.97978125000003 
+            xmax = 437.53178125 
+            text = "" 
+        intervals [549]:
+            xmin = 437.53178125 
+            xmax = 438.11578125 
+            text = "SIL" 
+        intervals [550]:
+            xmin = 438.11578125 
+            xmax = 438.37178125 
+            text = "" 
+        intervals [551]:
+            xmin = 438.37178125 
+            xmax = 438.52378125 
+            text = "SIL" 
+        intervals [552]:
+            xmin = 438.52378125 
+            xmax = 439.57978125 
+            text = "" 
+        intervals [553]:
+            xmin = 439.57978125 
+            xmax = 439.93178125000003 
+            text = "SIL" 
+        intervals [554]:
+            xmin = 439.93178125000003 
+            xmax = 441.49178125000003 
+            text = "" 
+        intervals [555]:
+            xmin = 441.49178125000003 
+            xmax = 441.88378125 
+            text = "SIL" 
+        intervals [556]:
+            xmin = 441.88378125 
+            xmax = 442.52378125 
+            text = "" 
+        intervals [557]:
+            xmin = 442.52378125 
+            xmax = 443.33978125000004 
+            text = "SIL" 
+        intervals [558]:
+            xmin = 443.33978125000004 
+            xmax = 447.67578125 
+            text = "" 
+        intervals [559]:
+            xmin = 447.67578125 
+            xmax = 447.78778125 
+            text = "SIL" 
+        intervals [560]:
+            xmin = 447.78778125 
+            xmax = 448.53178125000005 
+            text = "" 
+        intervals [561]:
+            xmin = 448.53178125000005 
+            xmax = 449.72378125 
+            text = "SIL" 
+        intervals [562]:
+            xmin = 449.72378125 
+            xmax = 450.36378125000005 
+            text = "" 
+        intervals [563]:
+            xmin = 450.36378125000005 
+            xmax = 450.65978125000004 
+            text = "SIL" 
+        intervals [564]:
+            xmin = 450.65978125000004 
+            xmax = 451.54778125 
+            text = "" 
+        intervals [565]:
+            xmin = 451.54778125 
+            xmax = 451.94778125000005 
+            text = "SIL" 
+        intervals [566]:
+            xmin = 451.94778125000005 
+            xmax = 453.14778125000004 
+            text = "" 
+        intervals [567]:
+            xmin = 453.14778125000004 
+            xmax = 453.26778125000004 
+            text = "SIL" 
+        intervals [568]:
+            xmin = 453.26778125000004 
+            xmax = 453.84378125 
+            text = "" 
+        intervals [569]:
+            xmin = 453.84378125 
+            xmax = 454.26778125000004 
+            text = "SIL" 
+        intervals [570]:
+            xmin = 454.26778125000004 
+            xmax = 455.24378125000004 
+            text = "" 
+        intervals [571]:
+            xmin = 455.24378125000004 
+            xmax = 455.35578125 
+            text = "SIL" 
+        intervals [572]:
+            xmin = 455.35578125 
+            xmax = 456.37178125 
+            text = "" 
+        intervals [573]:
+            xmin = 456.37178125 
+            xmax = 456.77178125 
+            text = "SIL" 
+        intervals [574]:
+            xmin = 456.77178125 
+            xmax = 458.30778125 
+            text = "" 
+        intervals [575]:
+            xmin = 458.30778125 
+            xmax = 458.78778125 
+            text = "SIL" 
+        intervals [576]:
+            xmin = 458.78778125 
+            xmax = 459.24378125000004 
+            text = "" 
+        intervals [577]:
+            xmin = 459.24378125000004 
+            xmax = 459.37978125 
+            text = "SIL" 
+        intervals [578]:
+            xmin = 459.37978125 
+            xmax = 461.14778125000004 
+            text = "" 
+        intervals [579]:
+            xmin = 461.14778125000004 
+            xmax = 461.25178125 
+            text = "SIL" 
+        intervals [580]:
+            xmin = 461.25178125 
+            xmax = 461.40378125 
+            text = "" 
+        intervals [581]:
+            xmin = 461.40378125 
+            xmax = 462.27578125 
+            text = "SIL" 
+        intervals [582]:
+            xmin = 462.27578125 
+            xmax = 462.46778125000003 
+            text = "" 
+        intervals [583]:
+            xmin = 462.46778125000003 
+            xmax = 463.46778125000003 
+            text = "SIL" 
+        intervals [584]:
+            xmin = 463.46778125000003 
+            xmax = 464.07578125000003 
+            text = "" 
+        intervals [585]:
+            xmin = 464.07578125000003 
+            xmax = 466.14778125000004 
+            text = "SIL" 
+        intervals [586]:
+            xmin = 466.14778125000004 
+            xmax = 469.29178125000004 
+            text = "" 
+        intervals [587]:
+            xmin = 469.29178125000004 
+            xmax = 469.55578125 
+            text = "SIL" 
+        intervals [588]:
+            xmin = 469.55578125 
+            xmax = 469.85978125 
+            text = "" 
+        intervals [589]:
+            xmin = 469.85978125 
+            xmax = 470.05178125000003 
+            text = "SIL" 
+        intervals [590]:
+            xmin = 470.05178125000003 
+            xmax = 470.57178125 
+            text = "" 
+        intervals [591]:
+            xmin = 470.57178125 
+            xmax = 470.67578125 
+            text = "SIL" 
+        intervals [592]:
+            xmin = 470.67578125 
+            xmax = 473.94778125000005 
+            text = "" 
+        intervals [593]:
+            xmin = 473.94778125000005 
+            xmax = 474.76378125 
+            text = "SIL" 
+        intervals [594]:
+            xmin = 474.76378125 
+            xmax = 475.13178125 
+            text = "" 
+        intervals [595]:
+            xmin = 475.13178125 
+            xmax = 475.75578125000004 
+            text = "SIL" 
+        intervals [596]:
+            xmin = 475.75578125000004 
+            xmax = 476.29978125 
+            text = "" 
+        intervals [597]:
+            xmin = 476.29978125 
+            xmax = 477.44378125000003 
+            text = "SIL" 
+        intervals [598]:
+            xmin = 477.44378125000003 
+            xmax = 478.53178125000005 
+            text = "" 
+        intervals [599]:
+            xmin = 478.53178125000005 
+            xmax = 478.67578125 
+            text = "SIL" 
+        intervals [600]:
+            xmin = 478.67578125 
+            xmax = 479.34778125 
+            text = "" 
+        intervals [601]:
+            xmin = 479.34778125 
+            xmax = 479.93978125 
+            text = "SIL" 
+        intervals [602]:
+            xmin = 479.93978125 
+            xmax = 480.30778125 
+            text = "" 
+        intervals [603]:
+            xmin = 480.30778125 
+            xmax = 480.72378125 
+            text = "SIL" 
+        intervals [604]:
+            xmin = 480.72378125 
+            xmax = 483.79578125 
+            text = "" 
+        intervals [605]:
+            xmin = 483.79578125 
+            xmax = 484.17178125000004 
+            text = "SIL" 
+        intervals [606]:
+            xmin = 484.17178125000004 
+            xmax = 484.23578125 
+            text = "" 
+        intervals [607]:
+            xmin = 484.23578125 
+            xmax = 484.36378125000005 
+            text = "SIL" 
+        intervals [608]:
+            xmin = 484.36378125000005 
+            xmax = 485.14778125000004 
+            text = "" 
+        intervals [609]:
+            xmin = 485.14778125000004 
+            xmax = 485.59578125 
+            text = "SIL" 
+        intervals [610]:
+            xmin = 485.59578125 
+            xmax = 486.09178125 
+            text = "" 
+        intervals [611]:
+            xmin = 486.09178125 
+            xmax = 486.20378125 
+            text = "SIL" 
+        intervals [612]:
+            xmin = 486.20378125 
+            xmax = 487.07578125000003 
+            text = "" 
+        intervals [613]:
+            xmin = 487.07578125000003 
+            xmax = 487.21178125 
+            text = "SIL" 
+        intervals [614]:
+            xmin = 487.21178125 
+            xmax = 488.14778125000004 
+            text = "" 
+        intervals [615]:
+            xmin = 488.14778125000004 
+            xmax = 488.41978125 
+            text = "SIL" 
+        intervals [616]:
+            xmin = 488.41978125 
+            xmax = 489.69178125 
+            text = "" 
+        intervals [617]:
+            xmin = 489.69178125 
+            xmax = 490.09178125 
+            text = "SIL" 
+        intervals [618]:
+            xmin = 490.09178125 
+            xmax = 492.45178125 
+            text = "" 
+        intervals [619]:
+            xmin = 492.45178125 
+            xmax = 492.77978125000004 
+            text = "SIL" 
+        intervals [620]:
+            xmin = 492.77978125000004 
+            xmax = 494.03578125 
+            text = "" 
+        intervals [621]:
+            xmin = 494.03578125 
+            xmax = 494.33978125000004 
+            text = "SIL" 
+        intervals [622]:
+            xmin = 494.33978125000004 
+            xmax = 495.79578125 
+            text = "" 
+        intervals [623]:
+            xmin = 495.79578125 
+            xmax = 496.54778125 
+            text = "SIL" 
+        intervals [624]:
+            xmin = 496.54778125 
+            xmax = 496.92378125000005 
+            text = "" 
+        intervals [625]:
+            xmin = 496.92378125000005 
+            xmax = 497.09178125 
+            text = "SIL" 
+        intervals [626]:
+            xmin = 497.09178125 
+            xmax = 498.69178125 
+            text = "" 
+        intervals [627]:
+            xmin = 498.69178125 
+            xmax = 498.92378125000005 
+            text = "SIL" 
+        intervals [628]:
+            xmin = 498.92378125000005 
+            xmax = 499.58778125000003 
+            text = "" 
+        intervals [629]:
+            xmin = 499.58778125000003 
+            xmax = 500.36378125000005 
+            text = "SIL" 
+        intervals [630]:
+            xmin = 500.36378125000005 
+            xmax = 502.34778125 
+            text = "" 
+        intervals [631]:
+            xmin = 502.34778125 
+            xmax = 502.49178125000003 
+            text = "SIL" 
+        intervals [632]:
+            xmin = 502.49178125000003 
+            xmax = 504.85178125000004 
+            text = "" 
+        intervals [633]:
+            xmin = 504.85178125000004 
+            xmax = 505.25978125 
+            text = "SIL" 
+        intervals [634]:
+            xmin = 505.25978125 
+            xmax = 506.20378125 
+            text = "" 
+        intervals [635]:
+            xmin = 506.20378125 
+            xmax = 506.43578125000005 
+            text = "SIL" 
+        intervals [636]:
+            xmin = 506.43578125000005 
+            xmax = 507.24378125000004 
+            text = "" 
+        intervals [637]:
+            xmin = 507.24378125000004 
+            xmax = 508.83578125 
+            text = "SIL" 
+        intervals [638]:
+            xmin = 508.83578125 
+            xmax = 510.13978125 
+            text = "" 
+        intervals [639]:
+            xmin = 510.13978125 
+            xmax = 510.53978125000003 
+            text = "SIL" 
+        intervals [640]:
+            xmin = 510.53978125000003 
+            xmax = 511.23578125 
+            text = "" 
+        intervals [641]:
+            xmin = 511.23578125 
+            xmax = 511.80378125000004 
+            text = "SIL" 
+        intervals [642]:
+            xmin = 511.80378125000004 
+            xmax = 512.34778125 
+            text = "" 
+        intervals [643]:
+            xmin = 512.34778125 
+            xmax = 514.6677812500001 
+            text = "SIL" 
+        intervals [644]:
+            xmin = 514.6677812500001 
+            xmax = 515.17978125 
+            text = "" 
+        intervals [645]:
+            xmin = 515.17978125 
+            xmax = 517.19578125 
+            text = "SIL" 
+        intervals [646]:
+            xmin = 517.19578125 
+            xmax = 518.81978125 
+            text = "" 
+        intervals [647]:
+            xmin = 518.81978125 
+            xmax = 519.10778125 
+            text = "SIL" 
+        intervals [648]:
+            xmin = 519.10778125 
+            xmax = 519.95578125 
+            text = "" 
+        intervals [649]:
+            xmin = 519.95578125 
+            xmax = 520.14778125 
+            text = "SIL" 
+        intervals [650]:
+            xmin = 520.14778125 
+            xmax = 521.68378125 
+            text = "" 
+        intervals [651]:
+            xmin = 521.68378125 
+            xmax = 521.99578125 
+            text = "SIL" 
+        intervals [652]:
+            xmin = 521.99578125 
+            xmax = 523.13978125 
+            text = "" 
+        intervals [653]:
+            xmin = 523.13978125 
+            xmax = 523.2597812500001 
+            text = "SIL" 
+        intervals [654]:
+            xmin = 523.2597812500001 
+            xmax = 524.29178125 
+            text = "" 
+        intervals [655]:
+            xmin = 524.29178125 
+            xmax = 524.43578125 
+            text = "SIL" 
+        intervals [656]:
+            xmin = 524.43578125 
+            xmax = 524.74778125 
+            text = "" 
+        intervals [657]:
+            xmin = 524.74778125 
+            xmax = 524.87578125 
+            text = "SIL" 
+        intervals [658]:
+            xmin = 524.87578125 
+            xmax = 525.3557812500001 
+            text = "" 
+        intervals [659]:
+            xmin = 525.3557812500001 
+            xmax = 526.84378125 
+            text = "SIL" 
+        intervals [660]:
+            xmin = 526.84378125 
+            xmax = 527.95578125 
+            text = "" 
+        intervals [661]:
+            xmin = 527.95578125 
+            xmax = 529.04378125 
+            text = "SIL" 
+        intervals [662]:
+            xmin = 529.04378125 
+            xmax = 529.57978125 
+            text = "" 
+        intervals [663]:
+            xmin = 529.57978125 
+            xmax = 531.15578125 
+            text = "SIL" 
+        intervals [664]:
+            xmin = 531.15578125 
+            xmax = 531.57978125 
+            text = "" 
+        intervals [665]:
+            xmin = 531.57978125 
+            xmax = 533.46778125 
+            text = "SIL" 
+        intervals [666]:
+            xmin = 533.46778125 
+            xmax = 534.53178125 
+            text = "" 
+        intervals [667]:
+            xmin = 534.53178125 
+            xmax = 534.80378125 
+            text = "SIL" 
+        intervals [668]:
+            xmin = 534.80378125 
+            xmax = 535.6917812500001 
+            text = "" 
+        intervals [669]:
+            xmin = 535.6917812500001 
+            xmax = 535.93178125 
+            text = "SIL" 
+        intervals [670]:
+            xmin = 535.93178125 
+            xmax = 536.44378125 
+            text = "" 
+        intervals [671]:
+            xmin = 536.44378125 
+            xmax = 536.99578125 
+            text = "SIL" 
+        intervals [672]:
+            xmin = 536.99578125 
+            xmax = 539.82778125 
+            text = "" 
+        intervals [673]:
+            xmin = 539.82778125 
+            xmax = 540.00378125 
+            text = "SIL" 
+        intervals [674]:
+            xmin = 540.00378125 
+            xmax = 540.29978125 
+            text = "" 
+        intervals [675]:
+            xmin = 540.29978125 
+            xmax = 541.00378125 
+            text = "SIL" 
+        intervals [676]:
+            xmin = 541.00378125 
+            xmax = 542.01978125 
+            text = "" 
+        intervals [677]:
+            xmin = 542.01978125 
+            xmax = 542.53978125 
+            text = "SIL" 
+        intervals [678]:
+            xmin = 542.53978125 
+            xmax = 543.5717812500001 
+            text = "" 
+        intervals [679]:
+            xmin = 543.5717812500001 
+            xmax = 544.74778125 
+            text = "SIL" 
+        intervals [680]:
+            xmin = 544.74778125 
+            xmax = 545.4517812500001 
+            text = "" 
+        intervals [681]:
+            xmin = 545.4517812500001 
+            xmax = 545.68378125 
+            text = "SIL" 
+        intervals [682]:
+            xmin = 545.68378125 
+            xmax = 546.07578125 
+            text = "" 
+        intervals [683]:
+            xmin = 546.07578125 
+            xmax = 547.09978125 
+            text = "SIL" 
+        intervals [684]:
+            xmin = 547.09978125 
+            xmax = 548.05178125 
+            text = "" 
+        intervals [685]:
+            xmin = 548.05178125 
+            xmax = 548.1877812500001 
+            text = "SIL" 
+        intervals [686]:
+            xmin = 548.1877812500001 
+            xmax = 548.45978125 
+            text = "" 
+        intervals [687]:
+            xmin = 548.45978125 
+            xmax = 549.6917812500001 
+            text = "SIL" 
+        intervals [688]:
+            xmin = 549.6917812500001 
+            xmax = 549.8117812500001 
+            text = "" 
+        intervals [689]:
+            xmin = 549.8117812500001 
+            xmax = 549.93978125 
+            text = "SIL" 
+        intervals [690]:
+            xmin = 549.93978125 
+            xmax = 550.2357812500001 
+            text = "" 
+        intervals [691]:
+            xmin = 550.2357812500001 
+            xmax = 550.38778125 
+            text = "SIL" 
+        intervals [692]:
+            xmin = 550.38778125 
+            xmax = 550.69978125 
+            text = "" 
+        intervals [693]:
+            xmin = 550.69978125 
+            xmax = 560.9995625 
+            text = "SIL" 
+    item [2]:
+        class = "TextTier" 
+        name = "peaks" 
+        xmin = 0 
+        xmax = 560.9995625 
+        points: size = 888 
+        points [1]:
+            number = 15.420936449917786 
+            mark = "2{int=73,t_maxInt=12.47,f0=161," 
+        points [2]:
+            number = 15.568403960295601 
+            mark = "2{int=73,t_maxInt=12.61,f0=463," 
+        points [3]:
+            number = 16.40261398154165 
+            mark = "2{int=75,t_maxInt=13.45,f0=118," 
+        points [4]:
+            number = 17.1174069124284 
+            mark = "2{int=76,t_maxInt=14.16,f0=103," 
+        points [5]:
+            number = 17.38981867118313 
+            mark = "2{int=68,t_maxInt=14.43,f0=91," 
+        points [6]:
+            number = 17.528477735557377 
+            mark = "2{int=67,t_maxInt=14.57,f0=379," 
+        points [7]:
+            number = 18.182363025533718 
+            mark = "2{int=75,t_maxInt=15.23,f0=109," 
+        points [8]:
+            number = 19.52004736782768 
+            mark = "2{int=69,t_maxInt=16.56,f0=391," 
+        points [9]:
+            number = 19.712393025871407 
+            mark = "2{int=75,t_maxInt=16.76,f0=107," 
+        points [10]:
+            number = 19.901783455354032 
+            mark = "2{int=73,t_maxInt=16.95,f0=93," 
+        points [11]:
+            number = 20.909682393210332 
+            mark = "4{int=74,t_maxInt=-7.43,f0=121," 
+        points [12]:
+            number = 21.065780135307598 
+            mark = "4{int=61,t_maxInt=-7.28,f0=489," 
+        points [13]:
+            number = 21.279957984508542 
+            mark = "4{int=77,t_maxInt=-7.06,f0=170," 
+        points [14]:
+            number = 21.50615978664466 
+            mark = "4{int=75,t_maxInt=-6.84,f0=187," 
+        points [15]:
+            number = 21.980592306900444 
+            mark = "6{int=77,t_maxInt=-3.37,f0=115," 
+        points [16]:
+            number = 22.03292172078304 
+            mark = "6{int=77,t_maxInt=-3.31,f0=111," 
+        points [17]:
+            number = 22.330921272332148 
+            mark = "6{int=76,t_maxInt=-3.02,f0=341," 
+        points [18]:
+            number = 22.61955103411771 
+            mark = "6{int=74,t_maxInt=-2.73,f0=103," 
+        points [19]:
+            number = 23.490929017002482 
+            mark = "10{int=74,t_maxInt=-26.11,f0=395," 
+        points [20]:
+            number = 23.68104168086659 
+            mark = "10{int=74,t_maxInt=-25.92,f0=93," 
+        points [21]:
+            number = 24.01960040514242 
+            mark = "11{int=56,t_maxInt=5.00,f0=481," 
+        points [22]:
+            number = 26.86505495488159 
+            mark = "14{int=76,t_maxInt=-14.08,f0=448," 
+        points [23]:
+            number = 26.934490726737263 
+            mark = "14{int=75,t_maxInt=-14.01,f0=418," 
+        points [24]:
+            number = 27.109942752996385 
+            mark = "14{int=65,t_maxInt=-13.83,f0=472," 
+        points [25]:
+            number = 28.227991451691814 
+            mark = "16{int=76,t_maxInt=8.04,f0=171," 
+        points [26]:
+            number = 28.633833287708267 
+            mark = "16{int=76,t_maxInt=8.45,f0=112," 
+        points [27]:
+            number = 28.71877062975586 
+            mark = "16{int=75,t_maxInt=8.53,f0=108," 
+        points [28]:
+            number = 28.791805721483573 
+            mark = "16{int=57,t_maxInt=8.61,f0=108," 
+        points [29]:
+            number = 28.956106823118873 
+            mark = "18{int=62,t_maxInt=-372.65,f0=375," 
+        points [30]:
+            number = 29.638145635747133 
+            mark = "22{int=76,t_maxInt=-14.79,f0=492," 
+        points [31]:
+            number = 29.829137992226613 
+            mark = "22{int=71,t_maxInt=-14.60,f0=447," 
+        points [32]:
+            number = 30.658938812009684 
+            mark = "24{int=75,t_maxInt=5.05,f0=129," 
+        points [33]:
+            number = 30.770407048352684 
+            mark = "24{int=73,t_maxInt=5.16,f0=137," 
+        points [34]:
+            number = 30.825232842151234 
+            mark = "24{int=68,t_maxInt=5.21,f0=132," 
+        points [35]:
+            number = 31.016431190388744 
+            mark = "24{int=76,t_maxInt=5.40,f0=177," 
+        points [36]:
+            number = 31.284890416096555 
+            mark = "24{int=76,t_maxInt=5.67,f0=134," 
+        points [37]:
+            number = 31.440819051234662 
+            mark = "24{int=76,t_maxInt=5.83,f0=123," 
+        points [38]:
+            number = 31.64341757569055 
+            mark = "24{int=75,t_maxInt=6.03,f0=109," 
+        points [39]:
+            number = 32.07522205179081 
+            mark = "26{int=76,t_maxInt=3.09,f0=140," 
+        points [40]:
+            number = 32.20623789494952 
+            mark = "26{int=72,t_maxInt=3.22,f0=109," 
+        points [41]:
+            number = 33.59647794973352 
+            mark = "28{int=69,t_maxInt=-165.66,f0=89," 
+        points [42]:
+            number = 34.34908950599077 
+            mark = "30{int=63,t_maxInt=-28.84,f0=390," 
+        points [43]:
+            number = 35.00612043331544 
+            mark = "32{int=78,t_maxInt=-41.20,f0=126," 
+        points [44]:
+            number = 35.166223798292876 
+            mark = "32{int=68,t_maxInt=-41.04,f0=99," 
+        points [45]:
+            number = 36.32589440444959 
+            mark = "36{int=77,t_maxInt=-19.57,f0=208," 
+        points [46]:
+            number = 36.488740744445145 
+            mark = "36{int=77,t_maxInt=-19.41,f0=474," 
+        points [47]:
+            number = 36.771755577596096 
+            mark = "36{int=76,t_maxInt=-19.12,f0=116," 
+        points [48]:
+            number = 38.40045911236001 
+            mark = "40{int=75,t_maxInt=16.08,f0=414," 
+        points [49]:
+            number = 39.119889165994444 
+            mark = "40{int=76,t_maxInt=16.80,f0=390," 
+        points [50]:
+            number = 39.323476918564324 
+            mark = "40{int=71,t_maxInt=17.01,f0=103," 
+        points [51]:
+            number = 39.4840037128861 
+            mark = "40{int=70,t_maxInt=17.17,f0=96," 
+        points [52]:
+            number = 40.170783153624406 
+            mark = "42{int=76,t_maxInt=14.48,f0=119," 
+        points [53]:
+            number = 40.67187655560511 
+            mark = "42{int=74,t_maxInt=14.98,f0=98," 
+        points [54]:
+            number = 41.06960017322361 
+            mark = "42{int=68,t_maxInt=15.38,f0=427," 
+        points [55]:
+            number = 45.616458063838216 
+            mark = "48{int=78,t_maxInt=28.50,f0=209," 
+        points [56]:
+            number = 45.75454194526234 
+            mark = "48{int=77,t_maxInt=28.64,f0=193," 
+        points [57]:
+            number = 46.53823861022223 
+            mark = "48{int=77,t_maxInt=29.43,f0=134," 
+        points [58]:
+            number = 46.84190475279628 
+            mark = "48{int=70,t_maxInt=29.73,f0=128," 
+        points [59]:
+            number = 46.898642420977936 
+            mark = "48{int=58,t_maxInt=29.79,f0=128," 
+        points [60]:
+            number = 47.095046112916265 
+            mark = "48{int=77,t_maxInt=29.98,f0=135," 
+        points [61]:
+            number = 47.21899590752932 
+            mark = "48{int=76,t_maxInt=30.11,f0=129," 
+        points [62]:
+            number = 47.38714175926603 
+            mark = "48{int=74,t_maxInt=30.27,f0=114," 
+        points [63]:
+            number = 49.04080888515158 
+            mark = "50{int=78,t_maxInt=37.38,f0=205," 
+        points [64]:
+            number = 49.15021976775238 
+            mark = "50{int=73,t_maxInt=37.49,f0=206," 
+        points [65]:
+            number = 49.4570116771932 
+            mark = "50{int=78,t_maxInt=37.80,f0=155," 
+        points [66]:
+            number = 49.613039356996296 
+            mark = "50{int=77,t_maxInt=37.96,f0=156," 
+        points [67]:
+            number = 49.87429419576355 
+            mark = "50{int=76,t_maxInt=38.22,f0=190," 
+        points [68]:
+            number = 50.24914020138136 
+            mark = "50{int=75,t_maxInt=38.59,f0=186," 
+        points [69]:
+            number = 50.51716321568457 
+            mark = "50{int=75,t_maxInt=38.86,f0=139," 
+        points [70]:
+            number = 51.128164503809295 
+            mark = "50{int=75,t_maxInt=39.47,f0=124," 
+        points [71]:
+            number = 51.46205889066341 
+            mark = "50{int=65,t_maxInt=39.81,f0=97," 
+        points [72]:
+            number = 52.006195991625006 
+            mark = "50{int=75,t_maxInt=40.35,f0=124," 
+        points [73]:
+            number = 52.25336624274092 
+            mark = "50{int=77,t_maxInt=40.60,f0=185," 
+        points [74]:
+            number = 52.515692163047696 
+            mark = "50{int=74,t_maxInt=40.86,f0=122," 
+        points [75]:
+            number = 52.84257373409665 
+            mark = "50{int=69,t_maxInt=41.19,f0=45," 
+        points [76]:
+            number = 53.88042398301873 
+            mark = "52{int=75,t_maxInt=-109.94,f0=114," 
+        points [77]:
+            number = 54.020247932494364 
+            mark = "52{int=65,t_maxInt=-109.80,f0=468," 
+        points [78]:
+            number = 54.07471739153523 
+            mark = "53{int=60,t_maxInt=0.01,f0=468," 
+        points [79]:
+            number = 55.14367361453119 
+            mark = "54{int=66,t_maxInt=-349.71,f0=377," 
+        points [80]:
+            number = 55.45258509104337 
+            mark = "56{int=77,t_maxInt=14.01,f0=258," 
+        points [81]:
+            number = 55.871087186373984 
+            mark = "56{int=77,t_maxInt=14.43,f0=130," 
+        points [82]:
+            number = 56.85910880054788 
+            mark = "58{int=70,t_maxInt=-35.38,f0=114," 
+        points [83]:
+            number = 57.39807714377653 
+            mark = "58{int=70,t_maxInt=-34.84,f0=48," 
+        points [84]:
+            number = 57.45755322019088 
+            mark = "59{int=59,t_maxInt=8.28,f0=443," 
+        points [85]:
+            number = 57.51432173980233 
+            mark = "59{int=58,t_maxInt=8.34,f0=441," 
+        points [86]:
+            number = 59.25574475519681 
+            mark = "60{int=76,t_maxInt=10.42,f0=200," 
+        points [87]:
+            number = 59.699746939603216 
+            mark = "60{int=72,t_maxInt=10.86,f0=381," 
+        points [88]:
+            number = 60.564439557380155 
+            mark = "62{int=76,t_maxInt=-28.43,f0=185," 
+        points [89]:
+            number = 60.81661954392172 
+            mark = "62{int=76,t_maxInt=-28.18,f0=164," 
+        points [90]:
+            number = 61.00102844561691 
+            mark = "62{int=75,t_maxInt=-27.99,f0=481," 
+        points [91]:
+            number = 61.12392623430171 
+            mark = "62{int=69,t_maxInt=-27.87,f0=491," 
+        points [92]:
+            number = 61.74008422144156 
+            mark = "64{int=75,t_maxInt=-47.85,f0=425," 
+        points [93]:
+            number = 61.845807114919644 
+            mark = "64{int=70,t_maxInt=-47.75,f0=483," 
+        points [94]:
+            number = 61.90240232084891 
+            mark = "64{int=62,t_maxInt=-47.69,f0=481," 
+        points [95]:
+            number = 62.92979152378313 
+            mark = "66{int=59,t_maxInt=-1903.19,f0=129," 
+        points [96]:
+            number = 63.12908566097213 
+            mark = "68{int=75,t_maxInt=-85.60,f0=474," 
+        points [97]:
+            number = 64.66502643991899 
+            mark = "70{int=78,t_maxInt=-0.43,f0=127," 
+        points [98]:
+            number = 64.89543348927646 
+            mark = "70{int=72,t_maxInt=-0.20,f0=122," 
+        points [99]:
+            number = 65.9543682888757 
+            mark = "72{int=75,t_maxInt=-17.06,f0=119," 
+        points [100]:
+            number = 67.67569775409049 
+            mark = "74{int=78,t_maxInt=12.74,f0=160," 
+        points [101]:
+            number = 68.20344035276649 
+            mark = "74{int=76,t_maxInt=13.27,f0=119," 
+        points [102]:
+            number = 68.30994204449426 
+            mark = "74{int=75,t_maxInt=13.37,f0=111," 
+        points [103]:
+            number = 68.39320031003923 
+            mark = "74{int=73,t_maxInt=13.46,f0=109," 
+        points [104]:
+            number = 69.46988015597442 
+            mark = "76{int=76,t_maxInt=-0.25,f0=114," 
+        points [105]:
+            number = 69.73544295386725 
+            mark = "76{int=75,t_maxInt=0.01,f0=97," 
+        points [106]:
+            number = 70.46128222750127 
+            mark = "78{int=68,t_maxInt=-174.05,f0=100," 
+        points [107]:
+            number = 70.68166334145855 
+            mark = "78{int=60,t_maxInt=-173.83,f0=86," 
+        points [108]:
+            number = 73.69249423278876 
+            mark = "82{int=59,t_maxInt=-583.77,f0=67," 
+        points [109]:
+            number = 73.99288384911426 
+            mark = "84{int=77,t_maxInt=-21.20,f0=154," 
+        points [110]:
+            number = 74.11301334172389 
+            mark = "84{int=72,t_maxInt=-21.08,f0=177," 
+        points [111]:
+            number = 74.6085938733667 
+            mark = "84{int=72,t_maxInt=-20.58,f0=470," 
+        points [112]:
+            number = 74.67187528671928 
+            mark = "85{int=57,t_maxInt=-591.79,f0=472," 
+        points [113]:
+            number = 75.78692865438168 
+            mark = "86{int=75,t_maxInt=54.88,f0=131," 
+        points [114]:
+            number = 76.14953993255286 
+            mark = "86{int=75,t_maxInt=55.24,f0=198," 
+        points [115]:
+            number = 76.29680628222316 
+            mark = "86{int=65,t_maxInt=55.39,f0=160," 
+        points [116]:
+            number = 76.62240041453046 
+            mark = "86{int=75,t_maxInt=55.72,f0=108," 
+        points [117]:
+            number = 76.89501681150729 
+            mark = "86{int=75,t_maxInt=55.99,f0=107," 
+        points [118]:
+            number = 76.94772168736294 
+            mark = "86{int=73,t_maxInt=56.04,f0=106," 
+        points [119]:
+            number = 77.56063414615289 
+            mark = "86{int=65,t_maxInt=56.66,f0=93," 
+        points [120]:
+            number = 78.01942822136513 
+            mark = "86{int=66,t_maxInt=57.11,f0=387," 
+        points [121]:
+            number = 79.16619748266191 
+            mark = "88{int=76,t_maxInt=23.25,f0=130," 
+        points [122]:
+            number = 79.67193923837989 
+            mark = "88{int=75,t_maxInt=23.75,f0=109," 
+        points [123]:
+            number = 79.90423276194002 
+            mark = "88{int=75,t_maxInt=23.99,f0=95," 
+        points [124]:
+            number = 81.28787414395151 
+            mark = "90{int=76,t_maxInt=6.70,f0=150," 
+        points [125]:
+            number = 82.22309182179883 
+            mark = "90{int=57,t_maxInt=7.64,f0=419," 
+        points [126]:
+            number = 83.06457845675054 
+            mark = "92{int=78,t_maxInt=35.33,f0=173," 
+        points [127]:
+            number = 83.33762676294927 
+            mark = "92{int=62,t_maxInt=35.60,f0=239," 
+        points [128]:
+            number = 83.53366523927748 
+            mark = "92{int=75,t_maxInt=35.80,f0=208," 
+        points [129]:
+            number = 83.94007466205119 
+            mark = "92{int=77,t_maxInt=36.21,f0=116," 
+        points [130]:
+            number = 84.8317435788778 
+            mark = "94{int=75,t_maxInt=34.61,f0=107," 
+        points [131]:
+            number = 85.47301774249192 
+            mark = "94{int=76,t_maxInt=35.25,f0=115," 
+        points [132]:
+            number = 86.0080397711414 
+            mark = "94{int=75,t_maxInt=35.78,f0=114," 
+        points [133]:
+            number = 86.34288776104898 
+            mark = "94{int=70,t_maxInt=36.12,f0=44," 
+        points [134]:
+            number = 86.40177798093187 
+            mark = "94{int=69,t_maxInt=36.18,f0=44," 
+        points [135]:
+            number = 87.14623357250956 
+            mark = "96{int=69,t_maxInt=-28.06,f0=100," 
+        points [136]:
+            number = 87.24569878239184 
+            mark = "96{int=65,t_maxInt=-27.96,f0=99," 
+        points [137]:
+            number = 87.33508934944552 
+            mark = "96{int=64,t_maxInt=-27.87,f0=96," 
+        points [138]:
+            number = 87.8320411576545 
+            mark = "98{int=74,t_maxInt=58.58,f0=114," 
+        points [139]:
+            number = 88.16121458891493 
+            mark = "98{int=76,t_maxInt=58.91,f0=458," 
+        points [140]:
+            number = 89.86219223253258 
+            mark = "98{int=63,t_maxInt=60.61,f0=444," 
+        points [141]:
+            number = 90.45091890353832 
+            mark = "98{int=78,t_maxInt=61.20,f0=182," 
+        points [142]:
+            number = 91.53747272751299 
+            mark = "100{int=76,t_maxInt=13.41,f0=177," 
+        points [143]:
+            number = 91.71179170212869 
+            mark = "100{int=77,t_maxInt=13.59,f0=126," 
+        points [144]:
+            number = 92.45278122743271 
+            mark = "101{int=56,t_maxInt=-40.33,f0=395," 
+        points [145]:
+            number = 93.21997220073855 
+            mark = "102{int=76,t_maxInt=57.07,f0=111," 
+        points [146]:
+            number = 93.29373815724523 
+            mark = "102{int=64,t_maxInt=57.15,f0=111," 
+        points [147]:
+            number = 94.51287193051704 
+            mark = "102{int=75,t_maxInt=58.37,f0=109," 
+        points [148]:
+            number = 95.33459091173214 
+            mark = "102{int=78,t_maxInt=59.19,f0=118," 
+        points [149]:
+            number = 95.49913826499876 
+            mark = "102{int=70,t_maxInt=59.35,f0=100," 
+        points [150]:
+            number = 95.67254600825251 
+            mark = "102{int=60,t_maxInt=59.53,f0=320," 
+        points [151]:
+            number = 96.95399197504177 
+            mark = "104{int=74,t_maxInt=30.44,f0=107," 
+        points [152]:
+            number = 97.51596247464809 
+            mark = "104{int=75,t_maxInt=31.00,f0=104," 
+        points [153]:
+            number = 97.69539035456638 
+            mark = "104{int=71,t_maxInt=31.18,f0=99," 
+        points [154]:
+            number = 98.67428835221016 
+            mark = "107{int=56,t_maxInt=-550.25,f0=483," 
+        points [155]:
+            number = 98.96765652237946 
+            mark = "108{int=76,t_maxInt=-169.48,f0=110," 
+        points [156]:
+            number = 100.2547794599362 
+            mark = "112{int=75,t_maxInt=-24.91,f0=115," 
+        points [157]:
+            number = 100.33097732674835 
+            mark = "112{int=61,t_maxInt=-24.83,f0=114," 
+        points [158]:
+            number = 100.62286654275107 
+            mark = "112{int=75,t_maxInt=-24.54,f0=105," 
+        points [159]:
+            number = 100.84145415604998 
+            mark = "112{int=74,t_maxInt=-24.32,f0=98," 
+        points [160]:
+            number = 100.95569057961605 
+            mark = "113{int=59,t_maxInt=-740.14,f0=388," 
+        points [161]:
+            number = 101.20326764311136 
+            mark = "114{int=69,t_maxInt=12.87,f0=114," 
+        points [162]:
+            number = 101.43282654920091 
+            mark = "114{int=74,t_maxInt=13.10,f0=109," 
+        points [163]:
+            number = 101.55058075256115 
+            mark = "114{int=74,t_maxInt=13.22,f0=102," 
+        points [164]:
+            number = 102.7810089099908 
+            mark = "116{int=77,t_maxInt=29.50,f0=144," 
+        points [165]:
+            number = 103.16508776417292 
+            mark = "116{int=68,t_maxInt=29.89,f0=445," 
+        points [166]:
+            number = 103.83691606380212 
+            mark = "116{int=76,t_maxInt=30.56,f0=130," 
+        points [167]:
+            number = 105.03969350372998 
+            mark = "118{int=75,t_maxInt=63.59,f0=105," 
+        points [168]:
+            number = 105.11839000780063 
+            mark = "118{int=74,t_maxInt=63.67,f0=100," 
+        points [169]:
+            number = 105.406025930033 
+            mark = "118{int=64,t_maxInt=63.96,f0=385," 
+        points [170]:
+            number = 105.67544919893497 
+            mark = "118{int=58,t_maxInt=64.22,f0=143," 
+        points [171]:
+            number = 105.79526402992242 
+            mark = "118{int=69,t_maxInt=64.34,f0=432," 
+        points [172]:
+            number = 106.00896547961742 
+            mark = "118{int=73,t_maxInt=64.56,f0=428," 
+        points [173]:
+            number = 106.2173101565061 
+            mark = "118{int=66,t_maxInt=64.77,f0=427," 
+        points [174]:
+            number = 106.38224701889055 
+            mark = "118{int=67,t_maxInt=64.93,f0=387," 
+        points [175]:
+            number = 106.52857557001151 
+            mark = "118{int=70,t_maxInt=65.08,f0=105," 
+        points [176]:
+            number = 107.35009521503069 
+            mark = "120{int=60,t_maxInt=56.85,f0=483," 
+        points [177]:
+            number = 107.5518843935557 
+            mark = "120{int=75,t_maxInt=57.05,f0=171," 
+        points [178]:
+            number = 107.79023084072166 
+            mark = "120{int=60,t_maxInt=57.29,f0=484," 
+        points [179]:
+            number = 108.34483221428742 
+            mark = "120{int=75,t_maxInt=57.84,f0=111," 
+        points [180]:
+            number = 108.99514917066668 
+            mark = "120{int=70,t_maxInt=58.49,f0=391," 
+        points [181]:
+            number = 109.955411571417 
+            mark = "122{int=75,t_maxInt=-25.93,f0=153," 
+        points [182]:
+            number = 110.04686579835986 
+            mark = "122{int=71,t_maxInt=-25.84,f0=161," 
+        points [183]:
+            number = 110.11259503017257 
+            mark = "122{int=65,t_maxInt=-25.77,f0=167," 
+        points [184]:
+            number = 110.9051323268497 
+            mark = "124{int=76,t_maxInt=-183.57,f0=123," 
+        points [185]:
+            number = 111.42108084357196 
+            mark = "126{int=74,t_maxInt=-105.85,f0=106," 
+        points [186]:
+            number = 111.57644372118578 
+            mark = "126{int=63,t_maxInt=-105.70,f0=413," 
+        points [187]:
+            number = 111.69867643752946 
+            mark = "126{int=70,t_maxInt=-105.57,f0=352," 
+        points [188]:
+            number = 111.98231373068383 
+            mark = "128{int=75,t_maxInt=-311.88,f0=104," 
+        points [189]:
+            number = 112.41664489503582 
+            mark = "130{int=74,t_maxInt=-36.97,f0=137," 
+        points [190]:
+            number = 112.5630677646142 
+            mark = "130{int=70,t_maxInt=-36.82,f0=392," 
+        points [191]:
+            number = 112.90346077160585 
+            mark = "130{int=71,t_maxInt=-36.48,f0=100," 
+        points [192]:
+            number = 113.0188463854533 
+            mark = "130{int=69,t_maxInt=-36.37,f0=187," 
+        points [193]:
+            number = 113.12236605996553 
+            mark = "131{int=57,t_maxInt=-974.30,f0=318," 
+        points [194]:
+            number = 113.36264404988688 
+            mark = "132{int=64,t_maxInt=-452.62,f0=92," 
+        points [195]:
+            number = 113.68381069568797 
+            mark = "134{int=75,t_maxInt=-104.63,f0=120," 
+        points [196]:
+            number = 113.8631820180642 
+            mark = "134{int=63,t_maxInt=-104.45,f0=437," 
+        points [197]:
+            number = 114.01866901380755 
+            mark = "134{int=60,t_maxInt=-104.30,f0=100," 
+        points [198]:
+            number = 115.16947003854979 
+            mark = "136{int=75,t_maxInt=14.94,f0=98," 
+        points [199]:
+            number = 117.01541899650107 
+            mark = "138{int=60,t_maxInt=-3539.35,f0=439," 
+        points [200]:
+            number = 117.52190214821655 
+            mark = "140{int=77,t_maxInt=-181.71,f0=379," 
+        points [201]:
+            number = 117.60977227068663 
+            mark = "140{int=67,t_maxInt=-181.62,f0=395," 
+        points [202]:
+            number = 118.89887338326609 
+            mark = "142{int=77,t_maxInt=-20.96,f0=182," 
+        points [203]:
+            number = 122.04136210588376 
+            mark = "144{int=78,t_maxInt=79.79,f0=127," 
+        points [204]:
+            number = 122.22503757432803 
+            mark = "144{int=77,t_maxInt=79.97,f0=121," 
+        points [205]:
+            number = 122.73047140965738 
+            mark = "144{int=76,t_maxInt=80.48,f0=129," 
+        points [206]:
+            number = 122.82365862133992 
+            mark = "144{int=75,t_maxInt=80.57,f0=126," 
+        points [207]:
+            number = 123.07705103603723 
+            mark = "144{int=59,t_maxInt=80.82,f0=476," 
+        points [208]:
+            number = 123.35996652115348 
+            mark = "144{int=76,t_maxInt=81.11,f0=104," 
+        points [209]:
+            number = 123.51341804948125 
+            mark = "144{int=59,t_maxInt=81.26,f0=353," 
+        points [210]:
+            number = 124.75607664416428 
+            mark = "148{int=77,t_maxInt=63.21,f0=133," 
+        points [211]:
+            number = 124.99375887819919 
+            mark = "148{int=75,t_maxInt=63.45,f0=116," 
+        points [212]:
+            number = 125.26681519140298 
+            mark = "148{int=76,t_maxInt=63.72,f0=144," 
+        points [213]:
+            number = 125.72601226578561 
+            mark = "148{int=74,t_maxInt=64.18,f0=428," 
+        points [214]:
+            number = 125.94497912523019 
+            mark = "148{int=66,t_maxInt=64.40,f0=356," 
+        points [215]:
+            number = 127.05083553366569 
+            mark = "150{int=76,t_maxInt=38.37,f0=187," 
+        points [216]:
+            number = 127.14407501591833 
+            mark = "150{int=75,t_maxInt=38.46,f0=187," 
+        points [217]:
+            number = 128.04852246054097 
+            mark = "150{int=76,t_maxInt=39.36,f0=155," 
+        points [218]:
+            number = 129.76113581766953 
+            mark = "154{int=75,t_maxInt=-131.59,f0=189," 
+        points [219]:
+            number = 129.8973749897803 
+            mark = "154{int=75,t_maxInt=-131.45,f0=202," 
+        points [220]:
+            number = 129.98106078257737 
+            mark = "154{int=72,t_maxInt=-131.37,f0=207," 
+        points [221]:
+            number = 130.10730141018908 
+            mark = "154{int=58,t_maxInt=-131.24,f0=443," 
+        points [222]:
+            number = 130.49039187680415 
+            mark = "156{int=72,t_maxInt=-42.99,f0=150," 
+        points [223]:
+            number = 130.9289303567624 
+            mark = "156{int=76,t_maxInt=-42.55,f0=141," 
+        points [224]:
+            number = 131.6760077736149 
+            mark = "158{int=76,t_maxInt=-73.90,f0=161," 
+        points [225]:
+            number = 132.55305355690635 
+            mark = "160{int=63,t_maxInt=-303.14,f0=102," 
+        points [226]:
+            number = 132.73500105216462 
+            mark = "160{int=60,t_maxInt=-302.96,f0=484," 
+        points [227]:
+            number = 132.79285401128178 
+            mark = "161{int=57,t_maxInt=5.14,f0=484," 
+        points [228]:
+            number = 133.9996568512388 
+            mark = "162{int=76,t_maxInt=58.66,f0=151," 
+        points [229]:
+            number = 134.24066187547413 
+            mark = "162{int=76,t_maxInt=58.91,f0=170," 
+        points [230]:
+            number = 134.58669808452217 
+            mark = "162{int=76,t_maxInt=59.25,f0=139," 
+        points [231]:
+            number = 134.72851531469232 
+            mark = "162{int=62,t_maxInt=59.39,f0=281," 
+        points [232]:
+            number = 135.0040215092513 
+            mark = "162{int=77,t_maxInt=59.67,f0=122," 
+        points [233]:
+            number = 135.46336609294104 
+            mark = "162{int=65,t_maxInt=60.13,f0=401," 
+        points [234]:
+            number = 135.53187968025168 
+            mark = "162{int=60,t_maxInt=60.20,f0=402," 
+        points [235]:
+            number = 136.44216344938715 
+            mark = "166{int=75,t_maxInt=27.38,f0=387," 
+        points [236]:
+            number = 136.5808486720478 
+            mark = "166{int=74,t_maxInt=27.51,f0=174," 
+        points [237]:
+            number = 136.84897750239875 
+            mark = "166{int=73,t_maxInt=27.78,f0=138," 
+        points [238]:
+            number = 137.56518941850658 
+            mark = "168{int=75,t_maxInt=-523.41,f0=119," 
+        points [239]:
+            number = 138.0187803281357 
+            mark = "170{int=66,t_maxInt=-724.15,f0=430," 
+        points [240]:
+            number = 138.0783648453898 
+            mark = "170{int=61,t_maxInt=-724.10,f0=431," 
+        points [241]:
+            number = 138.4613529842693 
+            mark = "172{int=62,t_maxInt=-385.10,f0=467," 
+        points [242]:
+            number = 139.88426474828884 
+            mark = "174{int=72,t_maxInt=-183.25,f0=205," 
+        points [243]:
+            number = 139.99035332420888 
+            mark = "174{int=65,t_maxInt=-183.15,f0=454," 
+        points [244]:
+            number = 140.90795234851953 
+            mark = "176{int=78,t_maxInt=12.41,f0=157," 
+        points [245]:
+            number = 141.90232976884892 
+            mark = "176{int=59,t_maxInt=13.40,f0=487," 
+        points [246]:
+            number = 141.95260363959164 
+            mark = "177{int=57,t_maxInt=-966.89,f0=487," 
+        points [247]:
+            number = 142.15995471484135 
+            mark = "178{int=76,t_maxInt=-1.05,f0=124," 
+        points [248]:
+            number = 142.70191948483287 
+            mark = "178{int=65,t_maxInt=-0.50,f0=425," 
+        points [249]:
+            number = 143.43874273570637 
+            mark = "180{int=75,t_maxInt=-453.81,f0=260," 
+        points [250]:
+            number = 144.07891482245824 
+            mark = "182{int=59,t_maxInt=-215.17,f0=350," 
+        points [251]:
+            number = 145.228352383601 
+            mark = "184{int=76,t_maxInt=85.54,f0=491," 
+        points [252]:
+            number = 146.22337381890975 
+            mark = "184{int=78,t_maxInt=86.53,f0=132," 
+        points [253]:
+            number = 147.1683084767347 
+            mark = "184{int=72,t_maxInt=87.48,f0=110," 
+        points [254]:
+            number = 148.4391171262905 
+            mark = "186{int=72,t_maxInt=-0.86,f0=391," 
+        points [255]:
+            number = 148.5179529031426 
+            mark = "186{int=68,t_maxInt=-0.78,f0=386," 
+        points [256]:
+            number = 148.57108968317266 
+            mark = "186{int=67,t_maxInt=-0.72,f0=387," 
+        points [257]:
+            number = 148.62712244858403 
+            mark = "186{int=65,t_maxInt=-0.67,f0=387," 
+        points [258]:
+            number = 148.7360338159492 
+            mark = "186{int=67,t_maxInt=-0.56,f0=382," 
+        points [259]:
+            number = 149.38047807241574 
+            mark = "188{int=77,t_maxInt=17.97,f0=154," 
+        points [260]:
+            number = 150.26249073017965 
+            mark = "188{int=78,t_maxInt=18.85,f0=130," 
+        points [261]:
+            number = 151.54287952102334 
+            mark = "190{int=70,t_maxInt=48.96,f0=157," 
+        points [262]:
+            number = 152.6915900246165 
+            mark = "192{int=78,t_maxInt=62.71,f0=160," 
+        points [263]:
+            number = 153.40553278879665 
+            mark = "192{int=75,t_maxInt=63.43,f0=116," 
+        points [264]:
+            number = 153.61616252124315 
+            mark = "192{int=75,t_maxInt=63.64,f0=435," 
+        points [265]:
+            number = 153.67446444282734 
+            mark = "192{int=60,t_maxInt=63.70,f0=436," 
+        points [266]:
+            number = 153.81469664656424 
+            mark = "192{int=77,t_maxInt=63.84,f0=115," 
+        points [267]:
+            number = 153.88613434417383 
+            mark = "192{int=77,t_maxInt=63.91,f0=115," 
+        points [268]:
+            number = 156.13551711834612 
+            mark = "196{int=78,t_maxInt=-122.10,f0=169," 
+        points [269]:
+            number = 156.90909520202513 
+            mark = "198{int=78,t_maxInt=112.27,f0=179," 
+        points [270]:
+            number = 157.67470705025238 
+            mark = "198{int=78,t_maxInt=113.03,f0=151," 
+        points [271]:
+            number = 158.28960498932145 
+            mark = "198{int=76,t_maxInt=113.65,f0=126," 
+        points [272]:
+            number = 159.02398852416846 
+            mark = "198{int=65,t_maxInt=114.38,f0=429," 
+        points [273]:
+            number = 159.07709529796924 
+            mark = "198{int=58,t_maxInt=114.44,f0=456," 
+        points [274]:
+            number = 159.23330328898157 
+            mark = "198{int=75,t_maxInt=114.59,f0=393," 
+        points [275]:
+            number = 159.82097024707332 
+            mark = "198{int=78,t_maxInt=115.18,f0=154," 
+        points [276]:
+            number = 160.21190192724572 
+            mark = "198{int=75,t_maxInt=115.57,f0=118," 
+        points [277]:
+            number = 161.3787709809033 
+            mark = "202{int=78,t_maxInt=26.11,f0=199," 
+        points [278]:
+            number = 161.71839067041236 
+            mark = "202{int=77,t_maxInt=26.45,f0=234," 
+        points [279]:
+            number = 162.03439466623885 
+            mark = "202{int=76,t_maxInt=26.77,f0=187," 
+        points [280]:
+            number = 162.2150445149497 
+            mark = "202{int=78,t_maxInt=26.95,f0=145," 
+        points [281]:
+            number = 162.28832347945743 
+            mark = "202{int=78,t_maxInt=27.02,f0=141," 
+        points [282]:
+            number = 164.55907423767832 
+            mark = "208{int=66,t_maxInt=70.38,f0=482," 
+        points [283]:
+            number = 165.6342462827256 
+            mark = "208{int=76,t_maxInt=71.46,f0=130," 
+        points [284]:
+            number = 165.89194204599926 
+            mark = "208{int=76,t_maxInt=71.72,f0=121," 
+        points [285]:
+            number = 166.69712775501722 
+            mark = "212{int=77,t_maxInt=-31.63,f0=353," 
+        points [286]:
+            number = 168.05677412907707 
+            mark = "214{int=78,t_maxInt=-2.45,f0=157," 
+        points [287]:
+            number = 168.4866013456502 
+            mark = "214{int=80,t_maxInt=-2.02,f0=240," 
+        points [288]:
+            number = 168.72259688490354 
+            mark = "214{int=69,t_maxInt=-1.79,f0=130," 
+        points [289]:
+            number = 170.44194549939553 
+            mark = "218{int=77,t_maxInt=23.94,f0=118," 
+        points [290]:
+            number = 171.94920692475736 
+            mark = "220{int=74,t_maxInt=-51.88,f0=476," 
+        points [291]:
+            number = 173.84770820585896 
+            mark = "222{int=78,t_maxInt=-90.72,f0=211," 
+        points [292]:
+            number = 174.01426371586825 
+            mark = "222{int=63,t_maxInt=-90.55,f0=457," 
+        points [293]:
+            number = 174.17483325747125 
+            mark = "222{int=68,t_maxInt=-90.39,f0=155," 
+        points [294]:
+            number = 174.59364781908948 
+            mark = "224{int=78,t_maxInt=-171.35,f0=146," 
+        points [295]:
+            number = 175.5055889356764 
+            mark = "226{int=75,t_maxInt=-301.27,f0=115," 
+        points [296]:
+            number = 175.6894140863616 
+            mark = "226{int=75,t_maxInt=-301.08,f0=291," 
+        points [297]:
+            number = 175.774248477793 
+            mark = "226{int=68,t_maxInt=-301.00,f0=453," 
+        points [298]:
+            number = 177.61997232799266 
+            mark = "230{int=63,t_maxInt=-95.58,f0=143," 
+        points [299]:
+            number = 177.67227771718703 
+            mark = "230{int=56,t_maxInt=-95.53,f0=142," 
+        points [300]:
+            number = 178.25479058525553 
+            mark = "232{int=68,t_maxInt=-53.65,f0=423," 
+        points [301]:
+            number = 180.3380763505063 
+            mark = "234{int=79,t_maxInt=-30.21,f0=150," 
+        points [302]:
+            number = 186.1028183825047 
+            mark = "240{int=77,t_maxInt=57.26,f0=144," 
+        points [303]:
+            number = 186.9505208766238 
+            mark = "240{int=59,t_maxInt=58.11,f0=388," 
+        points [304]:
+            number = 187.57090737909897 
+            mark = "242{int=79,t_maxInt=-370.25,f0=148," 
+        points [305]:
+            number = 189.32828482904048 
+            mark = "244{int=77,t_maxInt=122.11,f0=176," 
+        points [306]:
+            number = 189.66450053210966 
+            mark = "244{int=78,t_maxInt=122.45,f0=480," 
+        points [307]:
+            number = 189.91348103188463 
+            mark = "244{int=77,t_maxInt=122.70,f0=145," 
+        points [308]:
+            number = 189.99914411558765 
+            mark = "244{int=72,t_maxInt=122.78,f0=142," 
+        points [309]:
+            number = 190.34757436978268 
+            mark = "244{int=77,t_maxInt=123.13,f0=125," 
+        points [310]:
+            number = 190.61909793442572 
+            mark = "244{int=76,t_maxInt=123.40,f0=131," 
+        points [311]:
+            number = 190.67352503520388 
+            mark = "244{int=76,t_maxInt=123.46,f0=131," 
+        points [312]:
+            number = 191.06640990001864 
+            mark = "244{int=78,t_maxInt=123.85,f0=159," 
+        points [313]:
+            number = 191.83557203787757 
+            mark = "244{int=61,t_maxInt=124.62,f0=388," 
+        points [314]:
+            number = 192.0753216038637 
+            mark = "244{int=63,t_maxInt=124.86,f0=348," 
+        points [315]:
+            number = 192.1306166527121 
+            mark = "245{int=59,t_maxInt=-93.73,f0=346," 
+        points [316]:
+            number = 192.18367656562026 
+            mark = "245{int=57,t_maxInt=-93.68,f0=385," 
+        points [317]:
+            number = 192.91024307938412 
+            mark = "246{int=79,t_maxInt=-26.15,f0=141," 
+        points [318]:
+            number = 193.09112392894002 
+            mark = "246{int=78,t_maxInt=-25.97,f0=133," 
+        points [319]:
+            number = 193.41429974868956 
+            mark = "246{int=75,t_maxInt=-25.64,f0=104," 
+        points [320]:
+            number = 193.68134889970182 
+            mark = "247{int=56,t_maxInt=-670.84,f0=390," 
+        points [321]:
+            number = 194.08839484015155 
+            mark = "248{int=76,t_maxInt=104.33,f0=128," 
+        points [322]:
+            number = 194.63201538667093 
+            mark = "248{int=76,t_maxInt=104.87,f0=105," 
+        points [323]:
+            number = 194.82627705931176 
+            mark = "248{int=77,t_maxInt=105.07,f0=112," 
+        points [324]:
+            number = 195.9438980486014 
+            mark = "248{int=78,t_maxInt=106.19,f0=160," 
+        points [325]:
+            number = 196.68227421366075 
+            mark = "250{int=75,t_maxInt=9.18,f0=245," 
+        points [326]:
+            number = 197.01953004723072 
+            mark = "250{int=77,t_maxInt=9.52,f0=155," 
+        points [327]:
+            number = 197.48790025133994 
+            mark = "250{int=77,t_maxInt=9.99,f0=124," 
+        points [328]:
+            number = 198.11845039303154 
+            mark = "252{int=76,t_maxInt=105.49,f0=141," 
+        points [329]:
+            number = 198.7227177128392 
+            mark = "252{int=75,t_maxInt=106.10,f0=389," 
+        points [330]:
+            number = 198.78784506954412 
+            mark = "252{int=68,t_maxInt=106.16,f0=260," 
+        points [331]:
+            number = 199.18381479175875 
+            mark = "252{int=79,t_maxInt=106.56,f0=162," 
+        points [332]:
+            number = 199.48912808839614 
+            mark = "252{int=78,t_maxInt=106.87,f0=136," 
+        points [333]:
+            number = 200.63608663538656 
+            mark = "254{int=79,t_maxInt=99.28,f0=194," 
+        points [334]:
+            number = 201.8447212262962 
+            mark = "254{int=75,t_maxInt=100.49,f0=97," 
+        points [335]:
+            number = 202.22375239256866 
+            mark = "254{int=63,t_maxInt=100.87,f0=486," 
+        points [336]:
+            number = 202.2828947274127 
+            mark = "255{int=58,t_maxInt=-144.04,f0=487," 
+        points [337]:
+            number = 202.33558966015724 
+            mark = "255{int=57,t_maxInt=-143.99,f0=488," 
+        points [338]:
+            number = 202.9381839795479 
+            mark = "256{int=79,t_maxInt=-565.38,f0=140," 
+        points [339]:
+            number = 203.52703660093948 
+            mark = "258{int=76,t_maxInt=46.55,f0=161," 
+        points [340]:
+            number = 204.6468054042715 
+            mark = "258{int=76,t_maxInt=47.67,f0=108," 
+        points [341]:
+            number = 205.29075585226093 
+            mark = "260{int=77,t_maxInt=-27.84,f0=161," 
+        points [342]:
+            number = 205.3629369817792 
+            mark = "260{int=77,t_maxInt=-27.77,f0=172," 
+        points [343]:
+            number = 205.57018706031067 
+            mark = "260{int=78,t_maxInt=-27.56,f0=199," 
+        points [344]:
+            number = 205.9210709821948 
+            mark = "260{int=80,t_maxInt=-27.21,f0=148," 
+        points [345]:
+            number = 207.1799362379581 
+            mark = "262{int=77,t_maxInt=70.11,f0=123," 
+        points [346]:
+            number = 207.27432557756137 
+            mark = "262{int=76,t_maxInt=70.20,f0=452," 
+        points [347]:
+            number = 207.5776417107671 
+            mark = "262{int=78,t_maxInt=70.51,f0=130," 
+        points [348]:
+            number = 208.0950490372188 
+            mark = "264{int=75,t_maxInt=-322.14,f0=105," 
+        points [349]:
+            number = 208.15983884308662 
+            mark = "264{int=66,t_maxInt=-322.07,f0=104," 
+        points [350]:
+            number = 209.20983824695335 
+            mark = "266{int=79,t_maxInt=147.42,f0=169," 
+        points [351]:
+            number = 209.88103454324707 
+            mark = "266{int=78,t_maxInt=148.09,f0=128," 
+        points [352]:
+            number = 210.33599134080865 
+            mark = "266{int=77,t_maxInt=148.55,f0=124," 
+        points [353]:
+            number = 211.02476577264486 
+            mark = "266{int=76,t_maxInt=149.23,f0=228," 
+        points [354]:
+            number = 211.9059504081011 
+            mark = "266{int=75,t_maxInt=150.12,f0=128," 
+        points [355]:
+            number = 212.9580460865418 
+            mark = "268{int=65,t_maxInt=-237.39,f0=354," 
+        points [356]:
+            number = 213.0149644108371 
+            mark = "268{int=60,t_maxInt=-237.33,f0=350," 
+        points [357]:
+            number = 215.5489457222363 
+            mark = "274{int=69,t_maxInt=-58.44,f0=348," 
+        points [358]:
+            number = 215.82294909428222 
+            mark = "276{int=75,t_maxInt=-475.63,f0=440," 
+        points [359]:
+            number = 215.87924014124778 
+            mark = "276{int=72,t_maxInt=-475.57,f0=446," 
+        points [360]:
+            number = 215.93470652809899 
+            mark = "276{int=68,t_maxInt=-475.51,f0=446," 
+        points [361]:
+            number = 216.01584661897218 
+            mark = "276{int=62,t_maxInt=-475.43,f0=434," 
+        points [362]:
+            number = 216.07411415521432 
+            mark = "277{int=57,t_maxInt=95.51,f0=432," 
+        points [363]:
+            number = 218.0615070684132 
+            mark = "278{int=74,t_maxInt=37.73,f0=191," 
+        points [364]:
+            number = 218.22416249956768 
+            mark = "278{int=65,t_maxInt=37.90,f0=484," 
+        points [365]:
+            number = 219.0214050148903 
+            mark = "278{int=59,t_maxInt=38.69,f0=479," 
+        points [366]:
+            number = 219.28843282683349 
+            mark = "279{int=56,t_maxInt=-261.07,f0=386," 
+        points [367]:
+            number = 219.55882192340934 
+            mark = "280{int=75,t_maxInt=-502.48,f0=424," 
+        points [368]:
+            number = 219.67374403010848 
+            mark = "280{int=64,t_maxInt=-502.37,f0=255," 
+        points [369]:
+            number = 219.7290986818557 
+            mark = "280{int=63,t_maxInt=-502.31,f0=288," 
+        points [370]:
+            number = 219.78386220126652 
+            mark = "280{int=62,t_maxInt=-502.25,f0=381," 
+        points [371]:
+            number = 219.83737161774147 
+            mark = "281{int=56,t_maxInt=-924.97,f0=453," 
+        points [372]:
+            number = 220.0726444263803 
+            mark = "282{int=73,t_maxInt=-246.02,f0=377," 
+        points [373]:
+            number = 220.36941921302807 
+            mark = "282{int=77,t_maxInt=-245.72,f0=120," 
+        points [374]:
+            number = 220.62593009700046 
+            mark = "284{int=58,t_maxInt=-2536.62,f0=451," 
+        points [375]:
+            number = 222.0305618519315 
+            mark = "286{int=79,t_maxInt=116.17,f0=173," 
+        points [376]:
+            number = 222.553163669423 
+            mark = "286{int=77,t_maxInt=116.70,f0=167," 
+        points [377]:
+            number = 224.58877915913607 
+            mark = "288{int=74,t_maxInt=47.26,f0=104," 
+        points [378]:
+            number = 225.3930561708936 
+            mark = "288{int=61,t_maxInt=48.06,f0=428," 
+        points [379]:
+            number = 226.40735863649203 
+            mark = "290{int=77,t_maxInt=92.01,f0=174," 
+        points [380]:
+            number = 226.94826022137642 
+            mark = "290{int=76,t_maxInt=92.56,f0=124," 
+        points [381]:
+            number = 228.0400196910672 
+            mark = "292{int=78,t_maxInt=146.44,f0=185," 
+        points [382]:
+            number = 229.99382676934212 
+            mark = "292{int=77,t_maxInt=148.39,f0=115," 
+        points [383]:
+            number = 230.41896562948213 
+            mark = "292{int=77,t_maxInt=148.82,f0=106," 
+        points [384]:
+            number = 230.58585055373987 
+            mark = "292{int=68,t_maxInt=148.98,f0=363," 
+        points [385]:
+            number = 231.06899121062526 
+            mark = "294{int=78,t_maxInt=-284.14,f0=138," 
+        points [386]:
+            number = 231.22951953842048 
+            mark = "294{int=68,t_maxInt=-283.98,f0=123," 
+        points [387]:
+            number = 231.49868540935017 
+            mark = "296{int=75,t_maxInt=-358.72,f0=103," 
+        points [388]:
+            number = 232.29747297783396 
+            mark = "298{int=76,t_maxInt=-86.51,f0=106," 
+        points [389]:
+            number = 232.64223871144327 
+            mark = "298{int=76,t_maxInt=-86.17,f0=96," 
+        points [390]:
+            number = 234.90655304082648 
+            mark = "304{int=79,t_maxInt=-262.49,f0=165," 
+        points [391]:
+            number = 236.5487064506061 
+            mark = "306{int=78,t_maxInt=76.64,f0=138," 
+        points [392]:
+            number = 236.6096304439662 
+            mark = "306{int=61,t_maxInt=76.70,f0=135," 
+        points [393]:
+            number = 236.80002335137164 
+            mark = "306{int=78,t_maxInt=76.89,f0=155," 
+        points [394]:
+            number = 237.7854265275117 
+            mark = "308{int=76,t_maxInt=30.62,f0=108," 
+        points [395]:
+            number = 237.89266243809755 
+            mark = "308{int=75,t_maxInt=30.73,f0=108," 
+        points [396]:
+            number = 238.1704926989988 
+            mark = "309{int=57,t_maxInt=-1114.90,f0=459," 
+        points [397]:
+            number = 238.67448843059978 
+            mark = "310{int=77,t_maxInt=-92.32,f0=135," 
+        points [398]:
+            number = 238.94559208398948 
+            mark = "310{int=73,t_maxInt=-92.05,f0=471," 
+        points [399]:
+            number = 239.88437413621074 
+            mark = "312{int=65,t_maxInt=-335.93,f0=423," 
+        points [400]:
+            number = 239.9353338788752 
+            mark = "312{int=63,t_maxInt=-335.88,f0=388," 
+        points [401]:
+            number = 240.3599294450647 
+            mark = "314{int=75,t_maxInt=114.27,f0=104," 
+        points [402]:
+            number = 240.5061969999833 
+            mark = "314{int=76,t_maxInt=114.41,f0=107," 
+        points [403]:
+            number = 240.72156159087703 
+            mark = "314{int=69,t_maxInt=114.63,f0=99," 
+        points [404]:
+            number = 241.28367202815122 
+            mark = "314{int=74,t_maxInt=115.19,f0=107," 
+        points [405]:
+            number = 241.91446869354897 
+            mark = "314{int=75,t_maxInt=115.82,f0=100," 
+        points [406]:
+            number = 243.09072454302728 
+            mark = "316{int=77,t_maxInt=52.58,f0=171," 
+        points [407]:
+            number = 243.4536768647672 
+            mark = "316{int=75,t_maxInt=52.95,f0=417," 
+        points [408]:
+            number = 243.5368746198209 
+            mark = "316{int=74,t_maxInt=53.03,f0=412," 
+        points [409]:
+            number = 245.19339590553 
+            mark = "318{int=75,t_maxInt=136.99,f0=222," 
+        points [410]:
+            number = 245.2902800795994 
+            mark = "318{int=66,t_maxInt=137.08,f0=214," 
+        points [411]:
+            number = 247.86129632690714 
+            mark = "320{int=79,t_maxInt=122.36,f0=137," 
+        points [412]:
+            number = 248.61652796619543 
+            mark = "320{int=79,t_maxInt=123.11,f0=130," 
+        points [413]:
+            number = 248.7234244840491 
+            mark = "320{int=73,t_maxInt=123.22,f0=119," 
+        points [414]:
+            number = 249.37430896915646 
+            mark = "322{int=76,t_maxInt=128.21,f0=112," 
+        points [415]:
+            number = 249.7307884424014 
+            mark = "322{int=73,t_maxInt=128.56,f0=90," 
+        points [416]:
+            number = 250.09860062418122 
+            mark = "322{int=71,t_maxInt=128.93,f0=115," 
+        points [417]:
+            number = 250.352927379276 
+            mark = "322{int=77,t_maxInt=129.18,f0=134," 
+        points [418]:
+            number = 250.4588580524694 
+            mark = "322{int=77,t_maxInt=129.29,f0=129," 
+        points [419]:
+            number = 250.67772167521616 
+            mark = "322{int=76,t_maxInt=129.51,f0=113," 
+        points [420]:
+            number = 250.91021038575042 
+            mark = "322{int=77,t_maxInt=129.74,f0=118," 
+        points [421]:
+            number = 250.96524327370366 
+            mark = "322{int=77,t_maxInt=129.80,f0=123," 
+        points [422]:
+            number = 251.14009692926004 
+            mark = "322{int=59,t_maxInt=129.97,f0=115," 
+        points [423]:
+            number = 251.4044502142345 
+            mark = "324{int=74,t_maxInt=99.64,f0=102," 
+        points [424]:
+            number = 251.73631201290053 
+            mark = "324{int=76,t_maxInt=99.98,f0=106," 
+        points [425]:
+            number = 252.06410399407116 
+            mark = "324{int=67,t_maxInt=100.30,f0=345," 
+        points [426]:
+            number = 252.64425717088182 
+            mark = "324{int=75,t_maxInt=100.88,f0=98," 
+        points [427]:
+            number = 252.87308380728888 
+            mark = "324{int=73,t_maxInt=101.11,f0=466," 
+        points [428]:
+            number = 252.94944692716916 
+            mark = "324{int=61,t_maxInt=101.19,f0=471," 
+        points [429]:
+            number = 253.00434244032766 
+            mark = "325{int=57,t_maxInt=-226.11,f0=473," 
+        points [430]:
+            number = 254.02557688579486 
+            mark = "326{int=67,t_maxInt=-147.08,f0=181," 
+        points [431]:
+            number = 254.36972669536635 
+            mark = "328{int=76,t_maxInt=-123.96,f0=227," 
+        points [432]:
+            number = 255.01543168302206 
+            mark = "329{int=58,t_maxInt=-522.14,f0=345," 
+        points [433]:
+            number = 255.29553411092218 
+            mark = "330{int=62,t_maxInt=-235.54,f0=115," 
+        points [434]:
+            number = 255.65149583080049 
+            mark = "330{int=76,t_maxInt=-235.19,f0=116," 
+        points [435]:
+            number = 258.12658963904437 
+            mark = "335{int=58,t_maxInt=-374.45,f0=472," 
+        points [436]:
+            number = 258.181183571319 
+            mark = "335{int=55,t_maxInt=-374.40,f0=472," 
+        points [437]:
+            number = 258.58002767006985 
+            mark = "336{int=70,t_maxInt=69.62,f0=423," 
+        points [438]:
+            number = 258.915490987043 
+            mark = "336{int=76,t_maxInt=69.95,f0=128," 
+        points [439]:
+            number = 259.39536453847296 
+            mark = "336{int=77,t_maxInt=70.43,f0=115," 
+        points [440]:
+            number = 262.1939322725682 
+            mark = "338{int=80,t_maxInt=164.61,f0=154," 
+        points [441]:
+            number = 263.7610616552057 
+            mark = "338{int=72,t_maxInt=166.18,f0=164," 
+        points [442]:
+            number = 265.1536610237745 
+            mark = "340{int=77,t_maxInt=14.86,f0=125," 
+        points [443]:
+            number = 265.9033350278222 
+            mark = "343{int=57,t_maxInt=-202.20,f0=353," 
+        points [444]:
+            number = 266.5033164319448 
+            mark = "344{int=74,t_maxInt=220.18,f0=115," 
+        points [445]:
+            number = 266.7457399786026 
+            mark = "344{int=79,t_maxInt=220.42,f0=143," 
+        points [446]:
+            number = 267.6480100719479 
+            mark = "344{int=77,t_maxInt=221.32,f0=139," 
+        points [447]:
+            number = 267.76754696376173 
+            mark = "344{int=74,t_maxInt=221.44,f0=118," 
+        points [448]:
+            number = 268.08566024026453 
+            mark = "344{int=80,t_maxInt=221.76,f0=146," 
+        points [449]:
+            number = 268.71287661820554 
+            mark = "344{int=76,t_maxInt=222.39,f0=131," 
+        points [450]:
+            number = 271.0990754309828 
+            mark = "344{int=78,t_maxInt=224.78,f0=153," 
+        points [451]:
+            number = 271.6723790798707 
+            mark = "344{int=64,t_maxInt=225.35,f0=385," 
+        points [452]:
+            number = 272.0300748624121 
+            mark = "344{int=74,t_maxInt=225.71,f0=448," 
+        points [453]:
+            number = 273.0931809786883 
+            mark = "346{int=75,t_maxInt=162.39,f0=115," 
+        points [454]:
+            number = 273.6585595201661 
+            mark = "346{int=78,t_maxInt=162.96,f0=142," 
+        points [455]:
+            number = 273.7355501135203 
+            mark = "346{int=78,t_maxInt=163.03,f0=137," 
+        points [456]:
+            number = 274.0324590407139 
+            mark = "346{int=77,t_maxInt=163.33,f0=115," 
+        points [457]:
+            number = 274.21530456776776 
+            mark = "346{int=75,t_maxInt=163.51,f0=108," 
+        points [458]:
+            number = 274.6179222646098 
+            mark = "346{int=72,t_maxInt=163.92,f0=416," 
+        points [459]:
+            number = 274.682670606067 
+            mark = "346{int=71,t_maxInt=163.98,f0=414," 
+        points [460]:
+            number = 274.9648435415846 
+            mark = "346{int=76,t_maxInt=164.26,f0=411," 
+        points [461]:
+            number = 276.01346954200443 
+            mark = "348{int=74,t_maxInt=-62.07,f0=132," 
+        points [462]:
+            number = 276.41148967885067 
+            mark = "348{int=79,t_maxInt=-61.67,f0=152," 
+        points [463]:
+            number = 277.2425662885215 
+            mark = "350{int=75,t_maxInt=171.28,f0=119," 
+        points [464]:
+            number = 277.51326107092103 
+            mark = "350{int=77,t_maxInt=171.55,f0=124," 
+        points [465]:
+            number = 277.8061194842033 
+            mark = "350{int=73,t_maxInt=171.84,f0=103," 
+        points [466]:
+            number = 278.31997838127216 
+            mark = "350{int=75,t_maxInt=172.36,f0=117," 
+        points [467]:
+            number = 278.4676364578977 
+            mark = "350{int=75,t_maxInt=172.51,f0=107," 
+        points [468]:
+            number = 279.498895828079 
+            mark = "350{int=72,t_maxInt=173.54,f0=334," 
+        points [469]:
+            number = 280.03404129157946 
+            mark = "352{int=67,t_maxInt=-333.89,f0=97," 
+        points [470]:
+            number = 280.2248562256535 
+            mark = "352{int=75,t_maxInt=-333.70,f0=106," 
+        points [471]:
+            number = 281.8461172116134 
+            mark = "354{int=78,t_maxInt=65.07,f0=113," 
+        points [472]:
+            number = 281.9012719151657 
+            mark = "354{int=77,t_maxInt=65.12,f0=109," 
+        points [473]:
+            number = 282.0094198781537 
+            mark = "354{int=76,t_maxInt=65.23,f0=103," 
+        points [474]:
+            number = 282.1273625289977 
+            mark = "354{int=74,t_maxInt=65.35,f0=92," 
+        points [475]:
+            number = 282.78604686871876 
+            mark = "356{int=65,t_maxInt=-452.70,f0=485," 
+        points [476]:
+            number = 282.8455380100529 
+            mark = "357{int=57,t_maxInt=-2242.26,f0=485," 
+        points [477]:
+            number = 283.13978045228436 
+            mark = "358{int=75,t_maxInt=-105.49,f0=106," 
+        points [478]:
+            number = 283.5151977120567 
+            mark = "358{int=68,t_maxInt=-105.12,f0=433," 
+        points [479]:
+            number = 283.62526682164315 
+            mark = "358{int=57,t_maxInt=-105.01,f0=437," 
+        points [480]:
+            number = 285.0332506044375 
+            mark = "359{int=59,t_maxInt=86.95,f0=353," 
+        points [481]:
+            number = 285.2958827915607 
+            mark = "360{int=77,t_maxInt=37.83,f0=193," 
+        points [482]:
+            number = 285.6064464734946 
+            mark = "360{int=73,t_maxInt=38.14,f0=156," 
+        points [483]:
+            number = 285.92901778999817 
+            mark = "360{int=78,t_maxInt=38.46,f0=145," 
+        points [484]:
+            number = 287.05893379814324 
+            mark = "362{int=77,t_maxInt=45.02,f0=119," 
+        points [485]:
+            number = 287.3472135777395 
+            mark = "362{int=66,t_maxInt=45.30,f0=470," 
+        points [486]:
+            number = 287.55600719865515 
+            mark = "362{int=65,t_maxInt=45.51,f0=481," 
+        points [487]:
+            number = 287.7257546902467 
+            mark = "362{int=60,t_maxInt=45.68,f0=481," 
+        points [488]:
+            number = 288.4595782060791 
+            mark = "364{int=59,t_maxInt=-343.16,f0=482," 
+        points [489]:
+            number = 288.5167947672819 
+            mark = "365{int=57,t_maxInt=-418.53,f0=484," 
+        points [490]:
+            number = 289.8693214445252 
+            mark = "368{int=64,t_maxInt=-179.77,f0=430," 
+        points [491]:
+            number = 290.64583969253755 
+            mark = "370{int=72,t_maxInt=-213.39,f0=391," 
+        points [492]:
+            number = 290.87939766692693 
+            mark = "370{int=65,t_maxInt=-213.15,f0=481," 
+        points [493]:
+            number = 292.1477520323524 
+            mark = "372{int=72,t_maxInt=50.65,f0=165," 
+        points [494]:
+            number = 292.3898873971141 
+            mark = "372{int=78,t_maxInt=50.89,f0=236," 
+        points [495]:
+            number = 293.70722088169344 
+            mark = "374{int=72,t_maxInt=177.54,f0=375," 
+        points [496]:
+            number = 294.06956575357225 
+            mark = "374{int=76,t_maxInt=177.90,f0=115," 
+        points [497]:
+            number = 294.2479306786093 
+            mark = "374{int=76,t_maxInt=178.08,f0=103," 
+        points [498]:
+            number = 294.2996811624717 
+            mark = "374{int=75,t_maxInt=178.13,f0=99," 
+        points [499]:
+            number = 294.54984083840543 
+            mark = "374{int=73,t_maxInt=178.38,f0=96," 
+        points [500]:
+            number = 294.62063759313867 
+            mark = "374{int=69,t_maxInt=178.45,f0=85," 
+        points [501]:
+            number = 295.4668750883718 
+            mark = "374{int=76,t_maxInt=179.30,f0=113," 
+        points [502]:
+            number = 295.71488118393574 
+            mark = "374{int=74,t_maxInt=179.55,f0=95," 
+        points [503]:
+            number = 297.466237141815 
+            mark = "376{int=76,t_maxInt=175.06,f0=142," 
+        points [504]:
+            number = 297.5510816585482 
+            mark = "376{int=76,t_maxInt=175.14,f0=135," 
+        points [505]:
+            number = 297.80006085400527 
+            mark = "376{int=76,t_maxInt=175.39,f0=113," 
+        points [506]:
+            number = 297.8508865876082 
+            mark = "376{int=75,t_maxInt=175.44,f0=111," 
+        points [507]:
+            number = 298.0557611335423 
+            mark = "376{int=74,t_maxInt=175.65,f0=104," 
+        points [508]:
+            number = 298.8322537016159 
+            mark = "376{int=77,t_maxInt=176.42,f0=152," 
+        points [509]:
+            number = 299.05073861943094 
+            mark = "376{int=76,t_maxInt=176.64,f0=113," 
+        points [510]:
+            number = 299.85148236864075 
+            mark = "378{int=68,t_maxInt=-121.23,f0=109," 
+        points [511]:
+            number = 299.99088086131076 
+            mark = "378{int=74,t_maxInt=-121.09,f0=133," 
+        points [512]:
+            number = 300.30952430444506 
+            mark = "378{int=74,t_maxInt=-120.77,f0=98," 
+        points [513]:
+            number = 300.36363731403543 
+            mark = "378{int=74,t_maxInt=-120.72,f0=97," 
+        points [514]:
+            number = 301.737800120109 
+            mark = "380{int=76,t_maxInt=105.85,f0=113," 
+        points [515]:
+            number = 301.8873962606945 
+            mark = "380{int=68,t_maxInt=106.00,f0=105," 
+        points [516]:
+            number = 304.05673973950564 
+            mark = "382{int=80,t_maxInt=177.81,f0=155," 
+        points [517]:
+            number = 304.1606133448942 
+            mark = "382{int=76,t_maxInt=177.91,f0=151," 
+        points [518]:
+            number = 304.54374987504195 
+            mark = "382{int=76,t_maxInt=178.29,f0=112," 
+        points [519]:
+            number = 304.6091100316697 
+            mark = "382{int=75,t_maxInt=178.36,f0=112," 
+        points [520]:
+            number = 304.76686187707054 
+            mark = "382{int=71,t_maxInt=178.52,f0=109," 
+        points [521]:
+            number = 304.9358118916059 
+            mark = "382{int=74,t_maxInt=178.68,f0=100," 
+        points [522]:
+            number = 306.6787646204369 
+            mark = "384{int=73,t_maxInt=-240.66,f0=123," 
+        points [523]:
+            number = 306.9296610082037 
+            mark = "384{int=78,t_maxInt=-240.41,f0=168," 
+        points [524]:
+            number = 308.2618236979506 
+            mark = "386{int=76,t_maxInt=7.37,f0=124," 
+        points [525]:
+            number = 308.5169484463232 
+            mark = "386{int=74,t_maxInt=7.62,f0=120," 
+        points [526]:
+            number = 308.60727045615397 
+            mark = "386{int=59,t_maxInt=7.71,f0=487," 
+        points [527]:
+            number = 308.9725409951969 
+            mark = "386{int=77,t_maxInt=8.08,f0=135," 
+        points [528]:
+            number = 309.06958966135267 
+            mark = "386{int=73,t_maxInt=8.18,f0=125," 
+        points [529]:
+            number = 309.29419063629535 
+            mark = "388{int=75,t_maxInt=-180.02,f0=102," 
+        points [530]:
+            number = 310.4935694279846 
+            mark = "390{int=72,t_maxInt=-89.32,f0=108," 
+        points [531]:
+            number = 310.80773039870166 
+            mark = "390{int=73,t_maxInt=-89.00,f0=86," 
+        points [532]:
+            number = 312.77923183468823 
+            mark = "392{int=78,t_maxInt=71.91,f0=176," 
+        points [533]:
+            number = 312.89971156121163 
+            mark = "392{int=73,t_maxInt=72.03,f0=174," 
+        points [534]:
+            number = 313.1767334533284 
+            mark = "392{int=76,t_maxInt=72.30,f0=124," 
+        points [535]:
+            number = 313.226814768191 
+            mark = "392{int=76,t_maxInt=72.35,f0=119," 
+        points [536]:
+            number = 313.33820924481034 
+            mark = "392{int=74,t_maxInt=72.46,f0=110," 
+        points [537]:
+            number = 314.1042631936534 
+            mark = "394{int=77,t_maxInt=-4.87,f0=135," 
+        points [538]:
+            number = 314.568829157427 
+            mark = "394{int=76,t_maxInt=-4.40,f0=100," 
+        points [539]:
+            number = 314.6788095117929 
+            mark = "394{int=74,t_maxInt=-4.29,f0=98," 
+        points [540]:
+            number = 314.7642092461538 
+            mark = "394{int=70,t_maxInt=-4.21,f0=94," 
+        points [541]:
+            number = 315.4178698848528 
+            mark = "396{int=74,t_maxInt=-36.35,f0=101," 
+        points [542]:
+            number = 315.57684732345126 
+            mark = "396{int=70,t_maxInt=-36.19,f0=94," 
+        points [543]:
+            number = 318.7095406606373 
+            mark = "398{int=79,t_maxInt=267.82,f0=197," 
+        points [544]:
+            number = 320.34056581452046 
+            mark = "398{int=73,t_maxInt=269.45,f0=104," 
+        points [545]:
+            number = 320.5472518804048 
+            mark = "398{int=76,t_maxInt=269.66,f0=118," 
+        points [546]:
+            number = 320.89887157424647 
+            mark = "398{int=76,t_maxInt=270.01,f0=103," 
+        points [547]:
+            number = 321.04068293961734 
+            mark = "398{int=73,t_maxInt=270.15,f0=100," 
+        points [548]:
+            number = 321.19300307726246 
+            mark = "398{int=76,t_maxInt=270.31,f0=100," 
+        points [549]:
+            number = 322.8964859021449 
+            mark = "398{int=59,t_maxInt=272.01,f0=385," 
+        points [550]:
+            number = 323.0403947144002 
+            mark = "398{int=74,t_maxInt=272.15,f0=428," 
+        points [551]:
+            number = 323.8565054227042 
+            mark = "398{int=77,t_maxInt=272.97,f0=122," 
+        points [552]:
+            number = 324.240666149203 
+            mark = "398{int=75,t_maxInt=273.35,f0=100," 
+        points [553]:
+            number = 324.6198660580625 
+            mark = "399{int=57,t_maxInt=-440.96,f0=484," 
+        points [554]:
+            number = 326.1477911565956 
+            mark = "402{int=77,t_maxInt=164.69,f0=133," 
+        points [555]:
+            number = 326.27714389625896 
+            mark = "402{int=77,t_maxInt=164.81,f0=122," 
+        points [556]:
+            number = 326.53549879924856 
+            mark = "402{int=78,t_maxInt=165.07,f0=170," 
+        points [557]:
+            number = 326.69769470872404 
+            mark = "402{int=73,t_maxInt=165.24,f0=157," 
+        points [558]:
+            number = 328.22554460541426 
+            mark = "404{int=77,t_maxInt=15.31,f0=123," 
+        points [559]:
+            number = 328.85197080066735 
+            mark = "404{int=74,t_maxInt=15.93,f0=97," 
+        points [560]:
+            number = 329.5785808928792 
+            mark = "406{int=72,t_maxInt=172.54,f0=395," 
+        points [561]:
+            number = 330.19961399779174 
+            mark = "406{int=71,t_maxInt=173.16,f0=126," 
+        points [562]:
+            number = 331.54564408098827 
+            mark = "408{int=76,t_maxInt=-852.13,f0=105," 
+        points [563]:
+            number = 331.66370640634455 
+            mark = "408{int=72,t_maxInt=-852.01,f0=98," 
+        points [564]:
+            number = 332.5363485456654 
+            mark = "410{int=72,t_maxInt=-383.26,f0=432," 
+        points [565]:
+            number = 332.612515721664 
+            mark = "411{int=57,t_maxInt=-498.88,f0=439," 
+        points [566]:
+            number = 333.0116477278622 
+            mark = "412{int=69,t_maxInt=169.14,f0=458," 
+        points [567]:
+            number = 333.1780649319621 
+            mark = "412{int=78,t_maxInt=169.30,f0=364," 
+        points [568]:
+            number = 333.3652491282527 
+            mark = "412{int=78,t_maxInt=169.49,f0=165," 
+        points [569]:
+            number = 333.6359851005572 
+            mark = "412{int=79,t_maxInt=169.76,f0=121," 
+        points [570]:
+            number = 333.71247477484985 
+            mark = "412{int=78,t_maxInt=169.84,f0=126," 
+        points [571]:
+            number = 333.7793490978485 
+            mark = "412{int=60,t_maxInt=169.90,f0=126," 
+        points [572]:
+            number = 334.0519555422502 
+            mark = "412{int=76,t_maxInt=170.18,f0=96," 
+        points [573]:
+            number = 334.2814947220722 
+            mark = "412{int=63,t_maxInt=170.41,f0=478," 
+        points [574]:
+            number = 334.3377979019999 
+            mark = "412{int=58,t_maxInt=170.46,f0=386," 
+        points [575]:
+            number = 334.53082677230714 
+            mark = "412{int=78,t_maxInt=170.65,f0=160," 
+        points [576]:
+            number = 337.1068122966689 
+            mark = "416{int=66,t_maxInt=-163.58,f0=36," 
+        points [577]:
+            number = 339.36077038226966 
+            mark = "420{int=78,t_maxInt=206.67,f0=152," 
+        points [578]:
+            number = 340.49694456672063 
+            mark = "420{int=73,t_maxInt=207.80,f0=100," 
+        points [579]:
+            number = 341.12906817615726 
+            mark = "420{int=69,t_maxInt=208.43,f0=98," 
+        points [580]:
+            number = 341.42010324286167 
+            mark = "422{int=76,t_maxInt=-699.13,f0=115," 
+        points [581]:
+            number = 341.932817075876 
+            mark = "424{int=71,t_maxInt=-700.20,f0=99," 
+        points [582]:
+            number = 342.9270161864978 
+            mark = "426{int=68,t_maxInt=-1134.54,f0=78," 
+        points [583]:
+            number = 343.17557794748296 
+            mark = "428{int=77,t_maxInt=-785.49,f0=119," 
+        points [584]:
+            number = 343.28373775476666 
+            mark = "428{int=71,t_maxInt=-785.39,f0=116," 
+        points [585]:
+            number = 343.3893361100869 
+            mark = "428{int=69,t_maxInt=-785.28,f0=109," 
+        points [586]:
+            number = 343.8907889923854 
+            mark = "430{int=75,t_maxInt=-466.87,f0=107," 
+        points [587]:
+            number = 344.2250553762087 
+            mark = "431{int=57,t_maxInt=-467.54,f0=466," 
+        points [588]:
+            number = 344.7178249001573 
+            mark = "432{int=70,t_maxInt=268.48,f0=111," 
+        points [589]:
+            number = 345.15245020169925 
+            mark = "432{int=77,t_maxInt=268.91,f0=117," 
+        points [590]:
+            number = 345.2878779171528 
+            mark = "432{int=76,t_maxInt=269.05,f0=115," 
+        points [591]:
+            number = 345.42188424001586 
+            mark = "432{int=76,t_maxInt=269.18,f0=110," 
+        points [592]:
+            number = 345.63704682278484 
+            mark = "432{int=77,t_maxInt=269.40,f0=109," 
+        points [593]:
+            number = 345.759211989694 
+            mark = "432{int=76,t_maxInt=269.52,f0=106," 
+        points [594]:
+            number = 345.96838612377815 
+            mark = "432{int=76,t_maxInt=269.73,f0=111," 
+        points [595]:
+            number = 346.29610499294074 
+            mark = "432{int=71,t_maxInt=270.05,f0=95," 
+        points [596]:
+            number = 347.4955782029809 
+            mark = "432{int=77,t_maxInt=271.25,f0=126," 
+        points [597]:
+            number = 348.61227601496535 
+            mark = "432{int=77,t_maxInt=272.37,f0=131," 
+        points [598]:
+            number = 350.20334182278503 
+            mark = "434{int=71,t_maxInt=141.17,f0=143," 
+        points [599]:
+            number = 350.4213733512746 
+            mark = "434{int=76,t_maxInt=141.39,f0=109," 
+        points [600]:
+            number = 350.7078342598277 
+            mark = "434{int=78,t_maxInt=141.68,f0=139," 
+        points [601]:
+            number = 352.4158824796916 
+            mark = "436{int=76,t_maxInt=146.95,f0=114," 
+        points [602]:
+            number = 352.7799161145978 
+            mark = "436{int=70,t_maxInt=147.32,f0=148," 
+        points [603]:
+            number = 353.1383684755233 
+            mark = "436{int=77,t_maxInt=147.67,f0=122," 
+        points [604]:
+            number = 353.189434285998 
+            mark = "436{int=77,t_maxInt=147.72,f0=121," 
+        points [605]:
+            number = 353.41658583424874 
+            mark = "436{int=70,t_maxInt=147.95,f0=111," 
+        points [606]:
+            number = 353.7172404334385 
+            mark = "438{int=74,t_maxInt=-607.18,f0=376," 
+        points [607]:
+            number = 353.9555763185944 
+            mark = "438{int=59,t_maxInt=-606.95,f0=428," 
+        points [608]:
+            number = 354.7893369239097 
+            mark = "440{int=74,t_maxInt=-131.72,f0=382," 
+        points [609]:
+            number = 356.8529318561251 
+            mark = "442{int=79,t_maxInt=-270.91,f0=157," 
+        points [610]:
+            number = 356.98499927559357 
+            mark = "442{int=79,t_maxInt=-270.78,f0=156," 
+        points [611]:
+            number = 357.8380509049266 
+            mark = "444{int=77,t_maxInt=-470.43,f0=168," 
+        points [612]:
+            number = 358.159894980563 
+            mark = "444{int=70,t_maxInt=-470.11,f0=220," 
+        points [613]:
+            number = 359.05102732787276 
+            mark = "448{int=79,t_maxInt=108.51,f0=136," 
+        points [614]:
+            number = 359.3842932021397 
+            mark = "448{int=71,t_maxInt=108.84,f0=394," 
+        points [615]:
+            number = 359.7732893952793 
+            mark = "448{int=76,t_maxInt=109.23,f0=112," 
+        points [616]:
+            number = 360.0088713847079 
+            mark = "448{int=76,t_maxInt=109.46,f0=100," 
+        points [617]:
+            number = 360.06207072718394 
+            mark = "448{int=74,t_maxInt=109.52,f0=96," 
+        points [618]:
+            number = 361.96071816559686 
+            mark = "451{int=57,t_maxInt=-2019.12,f0=483," 
+        points [619]:
+            number = 362.19296374090106 
+            mark = "452{int=75,t_maxInt=-140.69,f0=96," 
+        points [620]:
+            number = 362.9596834694623 
+            mark = "454{int=69,t_maxInt=-2157.18,f0=99," 
+        points [621]:
+            number = 364.74147814368314 
+            mark = "458{int=75,t_maxInt=-1706.96,f0=133," 
+        points [622]:
+            number = 365.1512693809912 
+            mark = "460{int=77,t_maxInt=-626.47,f0=147," 
+        points [623]:
+            number = 366.2355468851163 
+            mark = "462{int=63,t_maxInt=-125.57,f0=433," 
+        points [624]:
+            number = 366.6184045577961 
+            mark = "462{int=57,t_maxInt=-125.18,f0=482," 
+        points [625]:
+            number = 368.33805552503685 
+            mark = "464{int=79,t_maxInt=57.60,f0=158," 
+        points [626]:
+            number = 368.9402413713625 
+            mark = "464{int=75,t_maxInt=58.20,f0=101," 
+        points [627]:
+            number = 369.03982850069093 
+            mark = "464{int=74,t_maxInt=58.30,f0=96," 
+        points [628]:
+            number = 369.62977076012396 
+            mark = "466{int=77,t_maxInt=167.22,f0=195," 
+        points [629]:
+            number = 369.7064933870745 
+            mark = "466{int=68,t_maxInt=167.29,f0=188," 
+        points [630]:
+            number = 369.9095979714358 
+            mark = "466{int=78,t_maxInt=167.50,f0=139," 
+        points [631]:
+            number = 370.1632877786798 
+            mark = "466{int=77,t_maxInt=167.75,f0=120," 
+        points [632]:
+            number = 370.44961207030764 
+            mark = "466{int=77,t_maxInt=168.04,f0=341," 
+        points [633]:
+            number = 372.28366200977825 
+            mark = "468{int=73,t_maxInt=153.38,f0=96," 
+        points [634]:
+            number = 372.7880776854226 
+            mark = "468{int=76,t_maxInt=153.88,f0=102," 
+        points [635]:
+            number = 373.2729756989947 
+            mark = "470{int=71,t_maxInt=3.06,f0=96," 
+        points [636]:
+            number = 373.84019022878226 
+            mark = "470{int=66,t_maxInt=3.63,f0=103," 
+        points [637]:
+            number = 374.05756379819394 
+            mark = "470{int=70,t_maxInt=3.85,f0=101," 
+        points [638]:
+            number = 375.5941584743722 
+            mark = "472{int=76,t_maxInt=-112.81,f0=108," 
+        points [639]:
+            number = 375.6571264205198 
+            mark = "472{int=74,t_maxInt=-112.74,f0=107," 
+        points [640]:
+            number = 375.79234292456687 
+            mark = "472{int=70,t_maxInt=-112.61,f0=103," 
+        points [641]:
+            number = 377.46398648278233 
+            mark = "474{int=80,t_maxInt=161.18,f0=207," 
+        points [642]:
+            number = 378.13498962725674 
+            mark = "474{int=76,t_maxInt=161.85,f0=120," 
+        points [643]:
+            number = 380.0277998781691 
+            mark = "476{int=72,t_maxInt=113.45,f0=105," 
+        points [644]:
+            number = 380.1910310526624 
+            mark = "476{int=75,t_maxInt=113.61,f0=431," 
+        points [645]:
+            number = 380.9636785115909 
+            mark = "476{int=75,t_maxInt=114.38,f0=96," 
+        points [646]:
+            number = 382.18112769799035 
+            mark = "478{int=79,t_maxInt=234.35,f0=198," 
+        points [647]:
+            number = 383.08179128686095 
+            mark = "478{int=77,t_maxInt=235.25,f0=116," 
+        points [648]:
+            number = 383.38600727874126 
+            mark = "478{int=76,t_maxInt=235.56,f0=110," 
+        points [649]:
+            number = 383.6872412759579 
+            mark = "478{int=77,t_maxInt=235.86,f0=120," 
+        points [650]:
+            number = 384.500345943982 
+            mark = "478{int=67,t_maxInt=236.67,f0=413," 
+        points [651]:
+            number = 384.8889925239105 
+            mark = "480{int=72,t_maxInt=-558.20,f0=99," 
+        points [652]:
+            number = 384.9395756338929 
+            mark = "480{int=72,t_maxInt=-558.15,f0=100," 
+        points [653]:
+            number = 385.5959547656759 
+            mark = "482{int=69,t_maxInt=-617.85,f0=473," 
+        points [654]:
+            number = 387.4414532145366 
+            mark = "486{int=78,t_maxInt=88.64,f0=133," 
+        points [655]:
+            number = 388.3343884106699 
+            mark = "486{int=75,t_maxInt=89.54,f0=92," 
+        points [656]:
+            number = 388.43243253181413 
+            mark = "486{int=73,t_maxInt=89.63,f0=88," 
+        points [657]:
+            number = 389.8399101493723 
+            mark = "488{int=76,t_maxInt=67.27,f0=105," 
+        points [658]:
+            number = 390.13860999064724 
+            mark = "488{int=78,t_maxInt=67.57,f0=137," 
+        points [659]:
+            number = 392.33587118698557 
+            mark = "490{int=60,t_maxInt=-151.60,f0=344," 
+        points [660]:
+            number = 392.9235249443872 
+            mark = "492{int=77,t_maxInt=-9.29,f0=139," 
+        points [661]:
+            number = 393.337155948891 
+            mark = "492{int=75,t_maxInt=-8.87,f0=99," 
+        points [662]:
+            number = 393.51300354048664 
+            mark = "492{int=58,t_maxInt=-8.70,f0=485," 
+        points [663]:
+            number = 393.9416775707225 
+            mark = "494{int=76,t_maxInt=-199.24,f0=122," 
+        points [664]:
+            number = 394.5103305710462 
+            mark = "494{int=67,t_maxInt=-198.68,f0=451," 
+        points [665]:
+            number = 394.5627682393105 
+            mark = "495{int=59,t_maxInt=65.78,f0=452," 
+        points [666]:
+            number = 396.62506522644213 
+            mark = "498{int=59,t_maxInt=-11997.49,f0=393," 
+        points [667]:
+            number = 397.61980477789365 
+            mark = "500{int=71,t_maxInt=-54.08,f0=387," 
+        points [668]:
+            number = 397.79675211696923 
+            mark = "500{int=76,t_maxInt=-53.90,f0=108," 
+        points [669]:
+            number = 397.86380166319924 
+            mark = "500{int=75,t_maxInt=-53.83,f0=107," 
+        points [670]:
+            number = 398.17416993211407 
+            mark = "500{int=75,t_maxInt=-53.52,f0=98," 
+        points [671]:
+            number = 398.29870766971885 
+            mark = "500{int=74,t_maxInt=-53.40,f0=93," 
+        points [672]:
+            number = 399.38988999212285 
+            mark = "502{int=76,t_maxInt=-71.26,f0=103," 
+        points [673]:
+            number = 400.98439311376745 
+            mark = "504{int=70,t_maxInt=65.33,f0=96," 
+        points [674]:
+            number = 401.227048284063 
+            mark = "504{int=67,t_maxInt=65.57,f0=107," 
+        points [675]:
+            number = 401.87763594769035 
+            mark = "506{int=76,t_maxInt=21.74,f0=51," 
+        points [676]:
+            number = 401.9520484947042 
+            mark = "506{int=71,t_maxInt=21.81,f0=95," 
+        points [677]:
+            number = 402.1883248055185 
+            mark = "506{int=75,t_maxInt=22.05,f0=102," 
+        points [678]:
+            number = 402.4638522052172 
+            mark = "506{int=57,t_maxInt=22.32,f0=88," 
+        points [679]:
+            number = 403.52345464532203 
+            mark = "508{int=79,t_maxInt=-1223.10,f0=158," 
+        points [680]:
+            number = 403.88605506616864 
+            mark = "510{int=80,t_maxInt=226.79,f0=208," 
+        points [681]:
+            number = 405.165143132054 
+            mark = "510{int=67,t_maxInt=228.07,f0=387," 
+        points [682]:
+            number = 407.04502088586776 
+            mark = "512{int=77,t_maxInt=238.77,f0=160," 
+        points [683]:
+            number = 407.1552083741581 
+            mark = "512{int=76,t_maxInt=238.88,f0=157," 
+        points [684]:
+            number = 407.3684009988907 
+            mark = "512{int=75,t_maxInt=239.10,f0=121," 
+        points [685]:
+            number = 407.53675664801864 
+            mark = "512{int=75,t_maxInt=239.26,f0=108," 
+        points [686]:
+            number = 408.2616275252759 
+            mark = "512{int=75,t_maxInt=239.99,f0=122," 
+        points [687]:
+            number = 408.7988906418231 
+            mark = "512{int=71,t_maxInt=240.53,f0=90," 
+        points [688]:
+            number = 408.928438149904 
+            mark = "512{int=64,t_maxInt=240.66,f0=88," 
+        points [689]:
+            number = 411.7929223301749 
+            mark = "518{int=70,t_maxInt=49.35,f0=97," 
+        points [690]:
+            number = 412.8335759926822 
+            mark = "518{int=69,t_maxInt=50.39,f0=94," 
+        points [691]:
+            number = 413.16742390028924 
+            mark = "520{int=74,t_maxInt=-619.50,f0=103," 
+        points [692]:
+            number = 413.3765243855049 
+            mark = "520{int=62,t_maxInt=-619.29,f0=403," 
+        points [693]:
+            number = 413.44100724053453 
+            mark = "520{int=59,t_maxInt=-619.23,f0=415," 
+        points [694]:
+            number = 414.02344554699073 
+            mark = "524{int=67,t_maxInt=-1836.00,f0=446," 
+        points [695]:
+            number = 416.5180443856414 
+            mark = "526{int=78,t_maxInt=294.10,f0=164," 
+        points [696]:
+            number = 417.9237019315438 
+            mark = "526{int=78,t_maxInt=295.50,f0=131," 
+        points [697]:
+            number = 419.08805454308924 
+            mark = "526{int=80,t_maxInt=296.67,f0=162," 
+        points [698]:
+            number = 420.34940077548157 
+            mark = "528{int=75,t_maxInt=191.22,f0=120," 
+        points [699]:
+            number = 421.5729448195752 
+            mark = "528{int=59,t_maxInt=192.44,f0=352," 
+        points [700]:
+            number = 424.16566122359103 
+            mark = "532{int=76,t_maxInt=184.99,f0=115," 
+        points [701]:
+            number = 425.4998446531694 
+            mark = "534{int=78,t_maxInt=159.71,f0=174," 
+        points [702]:
+            number = 427.5064653721676 
+            mark = "536{int=75,t_maxInt=198.27,f0=114," 
+        points [703]:
+            number = 427.86383561877204 
+            mark = "536{int=78,t_maxInt=198.63,f0=128," 
+        points [704]:
+            number = 427.99263280196595 
+            mark = "536{int=77,t_maxInt=198.76,f0=121," 
+        points [705]:
+            number = 428.4810012880285 
+            mark = "536{int=77,t_maxInt=199.25,f0=116," 
+        points [706]:
+            number = 430.08058800671046 
+            mark = "538{int=79,t_maxInt=241.57,f0=235," 
+        points [707]:
+            number = 430.4694123923347 
+            mark = "538{int=79,t_maxInt=241.96,f0=138," 
+        points [708]:
+            number = 430.8439528003278 
+            mark = "538{int=75,t_maxInt=242.34,f0=116," 
+        points [709]:
+            number = 431.3794805943861 
+            mark = "538{int=74,t_maxInt=242.87,f0=110," 
+        points [710]:
+            number = 432.0640530810915 
+            mark = "538{int=57,t_maxInt=243.56,f0=470," 
+        points [711]:
+            number = 436.1285220644321 
+            mark = "544{int=77,t_maxInt=-136.89,f0=113," 
+        points [712]:
+            number = 437.0535066302007 
+            mark = "548{int=80,t_maxInt=-354.58,f0=150," 
+        points [713]:
+            number = 437.3277410146336 
+            mark = "548{int=76,t_maxInt=-354.30,f0=113," 
+        points [714]:
+            number = 438.64848081226114 
+            mark = "552{int=77,t_maxInt=23.38,f0=151," 
+        points [715]:
+            number = 438.70928452987425 
+            mark = "552{int=77,t_maxInt=23.44,f0=152," 
+        points [716]:
+            number = 438.7765496858247 
+            mark = "552{int=60,t_maxInt=23.51,f0=151," 
+        points [717]:
+            number = 439.3384870091635 
+            mark = "552{int=73,t_maxInt=24.07,f0=99," 
+        points [718]:
+            number = 440.7760549172763 
+            mark = "554{int=58,t_maxInt=158.77,f0=484," 
+        points [719]:
+            number = 441.2193608293742 
+            mark = "554{int=78,t_maxInt=159.21,f0=126," 
+        points [720]:
+            number = 441.5022829796189 
+            mark = "555{int=58,t_maxInt=-684.75,f0=388," 
+        points [721]:
+            number = 442.056567193422 
+            mark = "556{int=74,t_maxInt=-248.39,f0=398," 
+        points [722]:
+            number = 442.26391944153806 
+            mark = "556{int=77,t_maxInt=-248.18,f0=120," 
+        points [723]:
+            number = 443.63662709193795 
+            mark = "558{int=77,t_maxInt=341.39,f0=246," 
+        points [724]:
+            number = 443.76084652444916 
+            mark = "558{int=76,t_maxInt=341.51,f0=274," 
+        points [725]:
+            number = 445.5079248729595 
+            mark = "558{int=71,t_maxInt=343.26,f0=473," 
+        points [726]:
+            number = 445.5649130176512 
+            mark = "558{int=60,t_maxInt=343.32,f0=357," 
+        points [727]:
+            number = 446.212553252104 
+            mark = "558{int=73,t_maxInt=343.97,f0=97," 
+        points [728]:
+            number = 446.39374323318435 
+            mark = "558{int=72,t_maxInt=344.15,f0=93," 
+        points [729]:
+            number = 446.60561030728417 
+            mark = "558{int=64,t_maxInt=344.36,f0=100," 
+        points [730]:
+            number = 446.7331735903256 
+            mark = "558{int=76,t_maxInt=344.49,f0=146," 
+        points [731]:
+            number = 447.2286863236326 
+            mark = "558{int=75,t_maxInt=344.98,f0=115," 
+        points [732]:
+            number = 447.4347929502827 
+            mark = "558{int=75,t_maxInt=345.19,f0=99," 
+        points [733]:
+            number = 447.9918694096713 
+            mark = "560{int=73,t_maxInt=-153.87,f0=106," 
+        points [734]:
+            number = 449.77125186837435 
+            mark = "562{int=77,t_maxInt=-252.92,f0=135," 
+        points [735]:
+            number = 449.87749127671935 
+            mark = "562{int=67,t_maxInt=-252.82,f0=387," 
+        points [736]:
+            number = 450.11762598450264 
+            mark = "562{int=78,t_maxInt=-252.58,f0=243," 
+        points [737]:
+            number = 450.3446847330145 
+            mark = "562{int=58,t_maxInt=-252.35,f0=383," 
+        points [738]:
+            number = 450.39994448150355 
+            mark = "563{int=57,t_maxInt=-1071.10,f0=478," 
+        points [739]:
+            number = 451.085207100208 
+            mark = "564{int=78,t_maxInt=-56.41,f0=148," 
+        points [740]:
+            number = 451.50830480531545 
+            mark = "564{int=63,t_maxInt=-55.99,f0=475," 
+        points [741]:
+            number = 451.56804107656956 
+            mark = "565{int=56,t_maxInt=-677.30,f0=476," 
+        points [742]:
+            number = 452.31984871866456 
+            mark = "566{int=77,t_maxInt=75.70,f0=125," 
+        points [743]:
+            number = 453.48447910655403 
+            mark = "568{int=77,t_maxInt=-333.44,f0=129," 
+        points [744]:
+            number = 453.66423115262353 
+            mark = "568{int=74,t_maxInt=-333.26,f0=116," 
+        points [745]:
+            number = 453.7491423212856 
+            mark = "568{int=74,t_maxInt=-333.17,f0=111," 
+        points [746]:
+            number = 454.33623322805687 
+            mark = "570{int=73,t_maxInt=-11.10,f0=401," 
+        points [747]:
+            number = 454.6805976113927 
+            mark = "570{int=76,t_maxInt=-10.76,f0=163," 
+        points [748]:
+            number = 454.8148408212964 
+            mark = "570{int=75,t_maxInt=-10.62,f0=145," 
+        points [749]:
+            number = 456.9073918221114 
+            mark = "574{int=76,t_maxInt=159.53,f0=127," 
+        points [750]:
+            number = 458.27099468479 
+            mark = "574{int=68,t_maxInt=160.89,f0=387," 
+        points [751]:
+            number = 459.28292673370464 
+            mark = "577{int=58,t_maxInt=-2917.51,f0=466," 
+        points [752]:
+            number = 459.94372083864937 
+            mark = "578{int=74,t_maxInt=200.11,f0=104," 
+        points [753]:
+            number = 460.7318788504413 
+            mark = "578{int=59,t_maxInt=200.90,f0=482," 
+        points [754]:
+            number = 463.61931849148334 
+            mark = "584{int=76,t_maxInt=-298.66,f0=249," 
+        points [755]:
+            number = 466.28031452477705 
+            mark = "586{int=79,t_maxInt=318.01,f0=165," 
+        points [756]:
+            number = 466.55809743862403 
+            mark = "586{int=79,t_maxInt=318.29,f0=199," 
+        points [757]:
+            number = 467.52121436111537 
+            mark = "586{int=78,t_maxInt=319.26,f0=124," 
+        points [758]:
+            number = 467.60048950149104 
+            mark = "586{int=77,t_maxInt=319.33,f0=114," 
+        points [759]:
+            number = 468.0104546127012 
+            mark = "586{int=72,t_maxInt=319.74,f0=391," 
+        points [760]:
+            number = 468.30499200776177 
+            mark = "586{int=75,t_maxInt=320.04,f0=140," 
+        points [761]:
+            number = 468.6404819817991 
+            mark = "586{int=77,t_maxInt=320.37,f0=151," 
+        points [762]:
+            number = 469.6400925956947 
+            mark = "588{int=76,t_maxInt=-1074.95,f0=153," 
+        points [763]:
+            number = 469.7340703421763 
+            mark = "588{int=72,t_maxInt=-1074.86,f0=149," 
+        points [764]:
+            number = 469.7931384158198 
+            mark = "588{int=67,t_maxInt=-1074.80,f0=234," 
+        points [765]:
+            number = 469.89331512249544 
+            mark = "589{int=57,t_maxInt=-1977.29,f0=421," 
+        points [766]:
+            number = 470.84256082771884 
+            mark = "592{int=76,t_maxInt=326.99,f0=146," 
+        points [767]:
+            number = 471.2128310308434 
+            mark = "592{int=79,t_maxInt=327.36,f0=158," 
+        points [768]:
+            number = 471.7111505625803 
+            mark = "592{int=78,t_maxInt=327.86,f0=173," 
+        points [769]:
+            number = 472.64486265926786 
+            mark = "592{int=76,t_maxInt=328.80,f0=137," 
+        points [770]:
+            number = 472.718555705171 
+            mark = "592{int=76,t_maxInt=328.87,f0=124," 
+        points [771]:
+            number = 473.4182264203582 
+            mark = "592{int=75,t_maxInt=329.57,f0=106," 
+        points [772]:
+            number = 476.3316198281812 
+            mark = "597{int=56,t_maxInt=59.99,f0=387," 
+        points [773]:
+            number = 478.26882733662535 
+            mark = "598{int=76,t_maxInt=39.44,f0=122," 
+        points [774]:
+            number = 479.32995824617694 
+            mark = "600{int=62,t_maxInt=-232.99,f0=430," 
+        points [775]:
+            number = 480.86535973323134 
+            mark = "604{int=76,t_maxInt=324.38,f0=206," 
+        points [776]:
+            number = 480.94151347138177 
+            mark = "604{int=63,t_maxInt=324.46,f0=209," 
+        points [777]:
+            number = 481.0773903471075 
+            mark = "604{int=75,t_maxInt=324.59,f0=177," 
+        points [778]:
+            number = 482.00168834988995 
+            mark = "604{int=64,t_maxInt=325.52,f0=386," 
+        points [779]:
+            number = 482.9309380108643 
+            mark = "604{int=75,t_maxInt=326.45,f0=119," 
+        points [780]:
+            number = 482.9989253568329 
+            mark = "604{int=75,t_maxInt=326.51,f0=119," 
+        points [781]:
+            number = 483.66470311010374 
+            mark = "604{int=76,t_maxInt=327.18,f0=490," 
+        points [782]:
+            number = 483.7153424010973 
+            mark = "604{int=75,t_maxInt=327.23,f0=494," 
+        points [783]:
+            number = 483.7693151898827 
+            mark = "604{int=61,t_maxInt=327.28,f0=498," 
+        points [784]:
+            number = 484.202417259132 
+            mark = "606{int=69,t_maxInt=-7080.98,f0=115," 
+        points [785]:
+            number = 484.6177226221016 
+            mark = "608{int=73,t_maxInt=-133.19,f0=132," 
+        points [786]:
+            number = 485.0242169332404 
+            mark = "608{int=76,t_maxInt=-132.79,f0=112," 
+        points [787]:
+            number = 485.73960672873034 
+            mark = "610{int=76,t_maxInt=-493.28,f0=122," 
+        points [788]:
+            number = 485.81900492751697 
+            mark = "610{int=70,t_maxInt=-493.20,f0=122," 
+        points [789]:
+            number = 485.87716803533255 
+            mark = "610{int=61,t_maxInt=-493.15,f0=119," 
+        points [790]:
+            number = 486.053273156355 
+            mark = "610{int=63,t_maxInt=-492.97,f0=386," 
+        points [791]:
+            number = 486.23238410948437 
+            mark = "612{int=75,t_maxInt=-71.34,f0=416," 
+        points [792]:
+            number = 486.8254756719973 
+            mark = "612{int=70,t_maxInt=-70.75,f0=103," 
+        points [793]:
+            number = 487.50810453921423 
+            mark = "614{int=77,t_maxInt=-33.02,f0=208," 
+        points [794]:
+            number = 488.75323681947395 
+            mark = "616{int=77,t_maxInt=104.78,f0=114," 
+        points [795]:
+            number = 488.8137149763332 
+            mark = "616{int=77,t_maxInt=104.84,f0=113," 
+        points [796]:
+            number = 488.90810067564166 
+            mark = "616{int=73,t_maxInt=104.93,f0=111," 
+        points [797]:
+            number = 490.91732559555646 
+            mark = "618{int=78,t_maxInt=283.25,f0=143," 
+        points [798]:
+            number = 491.33941219140326 
+            mark = "618{int=75,t_maxInt=283.67,f0=116," 
+        points [799]:
+            number = 492.0213854029976 
+            mark = "618{int=60,t_maxInt=284.36,f0=351," 
+        points [800]:
+            number = 492.1699243800047 
+            mark = "618{int=74,t_maxInt=284.50,f0=138," 
+        points [801]:
+            number = 492.3487471009401 
+            mark = "618{int=75,t_maxInt=284.68,f0=99," 
+        points [802]:
+            number = 493.163047891408 
+            mark = "620{int=75,t_maxInt=100.82,f0=448," 
+        points [803]:
+            number = 493.247834946351 
+            mark = "620{int=71,t_maxInt=100.91,f0=398," 
+        points [804]:
+            number = 494.43656150705294 
+            mark = "622{int=76,t_maxInt=154.92,f0=153," 
+        points [805]:
+            number = 494.5715855273861 
+            mark = "622{int=76,t_maxInt=155.05,f0=124," 
+        points [806]:
+            number = 494.8729603304238 
+            mark = "622{int=75,t_maxInt=155.35,f0=108," 
+        points [807]:
+            number = 497.27796674385536 
+            mark = "626{int=77,t_maxInt=186.60,f0=227," 
+        points [808]:
+            number = 497.4978450982986 
+            mark = "626{int=59,t_maxInt=186.82,f0=478," 
+        points [809]:
+            number = 499.5632921211909 
+            mark = "628{int=60,t_maxInt=-251.83,f0=454," 
+        points [810]:
+            number = 499.62540629462467 
+            mark = "629{int=55,t_maxInt=-144.17,f0=385," 
+        points [811]:
+            number = 500.434773947852 
+            mark = "630{int=75,t_maxInt=248.24,f0=143," 
+        points [812]:
+            number = 500.7381304137516 
+            mark = "630{int=74,t_maxInt=248.54,f0=200," 
+        points [813]:
+            number = 502.1402898386535 
+            mark = "630{int=73,t_maxInt=249.94,f0=100," 
+        points [814]:
+            number = 502.3261752507825 
+            mark = "630{int=62,t_maxInt=250.13,f0=385," 
+        points [815]:
+            number = 502.7367843362432 
+            mark = "632{int=79,t_maxInt=289.82,f0=147," 
+        points [816]:
+            number = 503.16438164658183 
+            mark = "632{int=71,t_maxInt=290.24,f0=459," 
+        points [817]:
+            number = 504.12019706612296 
+            mark = "632{int=77,t_maxInt=291.20,f0=155," 
+        points [818]:
+            number = 505.50984727969717 
+            mark = "634{int=66,t_maxInt=-29.72,f0=468," 
+        points [819]:
+            number = 505.7704464029421 
+            mark = "634{int=73,t_maxInt=-29.46,f0=93," 
+        points [820]:
+            number = 506.6196241403032 
+            mark = "636{int=75,t_maxInt=-120.16,f0=344," 
+        points [821]:
+            number = 506.8420942350241 
+            mark = "636{int=77,t_maxInt=-119.93,f0=110," 
+        points [822]:
+            number = 508.8802947144059 
+            mark = "638{int=70,t_maxInt=118.67,f0=359," 
+        points [823]:
+            number = 509.21689917334214 
+            mark = "638{int=64,t_maxInt=119.01,f0=194," 
+        points [824]:
+            number = 509.9032324299301 
+            mark = "638{int=76,t_maxInt=119.69,f0=103," 
+        points [825]:
+            number = 510.88456315338277 
+            mark = "640{int=63,t_maxInt=-222.65,f0=473," 
+        points [826]:
+            number = 511.1032696788575 
+            mark = "640{int=64,t_maxInt=-222.43,f0=386," 
+        points [827]:
+            number = 511.15895903519333 
+            mark = "640{int=63,t_maxInt=-222.38,f0=387," 
+        points [828]:
+            number = 511.21395621004956 
+            mark = "640{int=61,t_maxInt=-222.32,f0=387," 
+        points [829]:
+            number = 511.2684437921165 
+            mark = "641{int=59,t_maxInt=-388.79,f0=388," 
+        points [830]:
+            number = 511.32342580358653 
+            mark = "641{int=57,t_maxInt=-388.74,f0=452," 
+        points [831]:
+            number = 511.3780102962046 
+            mark = "641{int=56,t_maxInt=-388.68,f0=468," 
+        points [832]:
+            number = 511.5072050539071 
+            mark = "641{int=60,t_maxInt=-388.56,f0=465," 
+        points [833]:
+            number = 511.5621135203069 
+            mark = "641{int=54,t_maxInt=-388.50,f0=466," 
+        points [834]:
+            number = 511.8772323005867 
+            mark = "642{int=62,t_maxInt=-428.94,f0=109," 
+        points [835]:
+            number = 514.7599498903479 
+            mark = "644{int=77,t_maxInt=-490.45,f0=127," 
+        points [836]:
+            number = 514.8842932986448 
+            mark = "644{int=74,t_maxInt=-490.33,f0=121," 
+        points [837]:
+            number = 515.0212698212011 
+            mark = "644{int=75,t_maxInt=-490.19,f0=108," 
+        points [838]:
+            number = 517.4418823387356 
+            mark = "646{int=79,t_maxInt=198.97,f0=480," 
+        points [839]:
+            number = 518.010565046205 
+            mark = "646{int=76,t_maxInt=199.54,f0=154," 
+        points [840]:
+            number = 518.703922290934 
+            mark = "646{int=77,t_maxInt=200.23,f0=117," 
+        points [841]:
+            number = 523.3420050633214 
+            mark = "654{int=73,t_maxInt=16.31,f0=103," 
+        points [842]:
+            number = 523.4318907496586 
+            mark = "654{int=69,t_maxInt=16.40,f0=101," 
+        points [843]:
+            number = 524.6889110565751 
+            mark = "656{int=73,t_maxInt=-1156.20,f0=98," 
+        points [844]:
+            number = 525.337741199979 
+            mark = "658{int=59,t_maxInt=-568.15,f0=473," 
+        points [845]:
+            number = 525.3940511269685 
+            mark = "659{int=57,t_maxInt=172.33,f0=473," 
+        points [846]:
+            number = 526.8780165566071 
+            mark = "660{int=76,t_maxInt=53.10,f0=147," 
+        points [847]:
+            number = 527.0492775568035 
+            mark = "660{int=77,t_maxInt=53.27,f0=150," 
+        points [848]:
+            number = 527.1643882433839 
+            mark = "660{int=75,t_maxInt=53.38,f0=151," 
+        points [849]:
+            number = 527.6558980451337 
+            mark = "660{int=76,t_maxInt=53.88,f0=205," 
+        points [850]:
+            number = 529.1903293587368 
+            mark = "662{int=77,t_maxInt=-457.83,f0=131," 
+        points [851]:
+            number = 529.3732389291303 
+            mark = "662{int=73,t_maxInt=-457.65,f0=107," 
+        points [852]:
+            number = 529.5053419664501 
+            mark = "662{int=66,t_maxInt=-457.52,f0=459," 
+        points [853]:
+            number = 529.561152533251 
+            mark = "662{int=64,t_maxInt=-457.46,f0=466," 
+        points [854]:
+            number = 529.6160335388894 
+            mark = "663{int=60,t_maxInt=193.59,f0=466," 
+        points [855]:
+            number = 529.6715996259458 
+            mark = "663{int=56,t_maxInt=193.64,f0=465," 
+        points [856]:
+            number = 531.4118778552877 
+            mark = "664{int=78,t_maxInt=-721.31,f0=374," 
+        points [857]:
+            number = 533.831439400968 
+            mark = "666{int=75,t_maxInt=32.45,f0=474," 
+        points [858]:
+            number = 533.931882291789 
+            mark = "666{int=69,t_maxInt=32.55,f0=475," 
+        points [859]:
+            number = 534.062018487802 
+            mark = "666{int=69,t_maxInt=32.68,f0=387," 
+        points [860]:
+            number = 534.8199115093895 
+            mark = "668{int=62,t_maxInt=-67.44,f0=406," 
+        points [861]:
+            number = 535.3530284159342 
+            mark = "668{int=74,t_maxInt=-66.90,f0=142," 
+        points [862]:
+            number = 535.4089141191077 
+            mark = "668{int=71,t_maxInt=-66.85,f0=141," 
+        points [863]:
+            number = 536.3058462532935 
+            mark = "670{int=69,t_maxInt=-510.44,f0=93," 
+        points [864]:
+            number = 537.1366528274895 
+            mark = "672{int=75,t_maxInt=347.52,f0=103," 
+        points [865]:
+            number = 537.2918950237264 
+            mark = "672{int=74,t_maxInt=347.67,f0=94," 
+        points [866]:
+            number = 537.3914631712821 
+            mark = "672{int=68,t_maxInt=347.77,f0=91," 
+        points [867]:
+            number = 537.6055370622635 
+            mark = "672{int=74,t_maxInt=347.99,f0=90," 
+        points [868]:
+            number = 538.3601944623005 
+            mark = "672{int=73,t_maxInt=348.74,f0=415," 
+        points [869]:
+            number = 538.9426144476907 
+            mark = "672{int=75,t_maxInt=349.33,f0=95," 
+        points [870]:
+            number = 539.1715421494116 
+            mark = "672{int=74,t_maxInt=349.55,f0=94," 
+        points [871]:
+            number = 539.3619058304872 
+            mark = "672{int=70,t_maxInt=349.74,f0=91," 
+        points [872]:
+            number = 540.1341531366777 
+            mark = "674{int=74,t_maxInt=-1284.20,f0=184," 
+        points [873]:
+            number = 540.2243697294714 
+            mark = "674{int=65,t_maxInt=-1284.11,f0=257," 
+        points [874]:
+            number = 540.280003274464 
+            mark = "674{int=63,t_maxInt=-1284.06,f0=258," 
+        points [875]:
+            number = 540.3334850197109 
+            mark = "675{int=60,t_maxInt=-227.14,f0=256," 
+        points [876]:
+            number = 541.6041811852015 
+            mark = "676{int=77,t_maxInt=9.12,f0=146," 
+        points [877]:
+            number = 541.715254333317 
+            mark = "676{int=76,t_maxInt=9.23,f0=140," 
+        points [878]:
+            number = 541.8334664685259 
+            mark = "676{int=75,t_maxInt=9.35,f0=125," 
+        points [879]:
+            number = 541.8851865435918 
+            mark = "676{int=75,t_maxInt=9.40,f0=122," 
+        points [880]:
+            number = 542.5795026445431 
+            mark = "678{int=76,t_maxInt=16.86,f0=446," 
+        points [881]:
+            number = 543.1599347765109 
+            mark = "678{int=77,t_maxInt=17.44,f0=123," 
+        points [882]:
+            number = 543.6112195121412 
+            mark = "679{int=60,t_maxInt=81.39,f0=481," 
+        points [883]:
+            number = 543.6659711508188 
+            mark = "679{int=59,t_maxInt=81.45,f0=482," 
+        points [884]:
+            number = 543.718383662784 
+            mark = "679{int=59,t_maxInt=81.50,f0=482," 
+        points [885]:
+            number = 545.0056606169941 
+            mark = "680{int=72,t_maxInt=-228.78,f0=395," 
+        points [886]:
+            number = 547.1473777192049 
+            mark = "684{int=75,t_maxInt=-27.54,f0=117," 
+        points [887]:
+            number = 547.9624516870066 
+            mark = "684{int=66,t_maxInt=-26.72,f0=421," 
+        points [888]:
+            number = 548.014010259745 
+            mark = "684{int=63,t_maxInt=-26.67,f0=451," 

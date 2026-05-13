@@ -1,0 +1,5438 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 415.4001875 
+tiers? <exists> 
+size  = 2
+item []: 
+    item [1]:
+        class = "TextTier"
+        name = "tones"
+        xmin = 0 
+        xmax = 415.4001875
+        points: size = 821
+        points [1]:
+            number = 8.84
+            mark = "L-L%"
+        points [2]:
+            number = 0
+            mark = "L*"
+        points [3]:
+            number = 0
+            mark = "L*"
+        points [4]:
+            number = 9.24
+            mark = "L-L%"
+        points [5]:
+            number = 0
+            mark = "H*+L"
+        points [6]:
+            number = 0
+            mark = "L+H*"
+        points [7]:
+            number = 10.76
+            mark = "L-H%"
+        points [8]:
+            number = 10.94
+            mark = "LL-"
+        points [9]:
+            number = 0
+            mark = "L*"
+        points [10]:
+            number = 12.33
+            mark = "L-H%"
+        points [11]:
+            number = 13.15
+            mark = "L-H%"
+        points [12]:
+            number = 0
+            mark = "L*"
+        points [13]:
+            number = 0
+            mark = "L+H*"
+        points [14]:
+            number = 13.92
+            mark = "L-H%"
+        points [15]:
+            number = 14.579999
+            mark = "LL-"
+        points [16]:
+            number = 0
+            mark = "!H*"
+        points [17]:
+            number = 14.889999
+            mark = "HL-"
+        points [18]:
+            number = 15.38
+            mark = "L-L%"
+        points [19]:
+            number = 16.719999
+            mark = "LL-"
+        points [20]:
+            number = 0
+            mark = "H*+L"
+        points [21]:
+            number = 0
+            mark = "L*+H"
+        points [22]:
+            number = 17.92
+            mark = "L-H%"
+        points [23]:
+            number = 18.429999
+            mark = "LL-"
+        points [24]:
+            number = 19.269999
+            mark = "L-L%"
+        points [25]:
+            number = 0
+            mark = "L*"
+        points [26]:
+            number = 0
+            mark = "H*+L"
+        points [27]:
+            number = 21.04
+            mark = "L-L%"
+        points [28]:
+            number = 0
+            mark = "!H*"
+        points [29]:
+            number = 21.92
+            mark = "LL-"
+        points [30]:
+            number = 0
+            mark = "L*"
+        points [31]:
+            number = 0
+            mark = "H*+L"
+        points [32]:
+            number = 22.38
+            mark = "HL-"
+        points [33]:
+            number = 23.17
+            mark = "L-H%"
+        points [34]:
+            number = 23.97
+            mark = "LL-"
+        points [35]:
+            number = 24.7
+            mark = "L-L%"
+        points [36]:
+            number = 0
+            mark = "H*+L"
+        points [37]:
+            number = 26.599999
+            mark = "LL-"
+        points [38]:
+            number = 0
+            mark = "H*+L"
+        points [39]:
+            number = 27.35
+            mark = "L-L%"
+        points [40]:
+            number = 28.24
+            mark = "L-H%"
+        points [41]:
+            number = 29.25
+            mark = "L-H%"
+        points [42]:
+            number = 29.369999
+            mark = "L-L%"
+        points [43]:
+            number = 0
+            mark = "L*"
+        points [44]:
+            number = 31.589999
+            mark = "LH-"
+        points [45]:
+            number = 31.809999
+            mark = "HL-"
+        points [46]:
+            number = 0
+            mark = "!H*"
+        points [47]:
+            number = 32.32
+            mark = "LL-"
+        points [48]:
+            number = 32.63
+            mark = "L-L%"
+        points [49]:
+            number = 33.46
+            mark = "L-L%"
+        points [50]:
+            number = 34.329999
+            mark = "H-L%"
+        points [51]:
+            number = 35.389999
+            mark = "LL-"
+        points [52]:
+            number = 35.64
+            mark = "L-L%"
+        points [53]:
+            number = 36.489999
+            mark = "L-L%"
+        points [54]:
+            number = 0
+            mark = "H*"
+        points [55]:
+            number = 0
+            mark = "L*"
+        points [56]:
+            number = 0
+            mark = "L*"
+        points [57]:
+            number = 37.87
+            mark = "L-L%"
+        points [58]:
+            number = 0
+            mark = "!H*"
+        points [59]:
+            number = 0
+            mark = "L*"
+        points [60]:
+            number = 38.47
+            mark = "LL-"
+        points [61]:
+            number = 38.6
+            mark = "LL-"
+        points [62]:
+            number = 0
+            mark = "H*"
+        points [63]:
+            number = 38.88
+            mark = "L-L%"
+        points [64]:
+            number = 39.33
+            mark = "L-L%"
+        points [65]:
+            number = 40.74
+            mark = "L-L%"
+        points [66]:
+            number = 41.15
+            mark = "L-L%"
+        points [67]:
+            number = 0
+            mark = "!H*"
+        points [68]:
+            number = 0
+            mark = "H*+L"
+        points [69]:
+            number = 41.71
+            mark = "HL-"
+        points [70]:
+            number = 42.2
+            mark = "L-L%"
+        points [71]:
+            number = 0
+            mark = "H*"
+        points [72]:
+            number = 0
+            mark = "L*"
+        points [73]:
+            number = 43.51
+            mark = "LL-"
+        points [74]:
+            number = 0
+            mark = "H*"
+        points [75]:
+            number = 0
+            mark = "L*"
+        points [76]:
+            number = 45.35
+            mark = "L-L%"
+        points [77]:
+            number = 0
+            mark = "H*+L"
+        points [78]:
+            number = 45.73
+            mark = "L-L%"
+        points [79]:
+            number = 46.27
+            mark = "L-L%"
+        points [80]:
+            number = 46.869999
+            mark = "LL-"
+        points [81]:
+            number = 0
+            mark = "L+H*"
+        points [82]:
+            number = 0
+            mark = "L*"
+        points [83]:
+            number = 0
+            mark = "L*"
+        points [84]:
+            number = 47.9
+            mark = "LL-"
+        points [85]:
+            number = 48.37
+            mark = "L-L%"
+        points [86]:
+            number = 0
+            mark = "L+H*"
+        points [87]:
+            number = 0
+            mark = "L*"
+        points [88]:
+            number = 50.569999
+            mark = "L-L%"
+        points [89]:
+            number = 51.079999
+            mark = "L-L%"
+        points [90]:
+            number = 0
+            mark = "L+H*"
+        points [91]:
+            number = 51.729999
+            mark = "L-H%"
+        points [92]:
+            number = 52.33
+            mark = "LL-"
+        points [93]:
+            number = 52.69
+            mark = "L-L%"
+        points [94]:
+            number = 53.59
+            mark = "L-L%"
+        points [95]:
+            number = 0
+            mark = "L*"
+        points [96]:
+            number = 0
+            mark = "H*"
+        points [97]:
+            number = 0
+            mark = "L*"
+        points [98]:
+            number = 55.05
+            mark = "L-L%"
+        points [99]:
+            number = 0
+            mark = "!H*"
+        points [100]:
+            number = 55.9
+            mark = "L-L%"
+        points [101]:
+            number = 56.23
+            mark = "LL-"
+        points [102]:
+            number = 56.55
+            mark = "LL-"
+        points [103]:
+            number = 56.86
+            mark = "L-L%"
+        points [104]:
+            number = 57.95
+            mark = "L-L%"
+        points [105]:
+            number = 58.45
+            mark = "LL-"
+        points [106]:
+            number = 59.02
+            mark = "L-L%"
+        points [107]:
+            number = 59.23
+            mark = "L-L%"
+        points [108]:
+            number = 60.0
+            mark = "H-L%"
+        points [109]:
+            number = 60.44
+            mark = "LL-"
+        points [110]:
+            number = 61.31
+            mark = "LL-"
+        points [111]:
+            number = 61.73
+            mark = "L-L%"
+        points [112]:
+            number = 63.11
+            mark = "LL-"
+        points [113]:
+            number = 63.6
+            mark = "L-L%"
+        points [114]:
+            number = 0
+            mark = "L+H*"
+        points [115]:
+            number = 0
+            mark = "H*"
+        points [116]:
+            number = 64.65
+            mark = "LL-"
+        points [117]:
+            number = 64.99
+            mark = "L-L%"
+        points [118]:
+            number = 65.839999
+            mark = "H-L%"
+        points [119]:
+            number = 0
+            mark = "L*"
+        points [120]:
+            number = 0
+            mark = "L*"
+        points [121]:
+            number = 0
+            mark = "L+H*"
+        points [122]:
+            number = 67.56
+            mark = "L-H%"
+        points [123]:
+            number = 67.85
+            mark = "LL-"
+        points [124]:
+            number = 68.07
+            mark = "L-L%"
+        points [125]:
+            number = 68.87
+            mark = "LH-"
+        points [126]:
+            number = 0
+            mark = "H*"
+        points [127]:
+            number = 0
+            mark = "L*"
+        points [128]:
+            number = 69.94
+            mark = "L-L%"
+        points [129]:
+            number = 70.31
+            mark = "L-L%"
+        points [130]:
+            number = 0
+            mark = "L*"
+        points [131]:
+            number = 0
+            mark = "L+H*"
+        points [132]:
+            number = 72.4
+            mark = "L-H%"
+        points [133]:
+            number = 0
+            mark = "H*"
+        points [134]:
+            number = 73.4
+            mark = "L-L%"
+        points [135]:
+            number = 0
+            mark = "H*"
+        points [136]:
+            number = 0
+            mark = "L*"
+        points [137]:
+            number = 75.7
+            mark = "L-L%"
+        points [138]:
+            number = 76.29
+            mark = "LL-"
+        points [139]:
+            number = 76.95
+            mark = "L-L%"
+        points [140]:
+            number = 0
+            mark = "L*"
+        points [141]:
+            number = 0
+            mark = "H*"
+        points [142]:
+            number = 77.54
+            mark = "L-L%"
+        points [143]:
+            number = 0
+            mark = "!H*"
+        points [144]:
+            number = 79.4
+            mark = "L-L%"
+        points [145]:
+            number = 0
+            mark = "H*"
+        points [146]:
+            number = 81.389999
+            mark = "L-L%"
+        points [147]:
+            number = 0
+            mark = "L*"
+        points [148]:
+            number = 0
+            mark = "!H*"
+        points [149]:
+            number = 0
+            mark = "L*"
+        points [150]:
+            number = 82.89
+            mark = "H-L%"
+        points [151]:
+            number = 83.16
+            mark = "L-L%"
+        points [152]:
+            number = 83.649999
+            mark = "LL-"
+        points [153]:
+            number = 84.15
+            mark = "L-L%"
+        points [154]:
+            number = 0
+            mark = "!H*"
+        points [155]:
+            number = 85.32
+            mark = "LL-"
+        points [156]:
+            number = 85.55
+            mark = "LL-"
+        points [157]:
+            number = 85.95
+            mark = "L-L%"
+        points [158]:
+            number = 0
+            mark = "!H*"
+        points [159]:
+            number = 0
+            mark = "L*"
+        points [160]:
+            number = 87.719999
+            mark = "L-L%"
+        points [161]:
+            number = 88.91
+            mark = "H-L%"
+        points [162]:
+            number = 89.629999
+            mark = "L-L%"
+        points [163]:
+            number = 0
+            mark = "H*"
+        points [164]:
+            number = 91.26
+            mark = "LH-"
+        points [165]:
+            number = 0
+            mark = "!H*"
+        points [166]:
+            number = 0
+            mark = "!H*"
+        points [167]:
+            number = 92.08
+            mark = "LL-"
+        points [168]:
+            number = 0
+            mark = "H*+L"
+        points [169]:
+            number = 92.45
+            mark = "LL-"
+        points [170]:
+            number = 0
+            mark = "!H*"
+        points [171]:
+            number = 93.87
+            mark = "L-L%"
+        points [172]:
+            number = 94.96
+            mark = "L-L%"
+        points [173]:
+            number = 95.31
+            mark = "L-L%"
+        points [174]:
+            number = 96.28
+            mark = "LL-"
+        points [175]:
+            number = 97.03
+            mark = "L-L%"
+        points [176]:
+            number = 97.61
+            mark = "LL-"
+        points [177]:
+            number = 97.66
+            mark = "LL-"
+        points [178]:
+            number = 0
+            mark = "H*"
+        points [179]:
+            number = 0
+            mark = "L*"
+        points [180]:
+            number = 0
+            mark = "L*"
+        points [181]:
+            number = 0
+            mark = "L*"
+        points [182]:
+            number = 99.45
+            mark = "L-L%"
+        points [183]:
+            number = 99.96
+            mark = "LL-"
+        points [184]:
+            number = 100.47
+            mark = "L-L%"
+        points [185]:
+            number = 0
+            mark = "L*"
+        points [186]:
+            number = 0
+            mark = "!H*"
+        points [187]:
+            number = 101.45
+            mark = "LL-"
+        points [188]:
+            number = 101.95
+            mark = "L-L%"
+        points [189]:
+            number = 102.419999
+            mark = "L-L%"
+        points [190]:
+            number = 103.829999
+            mark = "L-L%"
+        points [191]:
+            number = 105.08
+            mark = "L-L%"
+        points [192]:
+            number = 105.269999
+            mark = "L-L%"
+        points [193]:
+            number = 0
+            mark = "L*"
+        points [194]:
+            number = 0
+            mark = "L*"
+        points [195]:
+            number = 106.49
+            mark = "L-L%"
+        points [196]:
+            number = 0
+            mark = "H*"
+        points [197]:
+            number = 108.079999
+            mark = "LL-"
+        points [198]:
+            number = 108.21
+            mark = "L-L%"
+        points [199]:
+            number = 108.85
+            mark = "L-L%"
+        points [200]:
+            number = 0
+            mark = "L*"
+        points [201]:
+            number = 0
+            mark = "L+H*"
+        points [202]:
+            number = 109.419999
+            mark = "LH-"
+        points [203]:
+            number = 0
+            mark = "H*+L"
+        points [204]:
+            number = 0
+            mark = "L*"
+        points [205]:
+            number = 0
+            mark = "L+H*"
+        points [206]:
+            number = 110.21
+            mark = "L-H%"
+        points [207]:
+            number = 0
+            mark = "H*"
+        points [208]:
+            number = 112.11
+            mark = "LL-"
+        points [209]:
+            number = 0
+            mark = "L*"
+        points [210]:
+            number = 0
+            mark = "L+H*"
+        points [211]:
+            number = 112.59
+            mark = "LH-"
+        points [212]:
+            number = 112.8
+            mark = "L-L%"
+        points [213]:
+            number = 114.22
+            mark = "L-L%"
+        points [214]:
+            number = 115.69
+            mark = "LL-"
+        points [215]:
+            number = 0
+            mark = "L*"
+        points [216]:
+            number = 0
+            mark = "H*"
+        points [217]:
+            number = 116.14
+            mark = "LL-"
+        points [218]:
+            number = 116.69
+            mark = "L-L%"
+        points [219]:
+            number = 0
+            mark = "!H*"
+        points [220]:
+            number = 0
+            mark = "L*"
+        points [221]:
+            number = 118.46
+            mark = "L-L%"
+        points [222]:
+            number = 119.03
+            mark = "L-L%"
+        points [223]:
+            number = 119.78
+            mark = "L-H%"
+        points [224]:
+            number = 120.33
+            mark = "L-L%"
+        points [225]:
+            number = 121.95
+            mark = "LL-"
+        points [226]:
+            number = 122.25
+            mark = "L-L%"
+        points [227]:
+            number = 0
+            mark = "H*+L"
+        points [228]:
+            number = 123.5
+            mark = "L-L%"
+        points [229]:
+            number = 0
+            mark = "L*"
+        points [230]:
+            number = 0
+            mark = "H*"
+        points [231]:
+            number = 0
+            mark = "H*"
+        points [232]:
+            number = 124.949999
+            mark = "L-L%"
+        points [233]:
+            number = 126.22
+            mark = "L-L%"
+        points [234]:
+            number = 127.239999
+            mark = "L-L%"
+        points [235]:
+            number = 127.91
+            mark = "LL-"
+        points [236]:
+            number = 128.35
+            mark = "L-L%"
+        points [237]:
+            number = 0
+            mark = "L*"
+        points [238]:
+            number = 0
+            mark = "!H*"
+        points [239]:
+            number = 0
+            mark = "L*"
+        points [240]:
+            number = 129.69
+            mark = "L-L%"
+        points [241]:
+            number = 0
+            mark = "L*"
+        points [242]:
+            number = 0
+            mark = "L*"
+        points [243]:
+            number = 0
+            mark = "H*"
+        points [244]:
+            number = 131.31
+            mark = "L-L%"
+        points [245]:
+            number = 0
+            mark = "L*"
+        points [246]:
+            number = 0
+            mark = "H*"
+        points [247]:
+            number = 0
+            mark = "L*"
+        points [248]:
+            number = 132.41
+            mark = "LL-"
+        points [249]:
+            number = 132.76
+            mark = "L-L%"
+        points [250]:
+            number = 0
+            mark = "L*"
+        points [251]:
+            number = 0
+            mark = "!H*"
+        points [252]:
+            number = 133.43
+            mark = "LL-"
+        points [253]:
+            number = 0
+            mark = "H*"
+        points [254]:
+            number = 133.96
+            mark = "LL-"
+        points [255]:
+            number = 0
+            mark = "!H*"
+        points [256]:
+            number = 134.479999
+            mark = "LL-"
+        points [257]:
+            number = 134.77
+            mark = "LL-"
+        points [258]:
+            number = 135.45
+            mark = "LL-"
+        points [259]:
+            number = 135.74
+            mark = "LL-"
+        points [260]:
+            number = 136.08
+            mark = "LL-"
+        points [261]:
+            number = 0
+            mark = "H*+L"
+        points [262]:
+            number = 0
+            mark = "L*"
+        points [263]:
+            number = 137.0
+            mark = "LL-"
+        points [264]:
+            number = 0
+            mark = "H*"
+        points [265]:
+            number = 137.58
+            mark = "H-L%"
+        points [266]:
+            number = 0
+            mark = "L*"
+        points [267]:
+            number = 138.46
+            mark = "LL-"
+        points [268]:
+            number = 138.82
+            mark = "LL-"
+        points [269]:
+            number = 139.49
+            mark = "L-L%"
+        points [270]:
+            number = 139.929999
+            mark = "H-L%"
+        points [271]:
+            number = 140.62
+            mark = "LL-"
+        points [272]:
+            number = 140.96
+            mark = "L-L%"
+        points [273]:
+            number = 0
+            mark = "L*+H"
+        points [274]:
+            number = 0
+            mark = "L*"
+        points [275]:
+            number = 142.379999
+            mark = "L-L%"
+        points [276]:
+            number = 142.609999
+            mark = "L-L%"
+        points [277]:
+            number = 143.529999
+            mark = "L-H%"
+        points [278]:
+            number = 144.179999
+            mark = "L-L%"
+        points [279]:
+            number = 144.99
+            mark = "L-H%"
+        points [280]:
+            number = 146.39
+            mark = "L-H%"
+        points [281]:
+            number = 147.41
+            mark = "LH-"
+        points [282]:
+            number = 147.62
+            mark = "HL-"
+        points [283]:
+            number = 147.87
+            mark = "H-L%"
+        points [284]:
+            number = 148.47
+            mark = "L-H%"
+        points [285]:
+            number = 149.58
+            mark = "LL-"
+        points [286]:
+            number = 149.88
+            mark = "L-L%"
+        points [287]:
+            number = 150.41
+            mark = "H-L%"
+        points [288]:
+            number = 150.9
+            mark = "L-L%"
+        points [289]:
+            number = 151.59
+            mark = "LL-"
+        points [290]:
+            number = 151.95
+            mark = "LL-"
+        points [291]:
+            number = 152.19
+            mark = "L-L%"
+        points [292]:
+            number = 152.67
+            mark = "L-H%"
+        points [293]:
+            number = 152.96
+            mark = "L-L%"
+        points [294]:
+            number = 153.59
+            mark = "LL-"
+        points [295]:
+            number = 153.779999
+            mark = "LL-"
+        points [296]:
+            number = 154.349999
+            mark = "L-H%"
+        points [297]:
+            number = 154.75
+            mark = "L-L%"
+        points [298]:
+            number = 0
+            mark = "!H*"
+        points [299]:
+            number = 157.31
+            mark = "L-L%"
+        points [300]:
+            number = 158.209999
+            mark = "L-L%"
+        points [301]:
+            number = 0
+            mark = "H*"
+        points [302]:
+            number = 0
+            mark = "L*"
+        points [303]:
+            number = 159.91
+            mark = "L-L%"
+        points [304]:
+            number = 161.82
+            mark = "L-L%"
+        points [305]:
+            number = 163.24
+            mark = "L-L%"
+        points [306]:
+            number = 163.72
+            mark = "HL-"
+        points [307]:
+            number = 163.89
+            mark = "L-L%"
+        points [308]:
+            number = 164.97
+            mark = "HL-"
+        points [309]:
+            number = 165.0
+            mark = "L-L%"
+        points [310]:
+            number = 166.0
+            mark = "L-L%"
+        points [311]:
+            number = 167.13
+            mark = "L-L%"
+        points [312]:
+            number = 168.09
+            mark = "LL-"
+        points [313]:
+            number = 0
+            mark = "H*"
+        points [314]:
+            number = 168.79
+            mark = "L-L%"
+        points [315]:
+            number = 169.17
+            mark = "LL-"
+        points [316]:
+            number = 169.78
+            mark = "L-L%"
+        points [317]:
+            number = 170.82
+            mark = "LL-"
+        points [318]:
+            number = 171.38
+            mark = "L-L%"
+        points [319]:
+            number = 172.0
+            mark = "LH-"
+        points [320]:
+            number = 172.38
+            mark = "L-L%"
+        points [321]:
+            number = 173.689999
+            mark = "L-L%"
+        points [322]:
+            number = 0
+            mark = "H*"
+        points [323]:
+            number = 0
+            mark = "L*"
+        points [324]:
+            number = 0
+            mark = "L*"
+        points [325]:
+            number = 0
+            mark = "L*"
+        points [326]:
+            number = 175.479999
+            mark = "L-L%"
+        points [327]:
+            number = 0
+            mark = "H*"
+        points [328]:
+            number = 0
+            mark = "L*"
+        points [329]:
+            number = 0
+            mark = "L*"
+        points [330]:
+            number = 176.41
+            mark = "L-L%"
+        points [331]:
+            number = 0
+            mark = "L*+H"
+        points [332]:
+            number = 177.55
+            mark = "L-L%"
+        points [333]:
+            number = 178.159999
+            mark = "L-L%"
+        points [334]:
+            number = 178.58
+            mark = "L-H%"
+        points [335]:
+            number = 0
+            mark = "L*"
+        points [336]:
+            number = 0
+            mark = "L+H*"
+        points [337]:
+            number = 179.209999
+            mark = "LH-"
+        points [338]:
+            number = 179.719999
+            mark = "L-H%"
+        points [339]:
+            number = 0
+            mark = "L*"
+        points [340]:
+            number = 0
+            mark = "L*"
+        points [341]:
+            number = 0
+            mark = "H*"
+        points [342]:
+            number = 181.21
+            mark = "L-L%"
+        points [343]:
+            number = 0
+            mark = "!H*"
+        points [344]:
+            number = 181.93
+            mark = "LL-"
+        points [345]:
+            number = 182.19
+            mark = "L-L%"
+        points [346]:
+            number = 182.95
+            mark = "L-L%"
+        points [347]:
+            number = 183.6
+            mark = "L-L%"
+        points [348]:
+            number = 0
+            mark = "L*"
+        points [349]:
+            number = 0
+            mark = "L*"
+        points [350]:
+            number = 0
+            mark = "L*"
+        points [351]:
+            number = 0
+            mark = "L*"
+        points [352]:
+            number = 0
+            mark = "H*+L"
+        points [353]:
+            number = 0
+            mark = "H*"
+        points [354]:
+            number = 184.83
+            mark = "LL-"
+        points [355]:
+            number = 0
+            mark = "L*"
+        points [356]:
+            number = 0
+            mark = "H*"
+        points [357]:
+            number = 185.41
+            mark = "L-L%"
+        points [358]:
+            number = 186.56
+            mark = "L-L%"
+        points [359]:
+            number = 186.8
+            mark = "L-L%"
+        points [360]:
+            number = 0
+            mark = "H*+L"
+        points [361]:
+            number = 188.74
+            mark = "L-L%"
+        points [362]:
+            number = 0
+            mark = "H*"
+        points [363]:
+            number = 190.17
+            mark = "L-L%"
+        points [364]:
+            number = 193.07
+            mark = "L-L%"
+        points [365]:
+            number = 0
+            mark = "H*"
+        points [366]:
+            number = 194.44
+            mark = "L-L%"
+        points [367]:
+            number = 0
+            mark = "!H*"
+        points [368]:
+            number = 0
+            mark = "L*"
+        points [369]:
+            number = 195.3
+            mark = "LL-"
+        points [370]:
+            number = 0
+            mark = "H*"
+        points [371]:
+            number = 0
+            mark = "L*"
+        points [372]:
+            number = 195.68
+            mark = "LL-"
+        points [373]:
+            number = 195.969999
+            mark = "L-L%"
+        points [374]:
+            number = 196.400001
+            mark = "LL-"
+        points [375]:
+            number = 196.720001
+            mark = "L-L%"
+        points [376]:
+            number = 0
+            mark = "L*"
+        points [377]:
+            number = 0
+            mark = "H*+L"
+        points [378]:
+            number = 198.75
+            mark = "HL-"
+        points [379]:
+            number = 199.13
+            mark = "L-L%"
+        points [380]:
+            number = 199.86
+            mark = "L-H%"
+        points [381]:
+            number = 201.04
+            mark = "LL-"
+        points [382]:
+            number = 0
+            mark = "!H*"
+        points [383]:
+            number = 201.56
+            mark = "LL-"
+        points [384]:
+            number = 202.4
+            mark = "LL-"
+        points [385]:
+            number = 203.12
+            mark = "L-L%"
+        points [386]:
+            number = 204.41
+            mark = "LL-"
+        points [387]:
+            number = 205.77
+            mark = "LL-"
+        points [388]:
+            number = 206.57
+            mark = "L-L%"
+        points [389]:
+            number = 0
+            mark = "H*"
+        points [390]:
+            number = 207.53
+            mark = "L-L%"
+        points [391]:
+            number = 208.03
+            mark = "L-L%"
+        points [392]:
+            number = 209.62
+            mark = "LL-"
+        points [393]:
+            number = 209.88
+            mark = "L-L%"
+        points [394]:
+            number = 0
+            mark = "H*"
+        points [395]:
+            number = 212.23
+            mark = "LL-"
+        points [396]:
+            number = 212.59
+            mark = "L-L%"
+        points [397]:
+            number = 0
+            mark = "L+H*"
+        points [398]:
+            number = 0
+            mark = "H*"
+        points [399]:
+            number = 214.44
+            mark = "H-L%"
+        points [400]:
+            number = 0
+            mark = "H*"
+        points [401]:
+            number = 215.84
+            mark = "LL-"
+        points [402]:
+            number = 0
+            mark = "L*"
+        points [403]:
+            number = 0
+            mark = "L*"
+        points [404]:
+            number = 216.55
+            mark = "L-L%"
+        points [405]:
+            number = 217.48
+            mark = "LL-"
+        points [406]:
+            number = 217.9
+            mark = "LL-"
+        points [407]:
+            number = 0
+            mark = "!H*"
+        points [408]:
+            number = 0
+            mark = "L*"
+        points [409]:
+            number = 218.77
+            mark = "LL-"
+        points [410]:
+            number = 219.32
+            mark = "L-L%"
+        points [411]:
+            number = 219.71
+            mark = "LL-"
+        points [412]:
+            number = 0
+            mark = "!H*"
+        points [413]:
+            number = 0
+            mark = "L*"
+        points [414]:
+            number = 220.09
+            mark = "L-L%"
+        points [415]:
+            number = 221.29
+            mark = "L-L%"
+        points [416]:
+            number = 221.8
+            mark = "LL-"
+        points [417]:
+            number = 222.22
+            mark = "L-L%"
+        points [418]:
+            number = 222.62
+            mark = "LL-"
+        points [419]:
+            number = 0
+            mark = "H*"
+        points [420]:
+            number = 0
+            mark = "L*"
+        points [421]:
+            number = 0
+            mark = "L*"
+        points [422]:
+            number = 223.7
+            mark = "L-L%"
+        points [423]:
+            number = 224.22
+            mark = "LL-"
+        points [424]:
+            number = 0
+            mark = "H*"
+        points [425]:
+            number = 224.91
+            mark = "L-L%"
+        points [426]:
+            number = 0
+            mark = "L+H*"
+        points [427]:
+            number = 0
+            mark = "H*+L"
+        points [428]:
+            number = 0
+            mark = "L*+H"
+        points [429]:
+            number = 226.7
+            mark = "LH-"
+        points [430]:
+            number = 227.07
+            mark = "LL-"
+        points [431]:
+            number = 227.37
+            mark = "L-L%"
+        points [432]:
+            number = 228.48
+            mark = "HL-"
+        points [433]:
+            number = 229.02
+            mark = "L-L%"
+        points [434]:
+            number = 0
+            mark = "L*"
+        points [435]:
+            number = 0
+            mark = ""
+        points [436]:
+            number = 230.659999
+            mark = "L-H%"
+        points [437]:
+            number = 231.18
+            mark = "HL-"
+        points [438]:
+            number = 231.72
+            mark = "L-L%"
+        points [439]:
+            number = 232.819999
+            mark = "L-L%"
+        points [440]:
+            number = 233.569999
+            mark = "H-L%"
+        points [441]:
+            number = 235.050001
+            mark = "LL-"
+        points [442]:
+            number = 235.34
+            mark = "L-L%"
+        points [443]:
+            number = 0
+            mark = "H*"
+        points [444]:
+            number = 0
+            mark = "L*"
+        points [445]:
+            number = 236.62
+            mark = "LL-"
+        points [446]:
+            number = 236.93
+            mark = "LL-"
+        points [447]:
+            number = 0
+            mark = "H*"
+        points [448]:
+            number = 0
+            mark = "L*"
+        points [449]:
+            number = 238.03
+            mark = "L-L%"
+        points [450]:
+            number = 0
+            mark = "!H*"
+        points [451]:
+            number = 239.04
+            mark = "L-L%"
+        points [452]:
+            number = 239.92
+            mark = "LL-"
+        points [453]:
+            number = 240.54
+            mark = "L-L%"
+        points [454]:
+            number = 241.08
+            mark = "LL-"
+        points [455]:
+            number = 0
+            mark = "L*"
+        points [456]:
+            number = 0
+            mark = "L+H*"
+        points [457]:
+            number = 241.79
+            mark = "LH-"
+        points [458]:
+            number = 0
+            mark = "L*"
+        points [459]:
+            number = 0
+            mark = "L*"
+        points [460]:
+            number = 243.38
+            mark = "HL-"
+        points [461]:
+            number = 243.539999
+            mark = "LL-"
+        points [462]:
+            number = 243.95
+            mark = "L-L%"
+        points [463]:
+            number = 244.75
+            mark = "LL-"
+        points [464]:
+            number = 0
+            mark = "L*"
+        points [465]:
+            number = 0
+            mark = "L*+H"
+        points [466]:
+            number = 245.54
+            mark = "LH-"
+        points [467]:
+            number = 245.78
+            mark = "LL-"
+        points [468]:
+            number = 0
+            mark = "L*"
+        points [469]:
+            number = 0
+            mark = "!H*"
+        points [470]:
+            number = 246.37
+            mark = "LL-"
+        points [471]:
+            number = 247.01
+            mark = "H-L%"
+        points [472]:
+            number = 0
+            mark = "L*"
+        points [473]:
+            number = 0
+            mark = "L*"
+        points [474]:
+            number = 247.61
+            mark = "LL-"
+        points [475]:
+            number = 248.03
+            mark = "LH-"
+        points [476]:
+            number = 0
+            mark = "H*"
+        points [477]:
+            number = 249.129999
+            mark = "L-L%"
+        points [478]:
+            number = 249.87
+            mark = "LL-"
+        points [479]:
+            number = 250.16
+            mark = "L-L%"
+        points [480]:
+            number = 250.42
+            mark = "LH-"
+        points [481]:
+            number = 250.850001
+            mark = "H-L%"
+        points [482]:
+            number = 251.51
+            mark = "L-L%"
+        points [483]:
+            number = 252.56
+            mark = "L-L%"
+        points [484]:
+            number = 253.08
+            mark = "L-L%"
+        points [485]:
+            number = 255.83
+            mark = "L-H%"
+        points [486]:
+            number = 256.5
+            mark = "L-L%"
+        points [487]:
+            number = 256.98
+            mark = "LL-"
+        points [488]:
+            number = 257.44
+            mark = "L-H%"
+        points [489]:
+            number = 258.18
+            mark = "LL-"
+        points [490]:
+            number = 0
+            mark = "H*"
+        points [491]:
+            number = 0
+            mark = "L*"
+        points [492]:
+            number = 258.87
+            mark = "L-L%"
+        points [493]:
+            number = 260.76
+            mark = "LL-"
+        points [494]:
+            number = 261.18
+            mark = "LL-"
+        points [495]:
+            number = 262.19
+            mark = "L-H%"
+        points [496]:
+            number = 0
+            mark = "L*+H"
+        points [497]:
+            number = 0
+            mark = "H*+L"
+        points [498]:
+            number = 264.12
+            mark = "HL-"
+        points [499]:
+            number = 264.54
+            mark = "L-L%"
+        points [500]:
+            number = 265.379999
+            mark = "LL-"
+        points [501]:
+            number = 266.04
+            mark = "LH-"
+        points [502]:
+            number = 266.33
+            mark = "L-H%"
+        points [503]:
+            number = 0
+            mark = "H*"
+        points [504]:
+            number = 267.019999
+            mark = "L-L%"
+        points [505]:
+            number = 267.909999
+            mark = "L-L%"
+        points [506]:
+            number = 269.02
+            mark = "L-L%"
+        points [507]:
+            number = 269.54
+            mark = "L-L%"
+        points [508]:
+            number = 270.389999
+            mark = "LH-"
+        points [509]:
+            number = 270.43
+            mark = "L-L%"
+        points [510]:
+            number = 271.27
+            mark = "L-L%"
+        points [511]:
+            number = 272.84
+            mark = "HL-"
+        points [512]:
+            number = 0
+            mark = "L*"
+        points [513]:
+            number = 0
+            mark = "H*"
+        points [514]:
+            number = 273.29
+            mark = "L-L%"
+        points [515]:
+            number = 0
+            mark = "!H*"
+        points [516]:
+            number = 0
+            mark = "L*"
+        points [517]:
+            number = 0
+            mark = "L*"
+        points [518]:
+            number = 274.49
+            mark = "LL-"
+        points [519]:
+            number = 0
+            mark = "L*"
+        points [520]:
+            number = 0
+            mark = "H*"
+        points [521]:
+            number = 275.66
+            mark = "LL-"
+        points [522]:
+            number = 0
+            mark = "H*+L"
+        points [523]:
+            number = 0
+            mark = "L*"
+        points [524]:
+            number = 276.35
+            mark = "L-L%"
+        points [525]:
+            number = 0
+            mark = "L*"
+        points [526]:
+            number = 0
+            mark = "H*"
+        points [527]:
+            number = 0
+            mark = "L*"
+        points [528]:
+            number = 277.12
+            mark = "LL-"
+        points [529]:
+            number = 277.73
+            mark = "LL-"
+        points [530]:
+            number = 278.13
+            mark = "LL-"
+        points [531]:
+            number = 278.37
+            mark = "LL-"
+        points [532]:
+            number = 278.689999
+            mark = "LL-"
+        points [533]:
+            number = 279.01
+            mark = "L-L%"
+        points [534]:
+            number = 0
+            mark = "H*"
+        points [535]:
+            number = 0
+            mark = "H*"
+        points [536]:
+            number = 0
+            mark = "L*"
+        points [537]:
+            number = 280.82
+            mark = "L-L%"
+        points [538]:
+            number = 281.15
+            mark = "L-H%"
+        points [539]:
+            number = 0
+            mark = "L*+H"
+        points [540]:
+            number = 0
+            mark = "L*"
+        points [541]:
+            number = 281.81
+            mark = "LL-"
+        points [542]:
+            number = 282.39
+            mark = "L-L%"
+        points [543]:
+            number = 0
+            mark = "H*+L"
+        points [544]:
+            number = 283.649999
+            mark = "L-L%"
+        points [545]:
+            number = 0
+            mark = "H*+L"
+        points [546]:
+            number = 284.939999
+            mark = "L-L%"
+        points [547]:
+            number = 285.749999
+            mark = "L-L%"
+        points [548]:
+            number = 0
+            mark = "L+H*"
+        points [549]:
+            number = 0
+            mark = "L*"
+        points [550]:
+            number = 286.87
+            mark = "L-L%"
+        points [551]:
+            number = 286.950001
+            mark = "L-L%"
+        points [552]:
+            number = 287.92
+            mark = "LL-"
+        points [553]:
+            number = 0
+            mark = "H*"
+        points [554]:
+            number = 288.610001
+            mark = "L-L%"
+        points [555]:
+            number = 289.67
+            mark = "LL-"
+        points [556]:
+            number = 0
+            mark = "L*"
+        points [557]:
+            number = 0
+            mark = "L*"
+        points [558]:
+            number = 290.53
+            mark = "LL-"
+        points [559]:
+            number = 290.95
+            mark = "LL-"
+        points [560]:
+            number = 291.89
+            mark = "L-L%"
+        points [561]:
+            number = 0
+            mark = "!H*"
+        points [562]:
+            number = 0
+            mark = "L*"
+        points [563]:
+            number = 293.23
+            mark = "L-L%"
+        points [564]:
+            number = 293.81
+            mark = "L-L%"
+        points [565]:
+            number = 0
+            mark = "L+H*"
+        points [566]:
+            number = 294.9
+            mark = "L-H%"
+        points [567]:
+            number = 295.43
+            mark = "LL-"
+        points [568]:
+            number = 0
+            mark = ""
+        points [569]:
+            number = 296.58
+            mark = "HL-"
+        points [570]:
+            number = 0
+            mark = "L*"
+        points [571]:
+            number = 297.1
+            mark = "LL-"
+        points [572]:
+            number = 297.379999
+            mark = "L-L%"
+        points [573]:
+            number = 297.51
+            mark = "LL-"
+        points [574]:
+            number = 0
+            mark = "H*+L"
+        points [575]:
+            number = 0
+            mark = "L*"
+        points [576]:
+            number = 298.58
+            mark = "LL-"
+        points [577]:
+            number = 298.9
+            mark = "LL-"
+        points [578]:
+            number = 0
+            mark = "H*"
+        points [579]:
+            number = 0
+            mark = "L*"
+        points [580]:
+            number = 299.18
+            mark = "LL-"
+        points [581]:
+            number = 299.44
+            mark = "L-L%"
+        points [582]:
+            number = 299.65
+            mark = "L-L%"
+        points [583]:
+            number = 0
+            mark = "H*"
+        points [584]:
+            number = 302.16
+            mark = "L-L%"
+        points [585]:
+            number = 0
+            mark = "L*"
+        points [586]:
+            number = 0
+            mark = "L*+H"
+        points [587]:
+            number = 304.32
+            mark = "L-L%"
+        points [588]:
+            number = 304.689999
+            mark = "LL-"
+        points [589]:
+            number = 304.969999
+            mark = "HL-"
+        points [590]:
+            number = 305.38
+            mark = "L-L%"
+        points [591]:
+            number = 305.699999
+            mark = "L-L%"
+        points [592]:
+            number = 307.06
+            mark = "LL-"
+        points [593]:
+            number = 307.45
+            mark = "L-L%"
+        points [594]:
+            number = 308.43
+            mark = "LL-"
+        points [595]:
+            number = 0
+            mark = "L*"
+        points [596]:
+            number = 0
+            mark = ""
+        points [597]:
+            number = 0
+            mark = "L*"
+        points [598]:
+            number = 309.54
+            mark = "L-L%"
+        points [599]:
+            number = 309.92
+            mark = "L-L%"
+        points [600]:
+            number = 0
+            mark = "H*"
+        points [601]:
+            number = 0
+            mark = "H*"
+        points [602]:
+            number = 0
+            mark = "L*"
+        points [603]:
+            number = 311.43
+            mark = "L-L%"
+        points [604]:
+            number = 313.09
+            mark = "L-L%"
+        points [605]:
+            number = 0
+            mark = "L*"
+        points [606]:
+            number = 0
+            mark = "L*"
+        points [607]:
+            number = 313.68
+            mark = "LL-"
+        points [608]:
+            number = 0
+            mark = "L*"
+        points [609]:
+            number = 0
+            mark = "!H*"
+        points [610]:
+            number = 314.12
+            mark = "LL-"
+        points [611]:
+            number = 314.49
+            mark = "L-L%"
+        points [612]:
+            number = 0
+            mark = "H*"
+        points [613]:
+            number = 0
+            mark = "H*"
+        points [614]:
+            number = 0
+            mark = "H*"
+        points [615]:
+            number = 0
+            mark = "H*+L"
+        points [616]:
+            number = 0
+            mark = "L*"
+        points [617]:
+            number = 316.629999
+            mark = "L-L%"
+        points [618]:
+            number = 0
+            mark = "H*+L"
+        points [619]:
+            number = 0
+            mark = "L*"
+        points [620]:
+            number = 317.96
+            mark = "LL-"
+        points [621]:
+            number = 318.089999
+            mark = "L-L%"
+        points [622]:
+            number = 318.319999
+            mark = "L-L%"
+        points [623]:
+            number = 319.13
+            mark = "L-H%"
+        points [624]:
+            number = 0
+            mark = "L*"
+        points [625]:
+            number = 0
+            mark = "L*"
+        points [626]:
+            number = 320.0
+            mark = "L-L%"
+        points [627]:
+            number = 321.03
+            mark = "H-L%"
+        points [628]:
+            number = 322.01
+            mark = "LL-"
+        points [629]:
+            number = 322.319999
+            mark = "L-L%"
+        points [630]:
+            number = 323.549999
+            mark = "L-L%"
+        points [631]:
+            number = 0
+            mark = "L*"
+        points [632]:
+            number = 0
+            mark = "L*+H"
+        points [633]:
+            number = 0
+            mark = "H*"
+        points [634]:
+            number = 0
+            mark = "H*"
+        points [635]:
+            number = 324.57
+            mark = "LL-"
+        points [636]:
+            number = 0
+            mark = "L*+H"
+        points [637]:
+            number = 0
+            mark = "L*"
+        points [638]:
+            number = 325.48
+            mark = "L-L%"
+        points [639]:
+            number = 0
+            mark = "L*"
+        points [640]:
+            number = 0
+            mark = "!H*"
+        points [641]:
+            number = 326.55
+            mark = "LL-"
+        points [642]:
+            number = 327.33
+            mark = "H-L%"
+        points [643]:
+            number = 328.13
+            mark = "LL-"
+        points [644]:
+            number = 0
+            mark = "H*+L"
+        points [645]:
+            number = 328.81
+            mark = "HL-"
+        points [646]:
+            number = 0
+            mark = ""
+        points [647]:
+            number = 0
+            mark = "H*+L"
+        points [648]:
+            number = 0
+            mark = "L*"
+        points [649]:
+            number = 0
+            mark = "H*"
+        points [650]:
+            number = 330.89
+            mark = "L-L%"
+        points [651]:
+            number = 0
+            mark = "H*"
+        points [652]:
+            number = 332.24
+            mark = "LL-"
+        points [653]:
+            number = 332.89
+            mark = "LL-"
+        points [654]:
+            number = 333.18
+            mark = "L-L%"
+        points [655]:
+            number = 333.54
+            mark = "LL-"
+        points [656]:
+            number = 333.78
+            mark = "LL-"
+        points [657]:
+            number = 0
+            mark = "H*+L"
+        points [658]:
+            number = 0
+            mark = "L*+H"
+        points [659]:
+            number = 334.49
+            mark = "LH-"
+        points [660]:
+            number = 334.97
+            mark = "L-L%"
+        points [661]:
+            number = 0
+            mark = "H*"
+        points [662]:
+            number = 0
+            mark = "H*"
+        points [663]:
+            number = 0
+            mark = "H*"
+        points [664]:
+            number = 0
+            mark = "H*"
+        points [665]:
+            number = 0
+            mark = "L*"
+        points [666]:
+            number = 336.88
+            mark = "L-L%"
+        points [667]:
+            number = 337.11
+            mark = "LL-"
+        points [668]:
+            number = 0
+            mark = "L*"
+        points [669]:
+            number = 0
+            mark = "L+H*"
+        points [670]:
+            number = 0
+            mark = "H*+L"
+        points [671]:
+            number = 337.84
+            mark = "H-L%"
+        points [672]:
+            number = 0
+            mark = "H*"
+        points [673]:
+            number = 0
+            mark = "L*"
+        points [674]:
+            number = 338.46
+            mark = "LL-"
+        points [675]:
+            number = 0
+            mark = "!H*"
+        points [676]:
+            number = 0
+            mark = "L*"
+        points [677]:
+            number = 339.07
+            mark = "L-L%"
+        points [678]:
+            number = 0
+            mark = "L*"
+        points [679]:
+            number = 0
+            mark = "L*"
+        points [680]:
+            number = 0
+            mark = "L*+H"
+        points [681]:
+            number = 340.92
+            mark = "L-H%"
+        points [682]:
+            number = 0
+            mark = "H*"
+        points [683]:
+            number = 342.15
+            mark = "L-L%"
+        points [684]:
+            number = 0
+            mark = "L*"
+        points [685]:
+            number = 0
+            mark = "L+H*"
+        points [686]:
+            number = 0
+            mark = "H*"
+        points [687]:
+            number = 343.31
+            mark = "LL-"
+        points [688]:
+            number = 343.68
+            mark = "LL-"
+        points [689]:
+            number = 343.72
+            mark = "L-L%"
+        points [690]:
+            number = 0
+            mark = "H*"
+        points [691]:
+            number = 0
+            mark = "L*"
+        points [692]:
+            number = 344.69
+            mark = "L-L%"
+        points [693]:
+            number = 345.98
+            mark = "LL-"
+        points [694]:
+            number = 346.23
+            mark = "L-L%"
+        points [695]:
+            number = 346.57
+            mark = "L-L%"
+        points [696]:
+            number = 0
+            mark = "!H*"
+        points [697]:
+            number = 0
+            mark = "!H*"
+        points [698]:
+            number = 347.25
+            mark = "L-L%"
+        points [699]:
+            number = 0
+            mark = "L+H*"
+        points [700]:
+            number = 348.47
+            mark = "L-H%"
+        points [701]:
+            number = 349.4
+            mark = "L-H%"
+        points [702]:
+            number = 349.75
+            mark = "LL-"
+        points [703]:
+            number = 0
+            mark = "L*"
+        points [704]:
+            number = 0
+            mark = "L*"
+        points [705]:
+            number = 350.42
+            mark = "L-L%"
+        points [706]:
+            number = 351.38
+            mark = "L-L%"
+        points [707]:
+            number = 0
+            mark = "L*"
+        points [708]:
+            number = 0
+            mark = "H*+L"
+        points [709]:
+            number = 352.54
+            mark = "H-L%"
+        points [710]:
+            number = 353.21
+            mark = "LH-"
+        points [711]:
+            number = 0
+            mark = "!H*"
+        points [712]:
+            number = 0
+            mark = "L*"
+        points [713]:
+            number = 353.71
+            mark = "LL-"
+        points [714]:
+            number = 353.94
+            mark = "L-L%"
+        points [715]:
+            number = 0
+            mark = "L+H*"
+        points [716]:
+            number = 0
+            mark = "H*"
+        points [717]:
+            number = 355.48
+            mark = "L-L%"
+        points [718]:
+            number = 0
+            mark = "L+H*"
+        points [719]:
+            number = 357.2
+            mark = "L-H%"
+        points [720]:
+            number = 358.549999
+            mark = "L-L%"
+        points [721]:
+            number = 358.919999
+            mark = "L-L%"
+        points [722]:
+            number = 0
+            mark = "!H*"
+        points [723]:
+            number = 0
+            mark = "L*"
+        points [724]:
+            number = 361.51
+            mark = "L-L%"
+        points [725]:
+            number = 362.0
+            mark = "HL-"
+        points [726]:
+            number = 362.2
+            mark = "L-L%"
+        points [727]:
+            number = 362.65
+            mark = "HL-"
+        points [728]:
+            number = 362.85
+            mark = "LL-"
+        points [729]:
+            number = 0
+            mark = "L*"
+        points [730]:
+            number = 0
+            mark = "L*"
+        points [731]:
+            number = 363.4
+            mark = "LL-"
+        points [732]:
+            number = 363.89
+            mark = "L-L%"
+        points [733]:
+            number = 0
+            mark = "L*"
+        points [734]:
+            number = 0
+            mark = "H*"
+        points [735]:
+            number = 364.56
+            mark = "LL-"
+        points [736]:
+            number = 0
+            mark = "L*"
+        points [737]:
+            number = 0
+            mark = "L+H*"
+        points [738]:
+            number = 365.02
+            mark = "L-H%"
+        points [739]:
+            number = 0
+            mark = "L+H*"
+        points [740]:
+            number = 0
+            mark = "!H*"
+        points [741]:
+            number = 366.31
+            mark = "LL-"
+        points [742]:
+            number = 366.7
+            mark = "L-L%"
+        points [743]:
+            number = 366.9
+            mark = "L-L%"
+        points [744]:
+            number = 368.82
+            mark = "L-L%"
+        points [745]:
+            number = 369.42
+            mark = "L-H%"
+        points [746]:
+            number = 369.94
+            mark = "LL-"
+        points [747]:
+            number = 370.52
+            mark = "L-L%"
+        points [748]:
+            number = 370.99
+            mark = "LL-"
+        points [749]:
+            number = 371.44
+            mark = "H-L%"
+        points [750]:
+            number = 372.719999
+            mark = "L-L%"
+        points [751]:
+            number = 372.99
+            mark = "LL-"
+        points [752]:
+            number = 373.48
+            mark = "LL-"
+        points [753]:
+            number = 373.849999
+            mark = "L-L%"
+        points [754]:
+            number = 0
+            mark = "L*+H"
+        points [755]:
+            number = 374.9
+            mark = "L-H%"
+        points [756]:
+            number = 375.289999
+            mark = "LL-"
+        points [757]:
+            number = 375.74
+            mark = "LH-"
+        points [758]:
+            number = 0
+            mark = "H*+L"
+        points [759]:
+            number = 0
+            mark = "L*"
+        points [760]:
+            number = 376.32
+            mark = "LL-"
+        points [761]:
+            number = 376.51
+            mark = "LL-"
+        points [762]:
+            number = 0
+            mark = "L*+H"
+        points [763]:
+            number = 0
+            mark = "H*"
+        points [764]:
+            number = 0
+            mark = "L+H*"
+        points [765]:
+            number = 377.369999
+            mark = "L-H%"
+        points [766]:
+            number = 378.979999
+            mark = "L-L%"
+        points [767]:
+            number = 380.59
+            mark = "L-H%"
+        points [768]:
+            number = 381.4
+            mark = "LL-"
+        points [769]:
+            number = 0
+            mark = "H*"
+        points [770]:
+            number = 0
+            mark = "L*"
+        points [771]:
+            number = 381.93
+            mark = "L-L%"
+        points [772]:
+            number = 383.53
+            mark = "L-L%"
+        points [773]:
+            number = 0
+            mark = "L*"
+        points [774]:
+            number = 0
+            mark = "L*"
+        points [775]:
+            number = 0
+            mark = "H*+L"
+        points [776]:
+            number = 385.22
+            mark = "L-L%"
+        points [777]:
+            number = 0
+            mark = "!H*"
+        points [778]:
+            number = 0
+            mark = "L*"
+        points [779]:
+            number = 386.09
+            mark = "LL-"
+        points [780]:
+            number = 386.309999
+            mark = "L-L%"
+        points [781]:
+            number = 386.61
+            mark = "L-L%"
+        points [782]:
+            number = 0
+            mark = "L+H*"
+        points [783]:
+            number = 387.75
+            mark = "LH-"
+        points [784]:
+            number = 0
+            mark = "L*"
+        points [785]:
+            number = 0
+            mark = "L*"
+        points [786]:
+            number = 0
+            mark = "H*"
+        points [787]:
+            number = 0
+            mark = "L*"
+        points [788]:
+            number = 389.03
+            mark = "L-L%"
+        points [789]:
+            number = 0
+            mark = "!H*"
+        points [790]:
+            number = 0
+            mark = "L*"
+        points [791]:
+            number = 389.46
+            mark = "LL-"
+        points [792]:
+            number = 390.03
+            mark = "L-L%"
+        points [793]:
+            number = 392.059999
+            mark = "L-L%"
+        points [794]:
+            number = 392.519999
+            mark = "LL-"
+        points [795]:
+            number = 392.94
+            mark = "L-L%"
+        points [796]:
+            number = 394.919999
+            mark = "L-L%"
+        points [797]:
+            number = 395.84
+            mark = "L-L%"
+        points [798]:
+            number = 0
+            mark = "L*"
+        points [799]:
+            number = 0
+            mark = "L*"
+        points [800]:
+            number = 397.19
+            mark = "L-L%"
+        points [801]:
+            number = 397.83
+            mark = "L-L%"
+        points [802]:
+            number = 398.07
+            mark = "L-L%"
+        points [803]:
+            number = 0
+            mark = "H*"
+        points [804]:
+            number = 400.08
+            mark = "LL-"
+        points [805]:
+            number = 400.33
+            mark = "LL-"
+        points [806]:
+            number = 400.76
+            mark = "L-L%"
+        points [807]:
+            number = 401.21
+            mark = "L-L%"
+        points [808]:
+            number = 401.86
+            mark = "L-L%"
+        points [809]:
+            number = 0
+            mark = "L*"
+        points [810]:
+            number = 403.62
+            mark = "LL-"
+        points [811]:
+            number = 0
+            mark = "L*"
+        points [812]:
+            number = 0
+            mark = "!H*"
+        points [813]:
+            number = 404.17
+            mark = "L-L%"
+        points [814]:
+            number = 0
+            mark = "L+H*"
+        points [815]:
+            number = 0
+            mark = "!H*"
+        points [816]:
+            number = 406.599999
+            mark = "L-L%"
+        points [817]:
+            number = 407.36
+            mark = "L-L%"
+        points [818]:
+            number = 0
+            mark = "L*"
+        points [819]:
+            number = 0
+            mark = ""
+        points [820]:
+            number = 408.38
+            mark = "LH-"
+        points [821]:
+            number = 408.41
+            mark = "L-L%"
+    item [2]:
+        class = "TextTier"
+        name = "breaks"
+        xmin = 0 
+        xmax = 415.4001875
+        points: size = 985
+        points [1]:
+            number = 8.84
+            mark = "4"
+        points [2]:
+            number = 9.07
+            mark = "1"
+        points [3]:
+            number = 9.24
+            mark = "4"
+        points [4]:
+            number = 10.08
+            mark = "1"
+        points [5]:
+            number = 10.62
+            mark = "1"
+        points [6]:
+            number = 10.76
+            mark = "4"
+        points [7]:
+            number = 10.94
+            mark = "3"
+        points [8]:
+            number = 11.339999
+            mark = "1"
+        points [9]:
+            number = 11.65
+            mark = "1"
+        points [10]:
+            number = 12.33
+            mark = "4"
+        points [11]:
+            number = 12.51
+            mark = "1"
+        points [12]:
+            number = 12.609999
+            mark = "1"
+        points [13]:
+            number = 13.15
+            mark = "4"
+        points [14]:
+            number = 13.59
+            mark = "1"
+        points [15]:
+            number = 13.92
+            mark = "4"
+        points [16]:
+            number = 14.579999
+            mark = "3"
+        points [17]:
+            number = 14.759999
+            mark = "1"
+        points [18]:
+            number = 14.889999
+            mark = "3"
+        points [19]:
+            number = 15.38
+            mark = "4"
+        points [20]:
+            number = 16.719999
+            mark = "3"
+        points [21]:
+            number = 17.09
+            mark = "1"
+        points [22]:
+            number = 17.92
+            mark = "4"
+        points [23]:
+            number = 18.429999
+            mark = "3"
+        points [24]:
+            number = 19.269999
+            mark = "4"
+        points [25]:
+            number = 19.71
+            mark = "1"
+        points [26]:
+            number = 19.88
+            mark = "1"
+        points [27]:
+            number = 20.15
+            mark = "1"
+        points [28]:
+            number = 20.31
+            mark = "1"
+        points [29]:
+            number = 20.72
+            mark = "1"
+        points [30]:
+            number = 20.94
+            mark = "1"
+        points [31]:
+            number = 21.04
+            mark = "4"
+        points [32]:
+            number = 21.48
+            mark = "1"
+        points [33]:
+            number = 21.76
+            mark = "1"
+        points [34]:
+            number = 21.92
+            mark = "3"
+        points [35]:
+            number = 22.18
+            mark = "1"
+        points [36]:
+            number = 22.38
+            mark = "3"
+        points [37]:
+            number = 22.54
+            mark = "1"
+        points [38]:
+            number = 23.17
+            mark = "4"
+        points [39]:
+            number = 23.97
+            mark = "3"
+        points [40]:
+            number = 24.7
+            mark = "4"
+        points [41]:
+            number = 25.87
+            mark = "1"
+        points [42]:
+            number = 25.98
+            mark = "1"
+        points [43]:
+            number = 26.06
+            mark = "1"
+        points [44]:
+            number = 26.599999
+            mark = "3"
+        points [45]:
+            number = 26.74
+            mark = "1"
+        points [46]:
+            number = 27.35
+            mark = "4"
+        points [47]:
+            number = 28.24
+            mark = "4"
+        points [48]:
+            number = 29.25
+            mark = "4"
+        points [49]:
+            number = 29.369999
+            mark = "4"
+        points [50]:
+            number = 30.889999
+            mark = "1"
+        points [51]:
+            number = 31.589999
+            mark = "3"
+        points [52]:
+            number = 31.809999
+            mark = "3"
+        points [53]:
+            number = 32.02
+            mark = "1"
+        points [54]:
+            number = 32.32
+            mark = "3"
+        points [55]:
+            number = 32.63
+            mark = "4"
+        points [56]:
+            number = 33.46
+            mark = "4"
+        points [57]:
+            number = 34.329999
+            mark = "4"
+        points [58]:
+            number = 34.799999
+            mark = "1"
+        points [59]:
+            number = 35.389999
+            mark = "3"
+        points [60]:
+            number = 35.64
+            mark = "4"
+        points [61]:
+            number = 36.39
+            mark = "1"
+        points [62]:
+            number = 36.489999
+            mark = "4"
+        points [63]:
+            number = 36.78
+            mark = "1"
+        points [64]:
+            number = 36.94
+            mark = "1"
+        points [65]:
+            number = 37.13
+            mark = "1"
+        points [66]:
+            number = 37.54
+            mark = "1"
+        points [67]:
+            number = 37.67
+            mark = "1"
+        points [68]:
+            number = 37.87
+            mark = "4"
+        points [69]:
+            number = 38.29
+            mark = "1"
+        points [70]:
+            number = 38.47
+            mark = "3"
+        points [71]:
+            number = 38.6
+            mark = "3"
+        points [72]:
+            number = 38.74
+            mark = "1"
+        points [73]:
+            number = 38.88
+            mark = "4"
+        points [74]:
+            number = 39.09
+            mark = "1"
+        points [75]:
+            number = 39.33
+            mark = "4"
+        points [76]:
+            number = 40.74
+            mark = "4"
+        points [77]:
+            number = 41.0
+            mark = "1"
+        points [78]:
+            number = 41.15
+            mark = "4"
+        points [79]:
+            number = 41.49
+            mark = "1"
+        points [80]:
+            number = 41.71
+            mark = "3"
+        points [81]:
+            number = 42.2
+            mark = "4"
+        points [82]:
+            number = 42.67
+            mark = "1"
+        points [83]:
+            number = 42.83
+            mark = "1"
+        points [84]:
+            number = 43.15
+            mark = "1"
+        points [85]:
+            number = 43.51
+            mark = "3"
+        points [86]:
+            number = 44.28
+            mark = "1"
+        points [87]:
+            number = 44.49
+            mark = "1"
+        points [88]:
+            number = 44.58
+            mark = "1"
+        points [89]:
+            number = 45.08
+            mark = "1"
+        points [90]:
+            number = 45.35
+            mark = "4"
+        points [91]:
+            number = 45.61
+            mark = "1"
+        points [92]:
+            number = 45.73
+            mark = "4"
+        points [93]:
+            number = 46.27
+            mark = "4"
+        points [94]:
+            number = 46.72
+            mark = "1"
+        points [95]:
+            number = 46.869999
+            mark = "3"
+        points [96]:
+            number = 46.99
+            mark = "1"
+        points [97]:
+            number = 47.04
+            mark = "1"
+        points [98]:
+            number = 47.62
+            mark = "1"
+        points [99]:
+            number = 47.73
+            mark = "1"
+        points [100]:
+            number = 47.9
+            mark = "3"
+        points [101]:
+            number = 48.37
+            mark = "4"
+        points [102]:
+            number = 49.62
+            mark = "1"
+        points [103]:
+            number = 49.83
+            mark = "1"
+        points [104]:
+            number = 50.05
+            mark = "1"
+        points [105]:
+            number = 50.159999
+            mark = "1"
+        points [106]:
+            number = 50.31
+            mark = "1"
+        points [107]:
+            number = 50.569999
+            mark = "4"
+        points [108]:
+            number = 51.079999
+            mark = "4"
+        points [109]:
+            number = 51.559999
+            mark = "1"
+        points [110]:
+            number = 51.729999
+            mark = "4"
+        points [111]:
+            number = 52.33
+            mark = "3"
+        points [112]:
+            number = 52.69
+            mark = "4"
+        points [113]:
+            number = 53.59
+            mark = "4"
+        points [114]:
+            number = 54.370001
+            mark = "1"
+        points [115]:
+            number = 54.52
+            mark = "1"
+        points [116]:
+            number = 54.78
+            mark = "1"
+        points [117]:
+            number = 54.96
+            mark = "1"
+        points [118]:
+            number = 55.05
+            mark = "4"
+        points [119]:
+            number = 55.409999
+            mark = "1"
+        points [120]:
+            number = 55.61
+            mark = "1"
+        points [121]:
+            number = 55.7
+            mark = "1"
+        points [122]:
+            number = 55.9
+            mark = "4"
+        points [123]:
+            number = 56.23
+            mark = "3"
+        points [124]:
+            number = 56.55
+            mark = "3"
+        points [125]:
+            number = 56.86
+            mark = "4"
+        points [126]:
+            number = 57.95
+            mark = "4"
+        points [127]:
+            number = 58.45
+            mark = "3"
+        points [128]:
+            number = 59.02
+            mark = "4"
+        points [129]:
+            number = 59.23
+            mark = "4"
+        points [130]:
+            number = 60.0
+            mark = "4"
+        points [131]:
+            number = 60.29
+            mark = "1"
+        points [132]:
+            number = 60.44
+            mark = "3"
+        points [133]:
+            number = 60.8
+            mark = "1"
+        points [134]:
+            number = 61.31
+            mark = "3"
+        points [135]:
+            number = 61.73
+            mark = "4"
+        points [136]:
+            number = 62.86
+            mark = "1"
+        points [137]:
+            number = 63.11
+            mark = "3"
+        points [138]:
+            number = 63.23
+            mark = "1"
+        points [139]:
+            number = 63.6
+            mark = "4"
+        points [140]:
+            number = 63.86
+            mark = "1"
+        points [141]:
+            number = 63.91
+            mark = "1"
+        points [142]:
+            number = 64.19
+            mark = "1"
+        points [143]:
+            number = 64.44
+            mark = "1"
+        points [144]:
+            number = 64.65
+            mark = "3"
+        points [145]:
+            number = 64.99
+            mark = "4"
+        points [146]:
+            number = 65.839999
+            mark = "4"
+        points [147]:
+            number = 66.67
+            mark = "1"
+        points [148]:
+            number = 66.72
+            mark = "1"
+        points [149]:
+            number = 67.039999
+            mark = "1"
+        points [150]:
+            number = 67.56
+            mark = "4"
+        points [151]:
+            number = 67.85
+            mark = "3"
+        points [152]:
+            number = 68.07
+            mark = "4"
+        points [153]:
+            number = 68.87
+            mark = "3"
+        points [154]:
+            number = 69.2
+            mark = "1"
+        points [155]:
+            number = 69.52
+            mark = "1"
+        points [156]:
+            number = 69.94
+            mark = "4"
+        points [157]:
+            number = 70.31
+            mark = "4"
+        points [158]:
+            number = 72.149999
+            mark = "1"
+        points [159]:
+            number = 72.4
+            mark = "4"
+        points [160]:
+            number = 73.1
+            mark = "1"
+        points [161]:
+            number = 73.4
+            mark = "4"
+        points [162]:
+            number = 75.2
+            mark = "1"
+        points [163]:
+            number = 75.7
+            mark = "4"
+        points [164]:
+            number = 76.29
+            mark = "3"
+        points [165]:
+            number = 76.95
+            mark = "4"
+        points [166]:
+            number = 77.26
+            mark = "1"
+        points [167]:
+            number = 77.54
+            mark = "4"
+        points [168]:
+            number = 78.55
+            mark = "1"
+        points [169]:
+            number = 78.61
+            mark = "1"
+        points [170]:
+            number = 78.79
+            mark = "1"
+        points [171]:
+            number = 78.89
+            mark = "1"
+        points [172]:
+            number = 78.95
+            mark = "1"
+        points [173]:
+            number = 79.4
+            mark = "4"
+        points [174]:
+            number = 80.87
+            mark = "1"
+        points [175]:
+            number = 80.97
+            mark = "1"
+        points [176]:
+            number = 81.03
+            mark = "1"
+        points [177]:
+            number = 81.18
+            mark = "1"
+        points [178]:
+            number = 81.389999
+            mark = "4"
+        points [179]:
+            number = 81.95
+            mark = "1"
+        points [180]:
+            number = 82.04
+            mark = "1"
+        points [181]:
+            number = 82.18
+            mark = "1"
+        points [182]:
+            number = 82.399999
+            mark = "1"
+        points [183]:
+            number = 82.5
+            mark = "1"
+        points [184]:
+            number = 82.89
+            mark = "4"
+        points [185]:
+            number = 83.13
+            mark = "1"
+        points [186]:
+            number = 83.16
+            mark = "4"
+        points [187]:
+            number = 83.649999
+            mark = "3"
+        points [188]:
+            number = 84.15
+            mark = "4"
+        points [189]:
+            number = 85.199999
+            mark = "1"
+        points [190]:
+            number = 85.32
+            mark = "3"
+        points [191]:
+            number = 85.55
+            mark = "3"
+        points [192]:
+            number = 85.95
+            mark = "4"
+        points [193]:
+            number = 86.65
+            mark = "1"
+        points [194]:
+            number = 86.84
+            mark = "1"
+        points [195]:
+            number = 87.009999
+            mark = "1"
+        points [196]:
+            number = 87.099999
+            mark = "1"
+        points [197]:
+            number = 87.719999
+            mark = "4"
+        points [198]:
+            number = 88.91
+            mark = "4"
+        points [199]:
+            number = 89.629999
+            mark = "4"
+        points [200]:
+            number = 90.64
+            mark = "1"
+        points [201]:
+            number = 90.76
+            mark = "1"
+        points [202]:
+            number = 90.88
+            mark = "1"
+        points [203]:
+            number = 91.26
+            mark = "3"
+        points [204]:
+            number = 91.5
+            mark = "1"
+        points [205]:
+            number = 91.62
+            mark = "1"
+        points [206]:
+            number = 91.7
+            mark = "1"
+        points [207]:
+            number = 92.08
+            mark = "3"
+        points [208]:
+            number = 92.28
+            mark = "1"
+        points [209]:
+            number = 92.45
+            mark = "3"
+        points [210]:
+            number = 92.87
+            mark = "1"
+        points [211]:
+            number = 92.99
+            mark = "1"
+        points [212]:
+            number = 93.06
+            mark = "1"
+        points [213]:
+            number = 93.28
+            mark = "1"
+        points [214]:
+            number = 93.42
+            mark = "1"
+        points [215]:
+            number = 93.87
+            mark = "4"
+        points [216]:
+            number = 94.37
+            mark = "1"
+        points [217]:
+            number = 94.41
+            mark = "1"
+        points [218]:
+            number = 94.66
+            mark = "1"
+        points [219]:
+            number = 94.96
+            mark = "4"
+        points [220]:
+            number = 95.31
+            mark = "4"
+        points [221]:
+            number = 95.99
+            mark = "1"
+        points [222]:
+            number = 96.19
+            mark = "1"
+        points [223]:
+            number = 96.28
+            mark = "3"
+        points [224]:
+            number = 96.68
+            mark = "1"
+        points [225]:
+            number = 96.8
+            mark = "1"
+        points [226]:
+            number = 96.96
+            mark = "1"
+        points [227]:
+            number = 97.03
+            mark = "4"
+        points [228]:
+            number = 97.34
+            mark = "1"
+        points [229]:
+            number = 97.61
+            mark = "3"
+        points [230]:
+            number = 97.66
+            mark = "3"
+        points [231]:
+            number = 97.87
+            mark = "1"
+        points [232]:
+            number = 97.97
+            mark = "1"
+        points [233]:
+            number = 98.04
+            mark = "1"
+        points [234]:
+            number = 98.26
+            mark = "1"
+        points [235]:
+            number = 98.46
+            mark = "1"
+        points [236]:
+            number = 98.56
+            mark = "1"
+        points [237]:
+            number = 98.699999
+            mark = "1"
+        points [238]:
+            number = 98.75
+            mark = "1"
+        points [239]:
+            number = 99.12
+            mark = "1"
+        points [240]:
+            number = 99.45
+            mark = "4"
+        points [241]:
+            number = 99.829999
+            mark = "1"
+        points [242]:
+            number = 99.96
+            mark = "3"
+        points [243]:
+            number = 100.17
+            mark = "1"
+        points [244]:
+            number = 100.24
+            mark = "1"
+        points [245]:
+            number = 100.38
+            mark = "1"
+        points [246]:
+            number = 100.47
+            mark = "4"
+        points [247]:
+            number = 100.739999
+            mark = "1"
+        points [248]:
+            number = 100.86
+            mark = "1"
+        points [249]:
+            number = 100.93
+            mark = "1"
+        points [250]:
+            number = 101.179999
+            mark = "1"
+        points [251]:
+            number = 101.279999
+            mark = "1"
+        points [252]:
+            number = 101.45
+            mark = "3"
+        points [253]:
+            number = 101.95
+            mark = "4"
+        points [254]:
+            number = 102.309999
+            mark = "1"
+        points [255]:
+            number = 102.419999
+            mark = "4"
+        points [256]:
+            number = 103.799999
+            mark = "1"
+        points [257]:
+            number = 103.829999
+            mark = "4"
+        points [258]:
+            number = 104.8
+            mark = "1"
+        points [259]:
+            number = 104.949999
+            mark = "1"
+        points [260]:
+            number = 105.08
+            mark = "4"
+        points [261]:
+            number = 105.269999
+            mark = "4"
+        points [262]:
+            number = 106.18
+            mark = "1"
+        points [263]:
+            number = 106.32
+            mark = "1"
+        points [264]:
+            number = 106.49
+            mark = "4"
+        points [265]:
+            number = 107.359999
+            mark = "1"
+        points [266]:
+            number = 107.479999
+            mark = "1"
+        points [267]:
+            number = 107.62
+            mark = "1"
+        points [268]:
+            number = 108.079999
+            mark = "3"
+        points [269]:
+            number = 108.18
+            mark = "1"
+        points [270]:
+            number = 108.21
+            mark = "4"
+        points [271]:
+            number = 108.85
+            mark = "4"
+        points [272]:
+            number = 109.29
+            mark = "1"
+        points [273]:
+            number = 109.419999
+            mark = "3"
+        points [274]:
+            number = 109.7
+            mark = "1"
+        points [275]:
+            number = 109.9
+            mark = "1"
+        points [276]:
+            number = 110.21
+            mark = "4"
+        points [277]:
+            number = 111.4
+            mark = "1"
+        points [278]:
+            number = 111.56
+            mark = "1"
+        points [279]:
+            number = 111.66
+            mark = "1"
+        points [280]:
+            number = 112.11
+            mark = "3"
+        points [281]:
+            number = 112.31
+            mark = "1"
+        points [282]:
+            number = 112.59
+            mark = "3"
+        points [283]:
+            number = 112.8
+            mark = "4"
+        points [284]:
+            number = 114.22
+            mark = "4"
+        points [285]:
+            number = 115.69
+            mark = "3"
+        points [286]:
+            number = 116.04
+            mark = "1"
+        points [287]:
+            number = 116.14
+            mark = "3"
+        points [288]:
+            number = 116.69
+            mark = "4"
+        points [289]:
+            number = 117.829999
+            mark = "1"
+        points [290]:
+            number = 118.46
+            mark = "4"
+        points [291]:
+            number = 119.03
+            mark = "4"
+        points [292]:
+            number = 119.78
+            mark = "4"
+        points [293]:
+            number = 120.11
+            mark = "1"
+        points [294]:
+            number = 120.33
+            mark = "4"
+        points [295]:
+            number = 121.63
+            mark = "1"
+        points [296]:
+            number = 121.95
+            mark = "3"
+        points [297]:
+            number = 122.25
+            mark = "4"
+        points [298]:
+            number = 123.21
+            mark = "1"
+        points [299]:
+            number = 123.5
+            mark = "4"
+        points [300]:
+            number = 123.809999
+            mark = "1"
+        points [301]:
+            number = 124.359999
+            mark = "1"
+        points [302]:
+            number = 124.789999
+            mark = "1"
+        points [303]:
+            number = 124.949999
+            mark = "4"
+        points [304]:
+            number = 126.22
+            mark = "4"
+        points [305]:
+            number = 127.239999
+            mark = "4"
+        points [306]:
+            number = 127.58
+            mark = "1"
+        points [307]:
+            number = 127.91
+            mark = "3"
+        points [308]:
+            number = 128.35
+            mark = "4"
+        points [309]:
+            number = 129.0
+            mark = "1"
+        points [310]:
+            number = 129.34
+            mark = "1"
+        points [311]:
+            number = 129.69
+            mark = "4"
+        points [312]:
+            number = 130.07
+            mark = "1"
+        points [313]:
+            number = 130.5
+            mark = "1"
+        points [314]:
+            number = 130.65
+            mark = "1"
+        points [315]:
+            number = 130.7
+            mark = "1"
+        points [316]:
+            number = 131.31
+            mark = "4"
+        points [317]:
+            number = 131.81
+            mark = "1"
+        points [318]:
+            number = 131.87
+            mark = "1"
+        points [319]:
+            number = 132.08
+            mark = "1"
+        points [320]:
+            number = 132.41
+            mark = "3"
+        points [321]:
+            number = 132.76
+            mark = "4"
+        points [322]:
+            number = 133.2
+            mark = "1"
+        points [323]:
+            number = 133.43
+            mark = "3"
+        points [324]:
+            number = 133.78
+            mark = "1"
+        points [325]:
+            number = 133.96
+            mark = "3"
+        points [326]:
+            number = 134.35
+            mark = "1"
+        points [327]:
+            number = 134.479999
+            mark = "3"
+        points [328]:
+            number = 134.63
+            mark = "1"
+        points [329]:
+            number = 134.77
+            mark = "3"
+        points [330]:
+            number = 135.13
+            mark = "1"
+        points [331]:
+            number = 135.32
+            mark = "1"
+        points [332]:
+            number = 135.45
+            mark = "3"
+        points [333]:
+            number = 135.74
+            mark = "3"
+        points [334]:
+            number = 135.95
+            mark = "1"
+        points [335]:
+            number = 136.08
+            mark = "3"
+        points [336]:
+            number = 136.419999
+            mark = "1"
+        points [337]:
+            number = 136.52
+            mark = "1"
+        points [338]:
+            number = 137.0
+            mark = "3"
+        points [339]:
+            number = 137.13
+            mark = "1"
+        points [340]:
+            number = 137.58
+            mark = "4"
+        points [341]:
+            number = 138.11
+            mark = "1"
+        points [342]:
+            number = 138.36
+            mark = "1"
+        points [343]:
+            number = 138.46
+            mark = "3"
+        points [344]:
+            number = 138.82
+            mark = "3"
+        points [345]:
+            number = 139.109999
+            mark = "1"
+        points [346]:
+            number = 139.49
+            mark = "4"
+        points [347]:
+            number = 139.929999
+            mark = "4"
+        points [348]:
+            number = 140.62
+            mark = "3"
+        points [349]:
+            number = 140.96
+            mark = "4"
+        points [350]:
+            number = 141.56
+            mark = "1"
+        points [351]:
+            number = 141.619999
+            mark = "1"
+        points [352]:
+            number = 142.14
+            mark = "1"
+        points [353]:
+            number = 142.249999
+            mark = "1"
+        points [354]:
+            number = 142.37
+            mark = "1"
+        points [355]:
+            number = 142.379999
+            mark = "4"
+        points [356]:
+            number = 142.609999
+            mark = "4"
+        points [357]:
+            number = 143.529999
+            mark = "4"
+        points [358]:
+            number = 144.179999
+            mark = "4"
+        points [359]:
+            number = 144.99
+            mark = "4"
+        points [360]:
+            number = 146.39
+            mark = "4"
+        points [361]:
+            number = 147.41
+            mark = "3"
+        points [362]:
+            number = 147.62
+            mark = "3"
+        points [363]:
+            number = 147.87
+            mark = "4"
+        points [364]:
+            number = 148.47
+            mark = "4"
+        points [365]:
+            number = 149.49
+            mark = "1"
+        points [366]:
+            number = 149.58
+            mark = "3"
+        points [367]:
+            number = 149.88
+            mark = "4"
+        points [368]:
+            number = 150.41
+            mark = "4"
+        points [369]:
+            number = 150.67
+            mark = "1"
+        points [370]:
+            number = 150.9
+            mark = "4"
+        points [371]:
+            number = 151.48
+            mark = "1"
+        points [372]:
+            number = 151.59
+            mark = "3"
+        points [373]:
+            number = 151.95
+            mark = "3"
+        points [374]:
+            number = 152.19
+            mark = "4"
+        points [375]:
+            number = 152.67
+            mark = "4"
+        points [376]:
+            number = 152.96
+            mark = "4"
+        points [377]:
+            number = 153.59
+            mark = "3"
+        points [378]:
+            number = 153.779999
+            mark = "3"
+        points [379]:
+            number = 154.349999
+            mark = "4"
+        points [380]:
+            number = 154.75
+            mark = "4"
+        points [381]:
+            number = 156.39
+            mark = "1"
+        points [382]:
+            number = 156.529999
+            mark = "1"
+        points [383]:
+            number = 156.59
+            mark = "1"
+        points [384]:
+            number = 156.82
+            mark = "1"
+        points [385]:
+            number = 156.98
+            mark = "1"
+        points [386]:
+            number = 157.31
+            mark = "4"
+        points [387]:
+            number = 158.209999
+            mark = "4"
+        points [388]:
+            number = 159.58
+            mark = "1"
+        points [389]:
+            number = 159.91
+            mark = "4"
+        points [390]:
+            number = 161.449999
+            mark = "1"
+        points [391]:
+            number = 161.679999
+            mark = "1"
+        points [392]:
+            number = 161.82
+            mark = "4"
+        points [393]:
+            number = 162.75
+            mark = "1"
+        points [394]:
+            number = 162.88
+            mark = "1"
+        points [395]:
+            number = 163.24
+            mark = "4"
+        points [396]:
+            number = 163.72
+            mark = "3"
+        points [397]:
+            number = 163.89
+            mark = "4"
+        points [398]:
+            number = 164.97
+            mark = "3"
+        points [399]:
+            number = 165.0
+            mark = "4"
+        points [400]:
+            number = 166.0
+            mark = "4"
+        points [401]:
+            number = 166.85
+            mark = "1"
+        points [402]:
+            number = 167.13
+            mark = "4"
+        points [403]:
+            number = 168.09
+            mark = "3"
+        points [404]:
+            number = 168.39
+            mark = "1"
+        points [405]:
+            number = 168.79
+            mark = "4"
+        points [406]:
+            number = 169.17
+            mark = "3"
+        points [407]:
+            number = 169.78
+            mark = "4"
+        points [408]:
+            number = 170.82
+            mark = "3"
+        points [409]:
+            number = 171.38
+            mark = "4"
+        points [410]:
+            number = 172.0
+            mark = "3"
+        points [411]:
+            number = 172.38
+            mark = "4"
+        points [412]:
+            number = 173.689999
+            mark = "4"
+        points [413]:
+            number = 174.19
+            mark = "1"
+        points [414]:
+            number = 174.35
+            mark = "1"
+        points [415]:
+            number = 174.409999
+            mark = "1"
+        points [416]:
+            number = 174.83
+            mark = "1"
+        points [417]:
+            number = 175.22
+            mark = "1"
+        points [418]:
+            number = 175.479999
+            mark = "4"
+        points [419]:
+            number = 175.86
+            mark = "1"
+        points [420]:
+            number = 176.09
+            mark = "1"
+        points [421]:
+            number = 176.41
+            mark = "4"
+        points [422]:
+            number = 177.27
+            mark = "1"
+        points [423]:
+            number = 177.55
+            mark = "4"
+        points [424]:
+            number = 178.159999
+            mark = "4"
+        points [425]:
+            number = 178.58
+            mark = "4"
+        points [426]:
+            number = 178.950001
+            mark = "1"
+        points [427]:
+            number = 179.109999
+            mark = "1"
+        points [428]:
+            number = 179.209999
+            mark = "3"
+        points [429]:
+            number = 179.719999
+            mark = "4"
+        points [430]:
+            number = 180.659999
+            mark = "1"
+        points [431]:
+            number = 180.77
+            mark = "1"
+        points [432]:
+            number = 180.85
+            mark = "1"
+        points [433]:
+            number = 181.15
+            mark = "1"
+        points [434]:
+            number = 181.21
+            mark = "4"
+        points [435]:
+            number = 181.73
+            mark = "1"
+        points [436]:
+            number = 181.93
+            mark = "3"
+        points [437]:
+            number = 182.19
+            mark = "4"
+        points [438]:
+            number = 182.89
+            mark = "1"
+        points [439]:
+            number = 182.95
+            mark = "4"
+        points [440]:
+            number = 183.57
+            mark = "1"
+        points [441]:
+            number = 183.6
+            mark = "4"
+        points [442]:
+            number = 183.78
+            mark = "1"
+        points [443]:
+            number = 183.95
+            mark = "1"
+        points [444]:
+            number = 184.05
+            mark = "1"
+        points [445]:
+            number = 184.14
+            mark = "1"
+        points [446]:
+            number = 184.23
+            mark = "1"
+        points [447]:
+            number = 184.31
+            mark = "1"
+        points [448]:
+            number = 184.41
+            mark = "1"
+        points [449]:
+            number = 184.68
+            mark = "1"
+        points [450]:
+            number = 184.83
+            mark = "3"
+        points [451]:
+            number = 185.0
+            mark = "1"
+        points [452]:
+            number = 185.12
+            mark = "1"
+        points [453]:
+            number = 185.41
+            mark = "4"
+        points [454]:
+            number = 186.56
+            mark = "4"
+        points [455]:
+            number = 186.8
+            mark = "4"
+        points [456]:
+            number = 188.259999
+            mark = "1"
+        points [457]:
+            number = 188.62
+            mark = "1"
+        points [458]:
+            number = 188.74
+            mark = "4"
+        points [459]:
+            number = 189.82
+            mark = "1"
+        points [460]:
+            number = 190.17
+            mark = "4"
+        points [461]:
+            number = 192.32
+            mark = "1"
+        points [462]:
+            number = 192.59
+            mark = "1"
+        points [463]:
+            number = 193.07
+            mark = "4"
+        points [464]:
+            number = 193.71
+            mark = "1"
+        points [465]:
+            number = 193.93
+            mark = "1"
+        points [466]:
+            number = 193.999999
+            mark = "1"
+        points [467]:
+            number = 194.44
+            mark = "4"
+        points [468]:
+            number = 194.949999
+            mark = "1"
+        points [469]:
+            number = 195.2
+            mark = "1"
+        points [470]:
+            number = 195.3
+            mark = "3"
+        points [471]:
+            number = 195.459999
+            mark = "1"
+        points [472]:
+            number = 195.57
+            mark = "1"
+        points [473]:
+            number = 195.68
+            mark = "3"
+        points [474]:
+            number = 195.969999
+            mark = "4"
+        points [475]:
+            number = 196.400001
+            mark = "3"
+        points [476]:
+            number = 196.720001
+            mark = "4"
+        points [477]:
+            number = 198.24
+            mark = "1"
+        points [478]:
+            number = 198.75
+            mark = "3"
+        points [479]:
+            number = 199.13
+            mark = "4"
+        points [480]:
+            number = 199.86
+            mark = "4"
+        points [481]:
+            number = 201.04
+            mark = "3"
+        points [482]:
+            number = 201.23
+            mark = "1"
+        points [483]:
+            number = 201.44
+            mark = "1"
+        points [484]:
+            number = 201.56
+            mark = "3"
+        points [485]:
+            number = 201.76
+            mark = "1"
+        points [486]:
+            number = 201.94
+            mark = "1"
+        points [487]:
+            number = 202.4
+            mark = "3"
+        points [488]:
+            number = 202.68
+            mark = "1"
+        points [489]:
+            number = 203.12
+            mark = "4"
+        points [490]:
+            number = 204.14
+            mark = "1"
+        points [491]:
+            number = 204.3
+            mark = "1"
+        points [492]:
+            number = 204.41
+            mark = "3"
+        points [493]:
+            number = 204.77
+            mark = "1"
+        points [494]:
+            number = 204.88
+            mark = "1"
+        points [495]:
+            number = 205.19
+            mark = "1"
+        points [496]:
+            number = 205.77
+            mark = "3"
+        points [497]:
+            number = 205.96
+            mark = "1"
+        points [498]:
+            number = 206.22
+            mark = "1"
+        points [499]:
+            number = 206.57
+            mark = "4"
+        points [500]:
+            number = 207.019999
+            mark = "1"
+        points [501]:
+            number = 207.53
+            mark = "4"
+        points [502]:
+            number = 208.03
+            mark = "4"
+        points [503]:
+            number = 209.62
+            mark = "3"
+        points [504]:
+            number = 209.88
+            mark = "4"
+        points [505]:
+            number = 211.919999
+            mark = "1"
+        points [506]:
+            number = 212.02
+            mark = "1"
+        points [507]:
+            number = 212.23
+            mark = "3"
+        points [508]:
+            number = 212.59
+            mark = "4"
+        points [509]:
+            number = 213.599999
+            mark = "1"
+        points [510]:
+            number = 213.659999
+            mark = "1"
+        points [511]:
+            number = 214.44
+            mark = "4"
+        points [512]:
+            number = 215.24
+            mark = "1"
+        points [513]:
+            number = 215.36
+            mark = "1"
+        points [514]:
+            number = 215.659999
+            mark = "1"
+        points [515]:
+            number = 215.84
+            mark = "3"
+        points [516]:
+            number = 216.26
+            mark = "1"
+        points [517]:
+            number = 216.55
+            mark = "4"
+        points [518]:
+            number = 217.32
+            mark = "1"
+        points [519]:
+            number = 217.48
+            mark = "3"
+        points [520]:
+            number = 217.9
+            mark = "3"
+        points [521]:
+            number = 218.23
+            mark = "1"
+        points [522]:
+            number = 218.77
+            mark = "3"
+        points [523]:
+            number = 219.32
+            mark = "4"
+        points [524]:
+            number = 219.71
+            mark = "3"
+        points [525]:
+            number = 219.88
+            mark = "1"
+        points [526]:
+            number = 220.09
+            mark = "4"
+        points [527]:
+            number = 221.29
+            mark = "4"
+        points [528]:
+            number = 221.8
+            mark = "3"
+        points [529]:
+            number = 222.22
+            mark = "4"
+        points [530]:
+            number = 222.62
+            mark = "3"
+        points [531]:
+            number = 222.78
+            mark = "1"
+        points [532]:
+            number = 222.87
+            mark = "1"
+        points [533]:
+            number = 223.2
+            mark = "1"
+        points [534]:
+            number = 223.33
+            mark = "1"
+        points [535]:
+            number = 223.7
+            mark = "4"
+        points [536]:
+            number = 224.22
+            mark = "3"
+        points [537]:
+            number = 224.48
+            mark = "1"
+        points [538]:
+            number = 224.91
+            mark = "4"
+        points [539]:
+            number = 225.409999
+            mark = "1"
+        points [540]:
+            number = 225.7
+            mark = "1"
+        points [541]:
+            number = 226.09
+            mark = "1"
+        points [542]:
+            number = 226.7
+            mark = "3"
+        points [543]:
+            number = 227.07
+            mark = "3"
+        points [544]:
+            number = 227.37
+            mark = "4"
+        points [545]:
+            number = 228.48
+            mark = "3"
+        points [546]:
+            number = 229.02
+            mark = "4"
+        points [547]:
+            number = 229.85
+            mark = "1"
+        points [548]:
+            number = 230.659999
+            mark = "4"
+        points [549]:
+            number = 231.18
+            mark = "3"
+        points [550]:
+            number = 231.72
+            mark = "4"
+        points [551]:
+            number = 232.819999
+            mark = "4"
+        points [552]:
+            number = 233.569999
+            mark = "4"
+        points [553]:
+            number = 235.050001
+            mark = "3"
+        points [554]:
+            number = 235.34
+            mark = "4"
+        points [555]:
+            number = 236.17
+            mark = "1"
+        points [556]:
+            number = 236.28
+            mark = "1"
+        points [557]:
+            number = 236.52
+            mark = "1"
+        points [558]:
+            number = 236.62
+            mark = "3"
+        points [559]:
+            number = 236.93
+            mark = "3"
+        points [560]:
+            number = 237.17
+            mark = "1"
+        points [561]:
+            number = 237.47
+            mark = "1"
+        points [562]:
+            number = 238.03
+            mark = "4"
+        points [563]:
+            number = 238.57
+            mark = "1"
+        points [564]:
+            number = 238.83
+            mark = "1"
+        points [565]:
+            number = 239.04
+            mark = "4"
+        points [566]:
+            number = 239.92
+            mark = "3"
+        points [567]:
+            number = 240.54
+            mark = "4"
+        points [568]:
+            number = 241.08
+            mark = "3"
+        points [569]:
+            number = 241.24
+            mark = "1"
+        points [570]:
+            number = 241.33
+            mark = "1"
+        points [571]:
+            number = 241.79
+            mark = "3"
+        points [572]:
+            number = 242.05
+            mark = "1"
+        points [573]:
+            number = 242.59
+            mark = "1"
+        points [574]:
+            number = 243.38
+            mark = "3"
+        points [575]:
+            number = 243.539999
+            mark = "3"
+        points [576]:
+            number = 243.95
+            mark = "4"
+        points [577]:
+            number = 244.75
+            mark = "3"
+        points [578]:
+            number = 245.09
+            mark = "1"
+        points [579]:
+            number = 245.54
+            mark = "3"
+        points [580]:
+            number = 245.78
+            mark = "3"
+        points [581]:
+            number = 246.209999
+            mark = "1"
+        points [582]:
+            number = 246.37
+            mark = "3"
+        points [583]:
+            number = 247.01
+            mark = "4"
+        points [584]:
+            number = 247.34
+            mark = "1"
+        points [585]:
+            number = 247.61
+            mark = "3"
+        points [586]:
+            number = 248.03
+            mark = "3"
+        points [587]:
+            number = 248.18
+            mark = "1"
+        points [588]:
+            number = 248.759999
+            mark = "1"
+        points [589]:
+            number = 249.129999
+            mark = "4"
+        points [590]:
+            number = 249.87
+            mark = "3"
+        points [591]:
+            number = 250.16
+            mark = "4"
+        points [592]:
+            number = 250.42
+            mark = "3"
+        points [593]:
+            number = 250.850001
+            mark = "4"
+        points [594]:
+            number = 251.07
+            mark = "1"
+        points [595]:
+            number = 251.51
+            mark = "4"
+        points [596]:
+            number = 252.39
+            mark = "1"
+        points [597]:
+            number = 252.56
+            mark = "4"
+        points [598]:
+            number = 253.059999
+            mark = "1"
+        points [599]:
+            number = 253.08
+            mark = "4"
+        points [600]:
+            number = 255.83
+            mark = "4"
+        points [601]:
+            number = 256.45
+            mark = "1"
+        points [602]:
+            number = 256.5
+            mark = "4"
+        points [603]:
+            number = 256.98
+            mark = "3"
+        points [604]:
+            number = 257.44
+            mark = "4"
+        points [605]:
+            number = 258.18
+            mark = "3"
+        points [606]:
+            number = 258.65
+            mark = "1"
+        points [607]:
+            number = 258.87
+            mark = "4"
+        points [608]:
+            number = 260.76
+            mark = "3"
+        points [609]:
+            number = 261.18
+            mark = "3"
+        points [610]:
+            number = 262.19
+            mark = "4"
+        points [611]:
+            number = 262.44
+            mark = "1"
+        points [612]:
+            number = 262.74
+            mark = "1"
+        points [613]:
+            number = 262.81
+            mark = "1"
+        points [614]:
+            number = 263.069999
+            mark = "1"
+        points [615]:
+            number = 263.33
+            mark = "1"
+        points [616]:
+            number = 263.78
+            mark = "1"
+        points [617]:
+            number = 264.12
+            mark = "3"
+        points [618]:
+            number = 264.54
+            mark = "4"
+        points [619]:
+            number = 265.22
+            mark = "1"
+        points [620]:
+            number = 265.379999
+            mark = "3"
+        points [621]:
+            number = 266.04
+            mark = "3"
+        points [622]:
+            number = 266.33
+            mark = "4"
+        points [623]:
+            number = 266.72
+            mark = "1"
+        points [624]:
+            number = 267.019999
+            mark = "4"
+        points [625]:
+            number = 267.909999
+            mark = "4"
+        points [626]:
+            number = 269.02
+            mark = "4"
+        points [627]:
+            number = 269.54
+            mark = "4"
+        points [628]:
+            number = 270.389999
+            mark = "3"
+        points [629]:
+            number = 270.43
+            mark = "4"
+        points [630]:
+            number = 271.27
+            mark = "4"
+        points [631]:
+            number = 272.84
+            mark = "3"
+        points [632]:
+            number = 273.26
+            mark = "1"
+        points [633]:
+            number = 273.29
+            mark = "4"
+        points [634]:
+            number = 273.54
+            mark = "1"
+        points [635]:
+            number = 274.16
+            mark = "1"
+        points [636]:
+            number = 274.23
+            mark = "1"
+        points [637]:
+            number = 274.49
+            mark = "3"
+        points [638]:
+            number = 274.92
+            mark = "1"
+        points [639]:
+            number = 275.03
+            mark = "1"
+        points [640]:
+            number = 275.31
+            mark = "1"
+        points [641]:
+            number = 275.66
+            mark = "3"
+        points [642]:
+            number = 275.84
+            mark = "1"
+        points [643]:
+            number = 275.94
+            mark = "1"
+        points [644]:
+            number = 276.35
+            mark = "4"
+        points [645]:
+            number = 276.64
+            mark = "1"
+        points [646]:
+            number = 276.88
+            mark = "1"
+        points [647]:
+            number = 277.05
+            mark = "1"
+        points [648]:
+            number = 277.12
+            mark = "3"
+        points [649]:
+            number = 277.73
+            mark = "3"
+        points [650]:
+            number = 278.13
+            mark = "3"
+        points [651]:
+            number = 278.37
+            mark = "3"
+        points [652]:
+            number = 278.689999
+            mark = "3"
+        points [653]:
+            number = 279.01
+            mark = "4"
+        points [654]:
+            number = 279.97
+            mark = "1"
+        points [655]:
+            number = 280.199999
+            mark = "1"
+        points [656]:
+            number = 280.38
+            mark = "1"
+        points [657]:
+            number = 280.82
+            mark = "4"
+        points [658]:
+            number = 281.15
+            mark = "4"
+        points [659]:
+            number = 281.62
+            mark = "1"
+        points [660]:
+            number = 281.81
+            mark = "3"
+        points [661]:
+            number = 282.39
+            mark = "4"
+        points [662]:
+            number = 282.98
+            mark = "1"
+        points [663]:
+            number = 283.18
+            mark = "1"
+        points [664]:
+            number = 283.649999
+            mark = "4"
+        points [665]:
+            number = 284.47
+            mark = "1"
+        points [666]:
+            number = 284.919999
+            mark = "1"
+        points [667]:
+            number = 284.939999
+            mark = "4"
+        points [668]:
+            number = 285.749999
+            mark = "4"
+        points [669]:
+            number = 286.35
+            mark = "1"
+        points [670]:
+            number = 286.53
+            mark = "1"
+        points [671]:
+            number = 286.769999
+            mark = "1"
+        points [672]:
+            number = 286.87
+            mark = "4"
+        points [673]:
+            number = 286.950001
+            mark = "4"
+        points [674]:
+            number = 287.92
+            mark = "3"
+        points [675]:
+            number = 288.189999
+            mark = "1"
+        points [676]:
+            number = 288.610001
+            mark = "4"
+        points [677]:
+            number = 289.31
+            mark = "1"
+        points [678]:
+            number = 289.67
+            mark = "3"
+        points [679]:
+            number = 290.32
+            mark = "1"
+        points [680]:
+            number = 290.53
+            mark = "3"
+        points [681]:
+            number = 290.77
+            mark = "1"
+        points [682]:
+            number = 290.95
+            mark = "3"
+        points [683]:
+            number = 291.57
+            mark = "1"
+        points [684]:
+            number = 291.89
+            mark = "4"
+        points [685]:
+            number = 292.83
+            mark = "1"
+        points [686]:
+            number = 293.09
+            mark = "1"
+        points [687]:
+            number = 293.23
+            mark = "4"
+        points [688]:
+            number = 293.81
+            mark = "4"
+        points [689]:
+            number = 294.43
+            mark = "1"
+        points [690]:
+            number = 294.9
+            mark = "4"
+        points [691]:
+            number = 295.43
+            mark = "3"
+        points [692]:
+            number = 295.96
+            mark = "1"
+        points [693]:
+            number = 296.26
+            mark = "1"
+        points [694]:
+            number = 296.58
+            mark = "3"
+        points [695]:
+            number = 296.83
+            mark = "1"
+        points [696]:
+            number = 297.1
+            mark = "3"
+        points [697]:
+            number = 297.379999
+            mark = "4"
+        points [698]:
+            number = 297.51
+            mark = "3"
+        points [699]:
+            number = 297.67
+            mark = "1"
+        points [700]:
+            number = 297.88
+            mark = "1"
+        points [701]:
+            number = 297.96
+            mark = "1"
+        points [702]:
+            number = 298.12
+            mark = "1"
+        points [703]:
+            number = 298.58
+            mark = "3"
+        points [704]:
+            number = 298.9
+            mark = "3"
+        points [705]:
+            number = 299.07
+            mark = "1"
+        points [706]:
+            number = 299.18
+            mark = "3"
+        points [707]:
+            number = 299.44
+            mark = "4"
+        points [708]:
+            number = 299.65
+            mark = "4"
+        points [709]:
+            number = 301.04
+            mark = "1"
+        points [710]:
+            number = 301.13
+            mark = "1"
+        points [711]:
+            number = 301.24
+            mark = "1"
+        points [712]:
+            number = 301.53
+            mark = "1"
+        points [713]:
+            number = 301.64
+            mark = "1"
+        points [714]:
+            number = 301.739999
+            mark = "1"
+        points [715]:
+            number = 302.16
+            mark = "4"
+        points [716]:
+            number = 303.03
+            mark = "1"
+        points [717]:
+            number = 303.16
+            mark = "1"
+        points [718]:
+            number = 303.45
+            mark = "1"
+        points [719]:
+            number = 303.57
+            mark = "1"
+        points [720]:
+            number = 303.69
+            mark = "1"
+        points [721]:
+            number = 304.23
+            mark = "1"
+        points [722]:
+            number = 304.32
+            mark = "4"
+        points [723]:
+            number = 304.689999
+            mark = "3"
+        points [724]:
+            number = 304.969999
+            mark = "3"
+        points [725]:
+            number = 305.38
+            mark = "4"
+        points [726]:
+            number = 305.64
+            mark = "1"
+        points [727]:
+            number = 305.699999
+            mark = "4"
+        points [728]:
+            number = 306.9
+            mark = "1"
+        points [729]:
+            number = 307.06
+            mark = "3"
+        points [730]:
+            number = 307.45
+            mark = "4"
+        points [731]:
+            number = 308.43
+            mark = "3"
+        points [732]:
+            number = 308.59
+            mark = "1"
+        points [733]:
+            number = 308.73
+            mark = "1"
+        points [734]:
+            number = 308.79
+            mark = "1"
+        points [735]:
+            number = 309.17
+            mark = "1"
+        points [736]:
+            number = 309.33
+            mark = "1"
+        points [737]:
+            number = 309.54
+            mark = "4"
+        points [738]:
+            number = 309.92
+            mark = "4"
+        points [739]:
+            number = 310.39
+            mark = "1"
+        points [740]:
+            number = 310.5
+            mark = "1"
+        points [741]:
+            number = 310.59
+            mark = "1"
+        points [742]:
+            number = 310.84
+            mark = "1"
+        points [743]:
+            number = 310.9
+            mark = "1"
+        points [744]:
+            number = 311.12
+            mark = "1"
+        points [745]:
+            number = 311.43
+            mark = "4"
+        points [746]:
+            number = 313.09
+            mark = "4"
+        points [747]:
+            number = 313.51
+            mark = "1"
+        points [748]:
+            number = 313.68
+            mark = "3"
+        points [749]:
+            number = 313.94
+            mark = "1"
+        points [750]:
+            number = 314.12
+            mark = "3"
+        points [751]:
+            number = 314.49
+            mark = "4"
+        points [752]:
+            number = 314.97
+            mark = "1"
+        points [753]:
+            number = 315.02
+            mark = "1"
+        points [754]:
+            number = 315.28
+            mark = "1"
+        points [755]:
+            number = 315.42
+            mark = "1"
+        points [756]:
+            number = 315.47
+            mark = "1"
+        points [757]:
+            number = 315.649999
+            mark = "1"
+        points [758]:
+            number = 315.72
+            mark = "1"
+        points [759]:
+            number = 315.849999
+            mark = "1"
+        points [760]:
+            number = 316.219999
+            mark = "1"
+        points [761]:
+            number = 316.349999
+            mark = "1"
+        points [762]:
+            number = 316.629999
+            mark = "4"
+        points [763]:
+            number = 317.59
+            mark = "1"
+        points [764]:
+            number = 317.71
+            mark = "1"
+        points [765]:
+            number = 317.96
+            mark = "3"
+        points [766]:
+            number = 318.089999
+            mark = "4"
+        points [767]:
+            number = 318.319999
+            mark = "4"
+        points [768]:
+            number = 319.13
+            mark = "4"
+        points [769]:
+            number = 319.69
+            mark = "1"
+        points [770]:
+            number = 320.0
+            mark = "4"
+        points [771]:
+            number = 321.03
+            mark = "4"
+        points [772]:
+            number = 322.01
+            mark = "3"
+        points [773]:
+            number = 322.059999
+            mark = "1"
+        points [774]:
+            number = 322.319999
+            mark = "4"
+        points [775]:
+            number = 323.549999
+            mark = "4"
+        points [776]:
+            number = 323.95
+            mark = "1"
+        points [777]:
+            number = 324.319999
+            mark = "1"
+        points [778]:
+            number = 324.42
+            mark = "1"
+        points [779]:
+            number = 324.57
+            mark = "3"
+        points [780]:
+            number = 324.95
+            mark = "1"
+        points [781]:
+            number = 325.12
+            mark = "1"
+        points [782]:
+            number = 325.48
+            mark = "4"
+        points [783]:
+            number = 326.19
+            mark = "1"
+        points [784]:
+            number = 326.33
+            mark = "1"
+        points [785]:
+            number = 326.55
+            mark = "3"
+        points [786]:
+            number = 327.33
+            mark = "4"
+        points [787]:
+            number = 328.13
+            mark = "3"
+        points [788]:
+            number = 328.3
+            mark = "1"
+        points [789]:
+            number = 328.4
+            mark = "1"
+        points [790]:
+            number = 328.47
+            mark = "1"
+        points [791]:
+            number = 328.81
+            mark = "3"
+        points [792]:
+            number = 329.05
+            mark = "1"
+        points [793]:
+            number = 329.3
+            mark = "1"
+        points [794]:
+            number = 329.54
+            mark = "1"
+        points [795]:
+            number = 329.89
+            mark = "1"
+        points [796]:
+            number = 330.16
+            mark = "1"
+        points [797]:
+            number = 330.28
+            mark = "1"
+        points [798]:
+            number = 330.89
+            mark = "4"
+        points [799]:
+            number = 331.86
+            mark = "1"
+        points [800]:
+            number = 331.95
+            mark = "1"
+        points [801]:
+            number = 332.24
+            mark = "3"
+        points [802]:
+            number = 332.42
+            mark = "1"
+        points [803]:
+            number = 332.75
+            mark = "1"
+        points [804]:
+            number = 332.89
+            mark = "3"
+        points [805]:
+            number = 333.11
+            mark = "1"
+        points [806]:
+            number = 333.18
+            mark = "4"
+        points [807]:
+            number = 333.54
+            mark = "3"
+        points [808]:
+            number = 333.78
+            mark = "3"
+        points [809]:
+            number = 333.939999
+            mark = "1"
+        points [810]:
+            number = 334.15
+            mark = "1"
+        points [811]:
+            number = 334.49
+            mark = "3"
+        points [812]:
+            number = 334.83
+            mark = "1"
+        points [813]:
+            number = 334.97
+            mark = "4"
+        points [814]:
+            number = 335.76
+            mark = "1"
+        points [815]:
+            number = 335.879999
+            mark = "1"
+        points [816]:
+            number = 335.94
+            mark = "1"
+        points [817]:
+            number = 336.14
+            mark = "1"
+        points [818]:
+            number = 336.219999
+            mark = "1"
+        points [819]:
+            number = 336.339999
+            mark = "1"
+        points [820]:
+            number = 336.88
+            mark = "4"
+        points [821]:
+            number = 337.11
+            mark = "3"
+        points [822]:
+            number = 337.46
+            mark = "1"
+        points [823]:
+            number = 337.53
+            mark = "1"
+        points [824]:
+            number = 337.84
+            mark = "4"
+        points [825]:
+            number = 338.29
+            mark = "1"
+        points [826]:
+            number = 338.46
+            mark = "3"
+        points [827]:
+            number = 338.789999
+            mark = "1"
+        points [828]:
+            number = 339.07
+            mark = "4"
+        points [829]:
+            number = 339.53
+            mark = "1"
+        points [830]:
+            number = 339.93
+            mark = "1"
+        points [831]:
+            number = 340.039999
+            mark = "1"
+        points [832]:
+            number = 340.179999
+            mark = "1"
+        points [833]:
+            number = 340.92
+            mark = "4"
+        points [834]:
+            number = 341.45
+            mark = "1"
+        points [835]:
+            number = 341.739999
+            mark = "1"
+        points [836]:
+            number = 342.15
+            mark = "4"
+        points [837]:
+            number = 343.05
+            mark = "1"
+        points [838]:
+            number = 343.13
+            mark = "1"
+        points [839]:
+            number = 343.31
+            mark = "3"
+        points [840]:
+            number = 343.68
+            mark = "3"
+        points [841]:
+            number = 343.72
+            mark = "4"
+        points [842]:
+            number = 344.41
+            mark = "1"
+        points [843]:
+            number = 344.69
+            mark = "4"
+        points [844]:
+            number = 345.83
+            mark = "1"
+        points [845]:
+            number = 345.98
+            mark = "3"
+        points [846]:
+            number = 346.23
+            mark = "4"
+        points [847]:
+            number = 346.57
+            mark = "4"
+        points [848]:
+            number = 346.92
+            mark = "1"
+        points [849]:
+            number = 347.05
+            mark = "1"
+        points [850]:
+            number = 347.25
+            mark = "4"
+        points [851]:
+            number = 347.66
+            mark = "1"
+        points [852]:
+            number = 347.92
+            mark = "1"
+        points [853]:
+            number = 348.06
+            mark = "1"
+        points [854]:
+            number = 348.47
+            mark = "4"
+        points [855]:
+            number = 349.4
+            mark = "4"
+        points [856]:
+            number = 349.75
+            mark = "3"
+        points [857]:
+            number = 349.92
+            mark = "1"
+        points [858]:
+            number = 350.42
+            mark = "4"
+        points [859]:
+            number = 351.38
+            mark = "4"
+        points [860]:
+            number = 351.94
+            mark = "1"
+        points [861]:
+            number = 352.54
+            mark = "4"
+        points [862]:
+            number = 353.21
+            mark = "3"
+        points [863]:
+            number = 353.539999
+            mark = "1"
+        points [864]:
+            number = 353.71
+            mark = "3"
+        points [865]:
+            number = 353.94
+            mark = "4"
+        points [866]:
+            number = 354.55
+            mark = "1"
+        points [867]:
+            number = 354.71
+            mark = "1"
+        points [868]:
+            number = 354.88
+            mark = "1"
+        points [869]:
+            number = 355.48
+            mark = "4"
+        points [870]:
+            number = 356.769999
+            mark = "1"
+        points [871]:
+            number = 357.2
+            mark = "4"
+        points [872]:
+            number = 358.549999
+            mark = "4"
+        points [873]:
+            number = 358.919999
+            mark = "4"
+        points [874]:
+            number = 361.43
+            mark = "1"
+        points [875]:
+            number = 361.51
+            mark = "4"
+        points [876]:
+            number = 362.0
+            mark = "3"
+        points [877]:
+            number = 362.2
+            mark = "4"
+        points [878]:
+            number = 362.65
+            mark = "3"
+        points [879]:
+            number = 362.85
+            mark = "3"
+        points [880]:
+            number = 362.97
+            mark = "1"
+        points [881]:
+            number = 363.17
+            mark = "1"
+        points [882]:
+            number = 363.4
+            mark = "3"
+        points [883]:
+            number = 363.76
+            mark = "1"
+        points [884]:
+            number = 363.89
+            mark = "4"
+        points [885]:
+            number = 364.26
+            mark = "1"
+        points [886]:
+            number = 364.41
+            mark = "1"
+        points [887]:
+            number = 364.56
+            mark = "3"
+        points [888]:
+            number = 364.77
+            mark = "1"
+        points [889]:
+            number = 365.02
+            mark = "4"
+        points [890]:
+            number = 365.96
+            mark = "1"
+        points [891]:
+            number = 366.1
+            mark = "1"
+        points [892]:
+            number = 366.31
+            mark = "3"
+        points [893]:
+            number = 366.64
+            mark = "1"
+        points [894]:
+            number = 366.7
+            mark = "4"
+        points [895]:
+            number = 366.9
+            mark = "4"
+        points [896]:
+            number = 368.82
+            mark = "4"
+        points [897]:
+            number = 369.42
+            mark = "4"
+        points [898]:
+            number = 369.94
+            mark = "3"
+        points [899]:
+            number = 370.52
+            mark = "4"
+        points [900]:
+            number = 370.99
+            mark = "3"
+        points [901]:
+            number = 371.44
+            mark = "4"
+        points [902]:
+            number = 372.719999
+            mark = "4"
+        points [903]:
+            number = 372.99
+            mark = "3"
+        points [904]:
+            number = 373.48
+            mark = "3"
+        points [905]:
+            number = 373.849999
+            mark = "4"
+        points [906]:
+            number = 374.25
+            mark = "1"
+        points [907]:
+            number = 374.9
+            mark = "4"
+        points [908]:
+            number = 375.289999
+            mark = "3"
+        points [909]:
+            number = 375.479999
+            mark = "1"
+        points [910]:
+            number = 375.74
+            mark = "3"
+        points [911]:
+            number = 376.02
+            mark = "1"
+        points [912]:
+            number = 376.32
+            mark = "3"
+        points [913]:
+            number = 376.51
+            mark = "3"
+        points [914]:
+            number = 376.839999
+            mark = "1"
+        points [915]:
+            number = 376.97
+            mark = "1"
+        points [916]:
+            number = 377.369999
+            mark = "4"
+        points [917]:
+            number = 378.979999
+            mark = "4"
+        points [918]:
+            number = 380.59
+            mark = "4"
+        points [919]:
+            number = 381.4
+            mark = "3"
+        points [920]:
+            number = 381.56
+            mark = "1"
+        points [921]:
+            number = 381.86
+            mark = "1"
+        points [922]:
+            number = 381.93
+            mark = "4"
+        points [923]:
+            number = 382.37
+            mark = "1"
+        points [924]:
+            number = 383.05
+            mark = "1"
+        points [925]:
+            number = 383.53
+            mark = "4"
+        points [926]:
+            number = 383.83
+            mark = "1"
+        points [927]:
+            number = 384.05
+            mark = "1"
+        points [928]:
+            number = 384.17
+            mark = "1"
+        points [929]:
+            number = 384.23
+            mark = "1"
+        points [930]:
+            number = 384.82
+            mark = "1"
+        points [931]:
+            number = 385.22
+            mark = "4"
+        points [932]:
+            number = 385.68
+            mark = "1"
+        points [933]:
+            number = 385.85
+            mark = "1"
+        points [934]:
+            number = 386.09
+            mark = "3"
+        points [935]:
+            number = 386.309999
+            mark = "4"
+        points [936]:
+            number = 386.61
+            mark = "4"
+        points [937]:
+            number = 386.97
+            mark = "1"
+        points [938]:
+            number = 387.2
+            mark = "1"
+        points [939]:
+            number = 387.34
+            mark = "1"
+        points [940]:
+            number = 387.41
+            mark = "1"
+        points [941]:
+            number = 387.75
+            mark = "3"
+        points [942]:
+            number = 387.94
+            mark = "1"
+        points [943]:
+            number = 388.07
+            mark = "1"
+        points [944]:
+            number = 388.29
+            mark = "1"
+        points [945]:
+            number = 388.52
+            mark = "1"
+        points [946]:
+            number = 388.63
+            mark = "1"
+        points [947]:
+            number = 389.03
+            mark = "4"
+        points [948]:
+            number = 389.33
+            mark = "1"
+        points [949]:
+            number = 389.46
+            mark = "3"
+        points [950]:
+            number = 390.03
+            mark = "4"
+        points [951]:
+            number = 392.059999
+            mark = "4"
+        points [952]:
+            number = 392.519999
+            mark = "3"
+        points [953]:
+            number = 392.94
+            mark = "4"
+        points [954]:
+            number = 394.919999
+            mark = "4"
+        points [955]:
+            number = 395.84
+            mark = "4"
+        points [956]:
+            number = 396.86
+            mark = "1"
+        points [957]:
+            number = 397.19
+            mark = "4"
+        points [958]:
+            number = 397.83
+            mark = "4"
+        points [959]:
+            number = 398.07
+            mark = "4"
+        points [960]:
+            number = 399.62
+            mark = "1"
+        points [961]:
+            number = 399.81
+            mark = "1"
+        points [962]:
+            number = 400.0
+            mark = "1"
+        points [963]:
+            number = 400.08
+            mark = "3"
+        points [964]:
+            number = 400.33
+            mark = "3"
+        points [965]:
+            number = 400.52
+            mark = "1"
+        points [966]:
+            number = 400.76
+            mark = "4"
+        points [967]:
+            number = 401.21
+            mark = "4"
+        points [968]:
+            number = 401.86
+            mark = "4"
+        points [969]:
+            number = 403.0
+            mark = "1"
+        points [970]:
+            number = 403.13
+            mark = "1"
+        points [971]:
+            number = 403.42
+            mark = "1"
+        points [972]:
+            number = 403.62
+            mark = "3"
+        points [973]:
+            number = 403.85
+            mark = "1"
+        points [974]:
+            number = 404.17
+            mark = "4"
+        points [975]:
+            number = 405.64
+            mark = "1"
+        points [976]:
+            number = 405.949999
+            mark = "1"
+        points [977]:
+            number = 406.08
+            mark = "1"
+        points [978]:
+            number = 406.14
+            mark = "1"
+        points [979]:
+            number = 406.599999
+            mark = "4"
+        points [980]:
+            number = 407.36
+            mark = "4"
+        points [981]:
+            number = 407.61
+            mark = "1"
+        points [982]:
+            number = 407.77
+            mark = "1"
+        points [983]:
+            number = 408.0
+            mark = "1"
+        points [984]:
+            number = 408.38
+            mark = "3"
+        points [985]:
+            number = 408.41
+            mark = "4"

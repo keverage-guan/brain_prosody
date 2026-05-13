@@ -1,0 +1,128 @@
+=== prosodic_contrast analysis starting ===
+    N_SUBJECTS=45  SRM_K=0  POOLED=false
+Loading data for 45 subjects...
+  Voxel space: 12906 voxels
+Loading prosodic contrast labels...
+Contrasts: ['LH-_vs_L-H%', 'LL-_vs_L-L%', 'HL-_vs_H-L%']
+
+--- Contrast: LH-_vs_L-H% ---
+  Train — accent: 16  boundary: 64
+  Test  — accent: 2  boundary: 20
+Tone decoding:   0%|          | 0/1 [00:00<?, ?it/s]/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1780: FutureWarning: The default value for l1_ratios will change from None to (0.0,) in version 1.10. From version 1.10 onwards, only array-like with values in [0, 1] will be allowed, None will be forbidden. To avoid this warning, explicitly set a value, e.g. l1_ratios=(0,).
+  warnings.warn(
+/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1823: FutureWarning: The fitted attributes of LogisticRegressionCV will be simplified in scikit-learn 1.10 to remove redundancy. Set`use_legacy_attributes=False` to enable the new behavior now, or set it to `True` to silence this warning during the transition period while keeping the deprecated behavior for the time being. The default value of use_legacy_attributes will change from True to False in scikit-learn 1.10. See the docstring of LogisticRegressionCV for more details.
+  warnings.warn(
+
+  Permutations (LH-_vs_L-H%):   0%|          | 0/1000 [00:00<?, ?it/s][A
+  Permutations (LH-_vs_L-H%):   6%|▌         | 56/1000 [00:00<00:01, 556.03it/s][A
+  Permutations (LH-_vs_L-H%):  11%|█▏        | 113/1000 [00:00<00:01, 562.66it/s][A
+  Permutations (LH-_vs_L-H%):  17%|█▋        | 170/1000 [00:00<00:01, 564.09it/s][A
+  Permutations (LH-_vs_L-H%):  23%|██▎       | 227/1000 [00:00<00:01, 562.34it/s][A
+  Permutations (LH-_vs_L-H%):  28%|██▊       | 285/1000 [00:00<00:01, 565.60it/s][A
+  Permutations (LH-_vs_L-H%):  34%|███▍      | 342/1000 [00:00<00:01, 565.93it/s][A
+  Permutations (LH-_vs_L-H%):  40%|███▉      | 399/1000 [00:00<00:01, 566.39it/s][A
+  Permutations (LH-_vs_L-H%):  46%|████▌     | 457/1000 [00:00<00:00, 568.05it/s][A
+  Permutations (LH-_vs_L-H%):  51%|█████▏    | 514/1000 [00:00<00:00, 566.05it/s][A
+  Permutations (LH-_vs_L-H%):  57%|█████▋    | 571/1000 [00:01<00:00, 559.80it/s][A
+  Permutations (LH-_vs_L-H%):  63%|██████▎   | 627/1000 [00:01<00:00, 556.85it/s][A
+  Permutations (LH-_vs_L-H%):  68%|██████▊   | 683/1000 [00:01<00:00, 555.01it/s][A
+  Permutations (LH-_vs_L-H%):  74%|███████▍  | 739/1000 [00:01<00:00, 551.40it/s][A
+  Permutations (LH-_vs_L-H%):  80%|███████▉  | 795/1000 [00:01<00:00, 551.88it/s][A
+  Permutations (LH-_vs_L-H%):  85%|████████▌ | 851/1000 [00:01<00:00, 552.08it/s][A
+  Permutations (LH-_vs_L-H%):  91%|█████████ | 907/1000 [00:01<00:00, 553.68it/s][A
+  Permutations (LH-_vs_L-H%):  96%|█████████▋| 963/1000 [00:01<00:00, 550.14it/s][A
+                                                                                 [ATone decoding: 100%|██████████| 1/1 [00:04<00:00,  4.89s/it]Tone decoding: 100%|██████████| 1/1 [00:04<00:00,  4.89s/it]
+
+--- Contrast: LL-_vs_L-L% ---
+  Train — accent: 160  boundary: 369
+  Test  — accent: 44  boundary: 89
+Tone decoding:   0%|          | 0/1 [00:00<?, ?it/s]/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1780: FutureWarning: The default value for l1_ratios will change from None to (0.0,) in version 1.10. From version 1.10 onwards, only array-like with values in [0, 1] will be allowed, None will be forbidden. To avoid this warning, explicitly set a value, e.g. l1_ratios=(0,).
+  warnings.warn(
+/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1823: FutureWarning: The fitted attributes of LogisticRegressionCV will be simplified in scikit-learn 1.10 to remove redundancy. Set`use_legacy_attributes=False` to enable the new behavior now, or set it to `True` to silence this warning during the transition period while keeping the deprecated behavior for the time being. The default value of use_legacy_attributes will change from True to False in scikit-learn 1.10. See the docstring of LogisticRegressionCV for more details.
+  warnings.warn(
+
+  Permutations (LL-_vs_L-L%):   0%|          | 0/1000 [00:00<?, ?it/s][A
+  Permutations (LL-_vs_L-L%):   2%|▏         | 21/1000 [00:00<00:04, 202.91it/s][A
+  Permutations (LL-_vs_L-L%):   4%|▍         | 42/1000 [00:00<00:04, 199.13it/s][A
+  Permutations (LL-_vs_L-L%):   6%|▋         | 63/1000 [00:00<00:04, 203.74it/s][A
+  Permutations (LL-_vs_L-L%):   8%|▊         | 85/1000 [00:00<00:04, 207.01it/s][A
+  Permutations (LL-_vs_L-L%):  11%|█         | 107/1000 [00:00<00:04, 209.37it/s][A
+  Permutations (LL-_vs_L-L%):  13%|█▎        | 129/1000 [00:00<00:04, 210.98it/s][A
+  Permutations (LL-_vs_L-L%):  15%|█▌        | 152/1000 [00:00<00:03, 215.05it/s][A
+  Permutations (LL-_vs_L-L%):  17%|█▋        | 174/1000 [00:00<00:03, 212.91it/s][A
+  Permutations (LL-_vs_L-L%):  20%|█▉        | 196/1000 [00:00<00:03, 210.47it/s][A
+  Permutations (LL-_vs_L-L%):  22%|██▏       | 218/1000 [00:01<00:03, 209.34it/s][A
+  Permutations (LL-_vs_L-L%):  24%|██▍       | 239/1000 [00:01<00:03, 209.29it/s][A
+  Permutations (LL-_vs_L-L%):  26%|██▌       | 260/1000 [00:01<00:03, 209.38it/s][A
+  Permutations (LL-_vs_L-L%):  28%|██▊       | 282/1000 [00:01<00:03, 211.82it/s][A
+  Permutations (LL-_vs_L-L%):  30%|███       | 304/1000 [00:01<00:03, 211.33it/s][A
+  Permutations (LL-_vs_L-L%):  33%|███▎      | 326/1000 [00:01<00:03, 211.01it/s][A
+  Permutations (LL-_vs_L-L%):  35%|███▍      | 348/1000 [00:01<00:03, 209.72it/s][A
+  Permutations (LL-_vs_L-L%):  37%|███▋      | 370/1000 [00:01<00:02, 211.37it/s][A
+  Permutations (LL-_vs_L-L%):  39%|███▉      | 392/1000 [00:01<00:02, 212.93it/s][A
+  Permutations (LL-_vs_L-L%):  41%|████▏     | 414/1000 [00:01<00:02, 214.22it/s][A
+  Permutations (LL-_vs_L-L%):  44%|████▎     | 436/1000 [00:02<00:02, 213.46it/s][A
+  Permutations (LL-_vs_L-L%):  46%|████▌     | 458/1000 [00:02<00:02, 213.95it/s][A
+  Permutations (LL-_vs_L-L%):  48%|████▊     | 480/1000 [00:02<00:02, 213.40it/s][A
+  Permutations (LL-_vs_L-L%):  50%|█████     | 502/1000 [00:02<00:02, 213.23it/s][A
+  Permutations (LL-_vs_L-L%):  52%|█████▏    | 524/1000 [00:02<00:02, 212.53it/s][A
+  Permutations (LL-_vs_L-L%):  55%|█████▍    | 546/1000 [00:02<00:02, 211.31it/s][A
+  Permutations (LL-_vs_L-L%):  57%|█████▋    | 568/1000 [00:02<00:02, 213.18it/s][A
+  Permutations (LL-_vs_L-L%):  59%|█████▉    | 590/1000 [00:02<00:01, 213.10it/s][A
+  Permutations (LL-_vs_L-L%):  61%|██████    | 612/1000 [00:02<00:01, 212.28it/s][A
+  Permutations (LL-_vs_L-L%):  63%|██████▎   | 634/1000 [00:02<00:01, 212.68it/s][A
+  Permutations (LL-_vs_L-L%):  66%|██████▌   | 656/1000 [00:03<00:01, 208.48it/s][A
+  Permutations (LL-_vs_L-L%):  68%|██████▊   | 677/1000 [00:03<00:01, 198.70it/s][A
+  Permutations (LL-_vs_L-L%):  70%|██████▉   | 697/1000 [00:03<00:01, 193.75it/s][A
+  Permutations (LL-_vs_L-L%):  72%|███████▏  | 717/1000 [00:03<00:01, 188.56it/s][A
+  Permutations (LL-_vs_L-L%):  74%|███████▎  | 736/1000 [00:03<00:01, 184.83it/s][A
+  Permutations (LL-_vs_L-L%):  76%|███████▌  | 755/1000 [00:03<00:01, 181.87it/s][A
+  Permutations (LL-_vs_L-L%):  77%|███████▋  | 774/1000 [00:03<00:01, 181.48it/s][A
+  Permutations (LL-_vs_L-L%):  79%|███████▉  | 793/1000 [00:03<00:01, 183.31it/s][A
+  Permutations (LL-_vs_L-L%):  81%|████████  | 812/1000 [00:03<00:01, 184.86it/s][A
+  Permutations (LL-_vs_L-L%):  83%|████████▎ | 833/1000 [00:04<00:00, 191.99it/s][A
+  Permutations (LL-_vs_L-L%):  86%|████████▌ | 856/1000 [00:04<00:00, 203.06it/s][A
+  Permutations (LL-_vs_L-L%):  88%|████████▊ | 879/1000 [00:04<00:00, 210.97it/s][A
+  Permutations (LL-_vs_L-L%):  90%|█████████ | 903/1000 [00:04<00:00, 216.68it/s][A
+  Permutations (LL-_vs_L-L%):  93%|█████████▎| 926/1000 [00:04<00:00, 219.91it/s][A
+  Permutations (LL-_vs_L-L%):  95%|█████████▌| 950/1000 [00:04<00:00, 223.34it/s][A
+  Permutations (LL-_vs_L-L%):  97%|█████████▋| 973/1000 [00:04<00:00, 224.84it/s][A
+  Permutations (LL-_vs_L-L%): 100%|█████████▉| 996/1000 [00:04<00:00, 225.45it/s][A
+                                                                                 [ATone decoding: 100%|██████████| 1/1 [00:13<00:00, 13.92s/it]Tone decoding: 100%|██████████| 1/1 [00:13<00:00, 13.92s/it]
+
+--- Contrast: HL-_vs_H-L% ---
+  Train — accent: 22  boundary: 126
+  Test  — accent: 3  boundary: 14
+Tone decoding:   0%|          | 0/1 [00:00<?, ?it/s]/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1780: FutureWarning: The default value for l1_ratios will change from None to (0.0,) in version 1.10. From version 1.10 onwards, only array-like with values in [0, 1] will be allowed, None will be forbidden. To avoid this warning, explicitly set a value, e.g. l1_ratios=(0,).
+  warnings.warn(
+/home/kg8941/.conda/envs/neu480/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1823: FutureWarning: The fitted attributes of LogisticRegressionCV will be simplified in scikit-learn 1.10 to remove redundancy. Set`use_legacy_attributes=False` to enable the new behavior now, or set it to `True` to silence this warning during the transition period while keeping the deprecated behavior for the time being. The default value of use_legacy_attributes will change from True to False in scikit-learn 1.10. See the docstring of LogisticRegressionCV for more details.
+  warnings.warn(
+
+  Permutations (HL-_vs_H-L%):   0%|          | 0/1000 [00:00<?, ?it/s][A
+  Permutations (HL-_vs_H-L%):   5%|▌         | 54/1000 [00:00<00:01, 538.59it/s][A
+  Permutations (HL-_vs_H-L%):  11%|█▏        | 113/1000 [00:00<00:01, 567.31it/s][A
+  Permutations (HL-_vs_H-L%):  17%|█▋        | 173/1000 [00:00<00:01, 579.14it/s][A
+  Permutations (HL-_vs_H-L%):  23%|██▎       | 232/1000 [00:00<00:01, 580.99it/s][A
+  Permutations (HL-_vs_H-L%):  29%|██▉       | 291/1000 [00:00<00:01, 578.97it/s][A
+  Permutations (HL-_vs_H-L%):  35%|███▌      | 350/1000 [00:00<00:01, 581.01it/s][A
+  Permutations (HL-_vs_H-L%):  41%|████      | 409/1000 [00:00<00:01, 583.03it/s][A
+  Permutations (HL-_vs_H-L%):  47%|████▋     | 469/1000 [00:00<00:00, 585.38it/s][A
+  Permutations (HL-_vs_H-L%):  53%|█████▎    | 528/1000 [00:00<00:00, 581.68it/s][A
+  Permutations (HL-_vs_H-L%):  59%|█████▊    | 587/1000 [00:01<00:00, 578.81it/s][A
+  Permutations (HL-_vs_H-L%):  64%|██████▍   | 645/1000 [00:01<00:00, 577.66it/s][A
+  Permutations (HL-_vs_H-L%):  70%|███████   | 703/1000 [00:01<00:00, 577.46it/s][A
+  Permutations (HL-_vs_H-L%):  76%|███████▌  | 761/1000 [00:01<00:00, 572.77it/s][A
+  Permutations (HL-_vs_H-L%):  82%|████████▏ | 819/1000 [00:01<00:00, 566.26it/s][A
+  Permutations (HL-_vs_H-L%):  88%|████████▊ | 876/1000 [00:01<00:00, 559.87it/s][A
+  Permutations (HL-_vs_H-L%):  93%|█████████▎| 933/1000 [00:01<00:00, 554.33it/s][A
+  Permutations (HL-_vs_H-L%):  99%|█████████▉| 989/1000 [00:01<00:00, 546.61it/s][A
+                                                                                 [ATone decoding: 100%|██████████| 1/1 [00:09<00:00,  9.18s/it]Tone decoding: 100%|██████████| 1/1 [00:09<00:00,  9.18s/it]
+
+Contrast                      AUROC   Base   Prec    Rec    p_raw    p_fdr  sig
+------------------------------------------------------------------------------
+LH-_vs_L-H%                   0.950  0.522  0.995    nan   0.0000   0.0000    *
+LL-_vs_L-L%                   0.518  0.503  0.693    nan   0.4170   0.4170     
+HL-_vs_H-L%                   0.405  0.549  0.837    nan   0.6690   0.6690     
+
+Prosodic contrast decoding complete. Results saved in ./results/prosodic_contrast
+=== prosodic_contrast analysis complete ===

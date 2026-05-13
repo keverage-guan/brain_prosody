@@ -1,0 +1,94 @@
+=== [bronx] acoustics ===
+Audio duration  : 561.00 s
+TR              : 1.500 s
+Number of TRs   : 374
+
+Pitch  floor=75.0 Hz  ceiling=500.0 Hz  time_step=0.01 s
+RMS    frame=0.025 s  hop=0.01 s
+
+ tr  t_start  t_end  f0_mean_hz  f0_var_hz2  f0_max_hz  f0_max_time_s  f0_min_hz  f0_min_time_s  f0_slope  f0_slope_start_to_max  f0_slope_max_to_end  f0_slope_start_to_min  f0_slope_min_to_end  voiced_fraction  amp_mean_rms  amp_var_rms  amp_max_rms  amp_max_time_s  amp_min_rms  amp_min_time_s     amp_slope  amp_slope_start_to_max  amp_slope_max_to_end  amp_slope_start_to_min  amp_slope_min_to_end
+  0      0.0    1.5         NaN         NaN        NaN            NaN        NaN            NaN       NaN                    NaN                  NaN                    NaN                  NaN              0.0      0.000061 2.315910e-11     0.000072            1.31     0.000039             1.5  6.064084e-09            1.111037e-06         -8.991840e-05            6.064084e-07                   NaN
+  1      1.5    3.0         NaN         NaN        NaN            NaN        NaN            NaN       NaN                    NaN                  NaN                    NaN                  NaN              0.0      0.000062 2.005387e-11     0.000072            0.46     0.000041             0.0 -1.406562e-09            2.175434e-06         -2.047913e-06                     NaN         -1.406562e-07
+  2      3.0    4.5         NaN         NaN        NaN            NaN        NaN            NaN       NaN                    NaN                  NaN                    NaN                  NaN              0.0      0.000062 1.658231e-11     0.000076            1.34     0.000046             1.5  1.361317e-08            1.617819e-06         -7.160807e-05            1.361317e-06                   NaN
+  3      4.5    6.0         NaN         NaN        NaN            NaN        NaN            NaN       NaN                    NaN                  NaN                    NaN                  NaN              0.0      0.000062 2.063007e-11     0.000074            0.88     0.000042             0.0  1.993356e-08            6.695920e-06         -4.046649e-06                     NaN          1.993356e-06
+  4      6.0    7.5         NaN         NaN        NaN            NaN        NaN            NaN       NaN                    NaN                  NaN                    NaN                  NaN              0.0      0.000063 2.235429e-11     0.000071            0.30     0.000045             1.5 -9.926437e-09            1.391115e-05         -3.506792e-06           -9.926437e-07                   NaN
+  5      7.5    9.0         NaN         NaN        NaN            NaN        NaN            NaN       NaN                    NaN                  NaN                    NaN                  NaN              0.0      0.000062 1.870827e-11     0.000070            0.99     0.000044             1.5  9.319680e-09            3.533194e-06         -2.042441e-06            9.319680e-07                   NaN
+  6      9.0   10.5         NaN         NaN        NaN            NaN        NaN            NaN       NaN                    NaN                  NaN                    NaN                  NaN              0.0      0.000063 2.670989e-11     0.000081            0.46     0.000043             1.5 -1.247027e-08            1.239987e-05         -2.262181e-06           -1.247027e-06                   NaN
+  7     10.5   12.0         NaN         NaN        NaN            NaN        NaN            NaN       NaN                    NaN                  NaN                    NaN                  NaN              0.0      0.000061 2.046393e-11     0.000070            0.25     0.000042             0.0 -1.519600e-08            4.503478e-05         -9.782115e-07                     NaN         -1.519600e-06
+  8     12.0   13.5         NaN         NaN        NaN            NaN        NaN            NaN       NaN                    NaN                  NaN                    NaN                  NaN              0.0      0.000062 1.698008e-11     0.000072            0.23     0.000045             1.5 -4.213261e-09            4.782058e-05         -2.223432e-06           -4.213261e-07                   NaN
+  9     13.5   15.0         NaN         NaN        NaN            NaN        NaN            NaN       NaN                    NaN                  NaN                    NaN                  NaN              0.0      0.000062 1.984710e-11     0.000071            0.73     0.000039             1.5 -4.275562e-09            5.716403e-07         -9.549821e-06           -4.275562e-07                   NaN
+
+Saved → outputs/bronx/bronx_acoustics.json
+=== [bronx] intonation ===
+==> [1/3] Generating TextGrid for: bronx
+Saved TextGrid to: inputs/bronx.TextGrid
+Duration: 561.000s
+Words — aligned: 1356, failed/recovered: 23
+Phones — total: 4209
+==> [2/3] Copying audio to inputs//bronx.wav
+==> [3/3] Running runpytobi.sh
+Entering directory
+····························································
+····························································
+Processing file  black.wav
+Computing prosodic parameters under Praat
+Exporting TextGrid with words and phones alignment
+····························································
+Prosodic parameters have been successfully computed!
+····························································
+····························································
+../inputs/black_mod4.TextGrid
+Tones and breaks have been annotated
+....................................
+PyToBI has been completed
+#########################
+····························································
+····························································
+Processing file  bronx.wav
+Computing prosodic parameters under Praat
+Exporting TextGrid with words and phones alignment
+····························································
+Prosodic parameters have been successfully computed!
+····························································
+····························································
+../inputs/bronx_mod4.TextGrid
+Tones and breaks have been annotated
+....................................
+PyToBI has been completed
+#########################
+····························································
+····························································
+Processing file  forgot.wav
+Computing prosodic parameters under Praat
+Exporting TextGrid with words and phones alignment
+····························································
+Prosodic parameters have been successfully computed!
+····························································
+····························································
+../inputs/forgot_mod4.TextGrid
+Tones and breaks have been annotated
+....................................
+PyToBI has been completed
+#########################
+····························································
+····························································
+Processing file  piemanpni.wav
+Computing prosodic parameters under Praat
+Exporting TextGrid with words and phones alignment
+····························································
+Prosodic parameters have been successfully computed!
+····························································
+····························································
+../inputs/piemanpni_mod4.TextGrid
+Tones and breaks have been annotated
+....................................
+PyToBI has been completed
+#########################
+==> Done.
+=== [bronx] word stress ===
+Interpolating timestamps for 23 word(s) missing start/end…
+Annotating CMU lexical stress…
+  1337 words annotated, 19 with unknown stress.
+
+Saved to: outputs/bronx/bronx_word_stress.json
+=== [bronx] done ===

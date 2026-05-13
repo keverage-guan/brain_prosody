@@ -1,0 +1,207 @@
+=== [black] sentence stress ===
+Using device: cpu
+Loading align.json…
+Loading transcript…
+Segmenting sentences…
+  97 sentences matched.
+Loading audio…
+Loading WhiStress model…
+loading model from: /scratch/network/kg8941/brain_prosody/featurize/WhiStress/whistress/weights
+  Sentence    0/96  [0.2–11.4s]  So I was a junior in college when I got my first paying in m
+    → pairs type=list, count=19
+  Sentence    1/96  [11.8–15.0s]  This is not an internship, I'm getting a check.
+    → pairs type=list, count=9
+  Sentence    2/96  [16.5–30.8s]  It was a country and western radio station and my job, thoug
+    → pairs type=list, count=30
+  Sentence    3/96  [31.4–51.0s]  It actually came on an album pre-recorded, so I had to take 
+    → pairs type=list, count=44
+  Sentence    4/96  [52.2–53.8s]  My moment is coming now.
+    → pairs type=list, count=5
+  Sentence    5/96  [54.9–56.7s]  Yes all the training it's coming now.
+    → pairs type=list, count=7
+  Sentence    6/96  [56.9–64.6s]  When side one would end I had to lift the needle and here's 
+    → pairs type=list, count=15
+  Sentence    7/96  [65.9–69.5s]  I get to read the weather live for Jefferson City Missouri.
+    → pairs type=list, count=11
+  Sentence    8/96  [75.1–92.1s]  Then I played commercials and while the commercials were pla
+    → pairs type=list, count=45
+  Sentence    9/96  [92.9–110.6s]  You know when you're getting a degree in communications or b
+    → pairs type=list, count=37
+  Sentence   10/96  [111.7–115.6s]  My career would eventually bring me here to St.
+    → pairs type=list, count=9
+  Sentence   11/96  [115.6–116.2s]  Louis.
+    → pairs type=list, count=1
+  Sentence   12/96  [118.1–121.6s]  It's the largest market I had ever been in.
+    → pairs type=list, count=9
+  Sentence   13/96  [122.2–131.0s]  I was excited and I was nervous and so I am trying to get to
+    → pairs type=list, count=18
+  Sentence   14/96  [131.7–142.7s]  And so I'm going to every fundraiser and every event I can t
+    → pairs type=list, count=32
+  Sentence   15/96  [142.7–147.5s]  Louis Missouri, a young man approached me outside on the sid
+    → pairs type=list, count=11
+  Sentence   16/96  [147.9–172.5s]  He was black, and he said to me, "I knew you were black!" No
+    → pairs type=list, count=33
+  Sentence   17/96  [173.0–192.3s]  I'd heard, "Oh, you sound white." "You sound like a white gi
+    → pairs type=list, count=41
+  Sentence   18/96  [192.3–196.7s]  Louis when I first started here.
+    → pairs type=list, count=6
+  Sentence   19/96  [197.8–208.7s]  People told him, "Oh no, no she's white man, she's white, sh
+    → pairs type=list, count=27
+  Sentence   20/96  [209.7–212.1s]  Well as it turns out, he was right.
+    → pairs type=list, count=8
+  Sentence   21/96  [215.0–216.7s]  I… I am black.
+    → pairs type=list, count=4
+  Sentence   22/96  [218.1–222.4s]  But this whole debate sort of messed with my head a little b
+    → pairs type=list, count=13
+  Sentence   23/96  [222.8–233.5s]  I thought here, I am major market, fantastic job of my dream
+    → pairs type=list, count=25
+  Sentence   24/96  [234.7–238.0s]  So I hatch the secret plan.
+    → pairs type=list, count=6
+  Sentence   25/96  [239.0–242.1s]  This mission- I didn't tell anybody about it.
+    → pairs type=list, count=8
+  Sentence   26/96  [242.5–251.6s]  I am going to start dropping hints on the air so people so p
+    → pairs type=list, count=19
+  Sentence   27/96  [252.7–259.1s]  And so my first hint is me discussing an article I'd read in
+    → pairs type=list, count=15
+  Sentence   28/96  [261.6–262.0s]  Anybody?
+    → pairs type=list, count=1
+  Sentence   29/96  [262.1–262.6s]  Essence?
+    → pairs type=list, count=1
+  Sentence   30/96  [262.6–263.5s]  Yes, you get it?
+    → pairs type=list, count=4
+  Sentence   31/96  [264.3–269.2s]  Essence Magazine, of course, targets African-American women 
+    → pairs type=list, count=15
+  Sentence   32/96  [269.3–270.1s]  They know.
+    → pairs type=list, count=2
+  Sentence   33/96  [270.6–271.8s]  They got to know now.
+    → pairs type=list, count=5
+  Sentence   34/96  [272.0–273.6s]  Debate put to a rest.
+    → pairs type=list, count=5
+  Sentence   35/96  [275.0–281.2s]  So I am now all about town and people are beginning to recog
+    → pairs type=list, count=18
+  Sentence   36/96  [281.9–285.7s]  I'm at the grocery store, I'm chasing my kids at the St.
+    → pairs type=list, count=12
+  Sentence   37/96  [285.7–289.9s]  Louis zoo, yelling at them, people are recognizing my voice.
+    → pairs type=list, count=10
+  Sentence   38/96  [291.2–293.3s]  I'm gonna drop another hint on the air.
+    → pairs type=list, count=8
+  Sentence   39/96  [294.0–295.2s]  I'm enjoying the secret mission.
+    → pairs type=list, count=5
+  Sentence   40/96  [296.4–302.7s]  And so, I described trying to make my mother's collard green
+    → pairs type=list, count=11
+  Sentence   41/96  [306.2–306.8s]  Boom.
+    → pairs type=list, count=1
+  Sentence   42/96  [309.1–309.9s]  They got to know.
+    → pairs type=list, count=4
+  Sentence   43/96  [311.1–314.8s]  They got to know now that I'm a black woman.
+    → pairs type=list, count=10
+  Sentence   44/96  [316.5–339.1s]  One day at one of these many events, an education panel disc
+    → pairs type=list, count=51
+  Sentence   45/96  [340.2–354.4s]  I could feel it in my stomach, rising to my heart, to my thr
+    → pairs type=list, count=34
+  Sentence   46/96  [356.1–361.5s]  We all know what he meant, but I wanted him to say it out of
+    → pairs type=list, count=18
+  Sentence   47/96  [361.5–364.4s]  I wanted him to say it, and he said it.
+    → pairs type=list, count=10
+  Sentence   48/96  [366.1–371.4s]  "You know, black people." So now, it's really gurgling.
+    → pairs type=list, count=9
+  Sentence   49/96  [371.7–374.8s]  It is threatening to come spewing out of my mouth.
+    → pairs type=list, count=10
+  Sentence   50/96  [375.1–383.1s]  I am embarrassed because people are standing around and they
+    → pairs type=list, count=15
+  Sentence   51/96  [384.0–385.8s]  How dare he diminish me.
+    → pairs type=list, count=5
+  Sentence   52/96  [387.3–399.7s]  And I'm indignant even, and before I could say another word 
+    → pairs type=list, count=22
+  Sentence   53/96  [404.0–463.1s]  Well I said, "Nope." "My father speaks this way, my mother s
+    → pairs type=list, count=109
+  Sentence   54/96  [463.5–467.2s]  Cornbread dressing, and I thought boom mic moment they got t
+    → pairs type=list, count=14
+  Sentence   55/96  [467.5–468.3s]  I can go home now.
+    → pairs type=list, count=5
+  Sentence   56/96  [469.5–470.4s]  They know I'm black.
+    → pairs type=list, count=4
+  Sentence   57/96  [470.5–471.5s]  They know I'm black now.
+    → pairs type=list, count=5
+  Sentence   58/96  [473.2–484.0s]  And so on the air one day I was just remembering this conver
+    → pairs type=list, count=19
+  Sentence   59/96  [484.5–487.6s]  These two petite older black women.
+    → pairs type=list, count=6
+  Sentence   60/96  [487.8–490.2s]  Gray hair quaffed.
+    → pairs type=list, count=3
+  Sentence   61/96  [492.4–494.8s]  One had a single strand of pearls.
+    → pairs type=list, count=7
+  Sentence   62/96  [495.6–517.0s]  They both had a touch of makeup, and one of them took me by 
+    → pairs type=list, count=49
+  Sentence   63/96  [518.1–519.4s]  And I knew what they meant.
+    → pairs type=list, count=6
+  Sentence   64/96  [520.0–530.6s]  They're looking at me: this young, talented, black woman mak
+    → pairs type=list, count=19
+  Sentence   65/96  [530.6–531.3s]  Louis.
+    → pairs type=list, count=1
+  Sentence   66/96  [531.9–533.6s]  But I'm looking at them.
+    → pairs type=list, count=5
+  Sentence   67/96  [535.6–542.7s]  They have seen and experienced more than I will ever see or 
+    → pairs type=list, count=19
+  Sentence   68/96  [543.3–548.5s]  I'm looking at history in its face and I can feel it.
+    → pairs type=list, count=12
+  Sentence   69/96  [550.3–553.1s]  One day, we're in this debate on the air.
+    → pairs type=list, count=9
+  Sentence   70/96  [554.4–556.9s]  We were talking about a—it was a controversy.
+    → pairs type=list, count=8
+  Sentence   71/96  [558.1–571.3s]  An organization, one of many, decided to walk out onto the h
+    → pairs type=list, count=26
+  Sentence   72/96  [572.3–576.8s]  They were protesting the lack of minority jobs in constructi
+    → pairs type=list, count=10
+  Sentence   73/96  [576.6–593.9s]  And so one of the organizations that was involved was one I 
+    → pairs type=list, count=45
+  Sentence   74/96  [595.6–607.2s]  And I'm thinking this is a movement moment this is a moment 
+    → pairs type=list, count=20
+  Sentence   75/96  [607.2–609.6s]  I think I'm gonna do all three.
+    → pairs type=list, count=7
+  Sentence   76/96  [612.7–617.3s]  But I am also thinking and I am also worried.
+    → pairs type=list, count=10
+  Sentence   77/96  [618.1–620.0s]  I'm still kind of new here.
+    → pairs type=list, count=6
+  Sentence   78/96  [621.7–637.8s]  I'm still young, I'm I'm a woman, I'm black, and I'm pregnan
+    → pairs type=list, count=38
+  Sentence   79/96  [637.8–654.8s]  I'm thinking all of this And I dive right in and I said to h
+    → pairs type=list, count=38
+  Sentence   80/96  [657.0–664.8s]  And so we took some calls, and we ended that conversation, t
+    → pairs type=list, count=19
+  Sentence   81/96  [666.5–675.5s]  Now, just a few weeks ago, a gentleman came to our house for
+    → pairs type=list, count=23
+  Sentence   82/96  [676.6–678.0s]  It's right in there in the driveway.
+    → pairs type=list, count=7
+  Sentence   83/96  [678.2–715.6s]  I met him outside and he said to me, "You know, I have a fri
+    → pairs type=list, count=63
+  Sentence   84/96  [717.2–718.2s]  He's looking at me.
+    → pairs type=list, count=4
+  Sentence   85/96  [719.4–721.1s]  He's sizing me up.
+    → pairs type=list, count=4
+  Sentence   86/96  [721.8–735.5s]  He sized me up in my driveway, and I thought, "Did he think 
+    → pairs type=list, count=26
+  Sentence   87/96  [738.2–747.1s]  And I thought, the debate, apparently, the debate is still t
+    → pairs type=list, count=16
+  Sentence   88/96  [748.1–752.8s]  I am not at all sure I can ever really do anything about it.
+    → pairs type=list, count=14
+  Sentence   89/96  [754.3–756.3s]  There's a lot more at stake.
+    → pairs type=list, count=6
+  Sentence   90/96  [756.8–759.9s]  There's a lot more to juggle in my life.
+    → pairs type=list, count=9
+  Sentence   91/96  [761.3–763.9s]  There's a lot more weight in my life.
+    → pairs type=list, count=8
+  Sentence   92/96  [764.6–767.3s]  I just try to not let it weigh me down.
+    → pairs type=list, count=10
+  Sentence   93/96  [770.1–774.7s]  But this I know: I deserve to be here.
+    → pairs type=list, count=9
+  Sentence   94/96  [776.2–778.8s]  I deserve this job.
+    → pairs type=list, count=4
+  Sentence   95/96  [782.0–791.5s]  And I don't have this job because I sound white, I have this
+    → pairs type=list, count=22
+  Sentence   96/96  [792.4–799.8s]  Thank you.
+    → pairs type=list, count=2
+
+Saved 1539 tokens → outputs/black/black_sentence_stress.json
+Stressed (265):   paying field internship, top country hits week came needle coming training coming lift read live while commercials flip back down
+Unstressed (1274): So I was a junior in college when I got my first in my on the radio. This is not

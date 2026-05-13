@@ -1,0 +1,6869 @@
+[
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 8.71,
+    "end": 8.840000000000002
+  },
+  {
+    "word": "began",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 8.990000000000002,
+    "end": 9.070000000000002
+  },
+  {
+    "word": "my",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 9.070000000000002,
+    "end": 9.240000000000002
+  },
+  {
+    "word": "illustrious",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 9.63,
+    "end": 10.08
+  },
+  {
+    "word": "career",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 10.08,
+    "end": 10.620000000000001
+  },
+  {
+    "word": "as",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 10.62,
+    "end": 10.76
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 10.82,
+    "end": 10.94
+  },
+  {
+    "word": "hard-boiled",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 10.969999,
+    "end": 11.339998999999999
+  },
+  {
+    "word": "reporter",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 11.34,
+    "end": 11.65
+  },
+  {
+    "word": "in",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 11.65,
+    "end": 12.33
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 12.42,
+    "end": 12.51
+  },
+  {
+    "word": "Bronx",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 12.509999,
+    "end": 12.609999
+  },
+  {
+    "word": "where",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 12.61,
+    "end": 13.149999999999999
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 13.36,
+    "end": 13.59
+  },
+  {
+    "word": "toiled",
+    "sentence_stress": true,
+    "sentence_idx": 0,
+    "start": 13.59,
+    "end": 13.92
+  },
+  {
+    "word": "for",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 14.219999,
+    "end": 14.579998999999999
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 14.599999,
+    "end": 14.759999
+  },
+  {
+    "word": "Ram,",
+    "sentence_stress": true,
+    "sentence_idx": 0,
+    "start": 14.759999,
+    "end": 14.889999000000001
+  },
+  {
+    "word": "uh,",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 14.9,
+    "end": 15.38
+  },
+  {
+    "word": "Fordham",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 16.379999,
+    "end": 16.719999
+  },
+  {
+    "word": "University��s",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 16.74,
+    "end": 17.09
+  },
+  {
+    "word": "student",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 17.09,
+    "end": 17.919999999999998
+  },
+  {
+    "word": "newspaper.",
+    "sentence_stress": false,
+    "sentence_idx": 0,
+    "start": 18.119999,
+    "end": 18.429999
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 19.55,
+    "end": 19.71
+  },
+  {
+    "word": "one",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 19.71,
+    "end": 19.880000000000003
+  },
+  {
+    "word": "day,",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 19.88,
+    "end": 20.15
+  },
+  {
+    "word": "I��m",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 20.15,
+    "end": 20.31
+  },
+  {
+    "word": "walking",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 20.31,
+    "end": 20.72
+  },
+  {
+    "word": "toward",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 20.72,
+    "end": 20.939999999999998
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 20.94,
+    "end": 21.040000000000003
+  },
+  {
+    "word": "campus",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 21.12,
+    "end": 21.48
+  },
+  {
+    "word": "center",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 21.48,
+    "end": 21.76
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 21.759999999999998,
+    "end": 21.919999999999998
+  },
+  {
+    "word": "out",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 21.95,
+    "end": 22.18
+  },
+  {
+    "word": "comes",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 22.18,
+    "end": 22.38
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 22.41,
+    "end": 22.54
+  },
+  {
+    "word": "elusive",
+    "sentence_stress": true,
+    "sentence_idx": 1,
+    "start": 22.54,
+    "end": 23.169999999999998
+  },
+  {
+    "word": "Dean",
+    "sentence_stress": true,
+    "sentence_idx": 1,
+    "start": 23.6,
+    "end": 23.970000000000002
+  },
+  {
+    "word": "McGowan,",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 23.98,
+    "end": 24.7
+  },
+  {
+    "word": "architect",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 25.34,
+    "end": 25.87
+  },
+  {
+    "word": "of",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 25.87,
+    "end": 25.98
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 25.98,
+    "end": 26.06
+  },
+  {
+    "word": "policy",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 26.059998999999998,
+    "end": 26.599998999999997
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 26.630000000000003,
+    "end": 26.740000000000002
+  },
+  {
+    "word": "replace",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 26.740000000000002,
+    "end": 27.35
+  },
+  {
+    "word": "traditionally—the—Fordham��s",
+    "sentence_stress": true,
+    "sentence_idx": 1,
+    "start": 27.509999999999998,
+    "end": 28.24
+  },
+  {
+    "word": "traditionally",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 29.0,
+    "end": 29.25
+  },
+  {
+    "word": "working",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 29.309998999999998,
+    "end": 29.369998999999996
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 30.349999,
+    "end": 30.889999
+  },
+  {
+    "word": "middle",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 30.889999,
+    "end": 31.589999
+  },
+  {
+    "word": "class",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 31.599999,
+    "end": 31.809999
+  },
+  {
+    "word": "students",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 31.82,
+    "end": 32.02
+  },
+  {
+    "word": "with",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 32.019999999999996,
+    "end": 32.31999999999999
+  },
+  {
+    "word": "wealthier",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 32.33,
+    "end": 32.629999999999995
+  },
+  {
+    "word": "more",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 33.17,
+    "end": 33.46
+  },
+  {
+    "word": "prestigious",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 33.549999,
+    "end": 34.329999
+  },
+  {
+    "word": "ones.",
+    "sentence_stress": false,
+    "sentence_idx": 1,
+    "start": 34.629999,
+    "end": 34.799999
+  },
+  {
+    "word": "So,",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 36.269999999999996,
+    "end": 36.38999999999999
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 36.389999,
+    "end": 36.489999000000005
+  },
+  {
+    "word": "whip",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 36.54,
+    "end": 36.78
+  },
+  {
+    "word": "out",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 36.78,
+    "end": 36.94
+  },
+  {
+    "word": "my",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 36.94,
+    "end": 37.129999999999995
+  },
+  {
+    "word": "notebook",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 37.13,
+    "end": 37.54
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 37.54,
+    "end": 37.67
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 37.67,
+    "end": 37.870000000000005
+  },
+  {
+    "word": "march",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 37.94,
+    "end": 38.29
+  },
+  {
+    "word": "right",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 38.29,
+    "end": 38.47
+  },
+  {
+    "word": "up",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 38.48,
+    "end": 38.599999999999994
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 38.61,
+    "end": 38.74
+  },
+  {
+    "word": "him,",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 38.74,
+    "end": 38.88
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 39.050000000000004,
+    "end": 39.09
+  },
+  {
+    "word": "say,",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 39.09,
+    "end": 39.330000000000005
+  },
+  {
+    "word": "��Dean",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 40.2,
+    "end": 40.74
+  },
+  {
+    "word": "McGowan,",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 40.88,
+    "end": 41.0
+  },
+  {
+    "word": "is",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 41.0,
+    "end": 41.15
+  },
+  {
+    "word": "it",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 41.2,
+    "end": 41.49
+  },
+  {
+    "word": "true",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 41.49,
+    "end": 41.71
+  },
+  {
+    "word": "that",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 41.74,
+    "end": 42.2
+  },
+  {
+    "word": "Fordham",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 42.26,
+    "end": 42.669999999999995
+  },
+  {
+    "word": "plans",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 42.67,
+    "end": 42.83
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 42.83,
+    "end": 43.15
+  },
+  {
+    "word": "raise",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 43.15,
+    "end": 43.51
+  },
+  {
+    "word": "tuition",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 43.54,
+    "end": 44.28
+  },
+  {
+    "word": "substantially",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 44.28,
+    "end": 44.49
+  },
+  {
+    "word": "above",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 44.49,
+    "end": 44.580000000000005
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 44.58,
+    "end": 45.08
+  },
+  {
+    "word": "inflation",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 45.08,
+    "end": 45.35
+  },
+  {
+    "word": "rate",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 45.45,
+    "end": 45.61
+  },
+  {
+    "word": "and,",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 45.61,
+    "end": 45.73
+  },
+  {
+    "word": "if",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 45.82,
+    "end": 46.27
+  },
+  {
+    "word": "so,",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 46.51,
+    "end": 46.72
+  },
+  {
+    "word": "wouldn��t",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 46.719999,
+    "end": 46.869999
+  },
+  {
+    "word": "that",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 46.88,
+    "end": 46.99
+  },
+  {
+    "word": "be",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 46.99,
+    "end": 47.04
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 47.04,
+    "end": 47.62
+  },
+  {
+    "word": "betrayal",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 47.62,
+    "end": 47.73
+  },
+  {
+    "word": "of",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 47.730000000000004,
+    "end": 47.900000000000006
+  },
+  {
+    "word": "its",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 47.91,
+    "end": 48.37
+  },
+  {
+    "word": "mission?��",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 49.49,
+    "end": 49.620000000000005
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 49.62,
+    "end": 49.83
+  },
+  {
+    "word": "he",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 49.83,
+    "end": 50.05
+  },
+  {
+    "word": "looks",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 50.049999,
+    "end": 50.159999
+  },
+  {
+    "word": "at",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 50.16,
+    "end": 50.309999999999995
+  },
+  {
+    "word": "me",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 50.309999,
+    "end": 50.569998999999996
+  },
+  {
+    "word": "like,",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 50.639999,
+    "end": 51.079999
+  },
+  {
+    "word": "��What",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 51.389999,
+    "end": 51.559999000000005
+  },
+  {
+    "word": "are",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 51.559999,
+    "end": 51.729999
+  },
+  {
+    "word": "you",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 51.82,
+    "end": 52.33
+  },
+  {
+    "word": "talking",
+    "sentence_stress": true,
+    "sentence_idx": 2,
+    "start": 52.34,
+    "end": 52.690000000000005
+  },
+  {
+    "word": "about,",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 53.269999999999996,
+    "end": 53.589999999999996
+  },
+  {
+    "word": "punk?��",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 54.190000999999995,
+    "end": 54.370000999999995
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 54.37,
+    "end": 54.519999999999996
+  },
+  {
+    "word": "then",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 54.52,
+    "end": 54.78
+  },
+  {
+    "word": "right",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 54.78,
+    "end": 54.96
+  },
+  {
+    "word": "then,",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 54.96,
+    "end": 55.050000000000004
+  },
+  {
+    "word": "outta",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 55.389999,
+    "end": 55.409999000000006
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 55.41,
+    "end": 55.61
+  },
+  {
+    "word": "corner",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 55.61,
+    "end": 55.7
+  },
+  {
+    "word": "of",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 55.7,
+    "end": 55.900000000000006
+  },
+  {
+    "word": "my",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 55.95,
+    "end": 56.230000000000004
+  },
+  {
+    "word": "eye,",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 56.25,
+    "end": 56.55
+  },
+  {
+    "word": "comes",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 56.56,
+    "end": 56.86
+  },
+  {
+    "word": "this",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 57.3,
+    "end": 57.949999999999996
+  },
+  {
+    "word": "blur,",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 58.26,
+    "end": 58.449999999999996
+  },
+  {
+    "word": "which",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 58.49,
+    "end": 59.02
+  },
+  {
+    "word": "becomes",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 59.08,
+    "end": 59.23
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 59.31,
+    "end": 60.0
+  },
+  {
+    "word": "figure",
+    "sentence_stress": true,
+    "sentence_idx": 2,
+    "start": 60.07,
+    "end": 60.29
+  },
+  {
+    "word": "in",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 60.29,
+    "end": 60.44
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 60.45,
+    "end": 60.800000000000004
+  },
+  {
+    "word": "Lone",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 60.8,
+    "end": 61.309999999999995
+  },
+  {
+    "word": "Ranger��s",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 61.34,
+    "end": 61.730000000000004
+  },
+  {
+    "word": "mask",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 62.45,
+    "end": 62.86
+  },
+  {
+    "word": "standing",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 62.86,
+    "end": 63.11
+  },
+  {
+    "word": "next",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 63.12,
+    "end": 63.23
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 63.230000000000004,
+    "end": 63.6
+  },
+  {
+    "word": "me",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 63.67,
+    "end": 63.86
+  },
+  {
+    "word": "with",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 63.86,
+    "end": 63.91
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 63.91,
+    "end": 64.19
+  },
+  {
+    "word": "cream",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 64.19,
+    "end": 64.44
+  },
+  {
+    "word": "pie,",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 64.44,
+    "end": 64.64999999999999
+  },
+  {
+    "word": "which",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 64.67,
+    "end": 64.99
+  },
+  {
+    "word": "becomes",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 65.139999,
+    "end": 65.839999
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 66.46000000000001,
+    "end": 66.67
+  },
+  {
+    "word": "guy",
+    "sentence_stress": true,
+    "sentence_idx": 2,
+    "start": 66.67,
+    "end": 66.72
+  },
+  {
+    "word": "with",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 66.719999,
+    "end": 67.039999
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 67.03999999999999,
+    "end": 67.55999999999999
+  },
+  {
+    "word": "cream",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 67.65,
+    "end": 67.85000000000001
+  },
+  {
+    "word": "pie",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 67.87,
+    "end": 68.07000000000001
+  },
+  {
+    "word": "that",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 68.21000000000001,
+    "end": 68.87
+  },
+  {
+    "word": "he��s",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 68.91,
+    "end": 69.2
+  },
+  {
+    "word": "mashing",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 69.2,
+    "end": 69.52
+  },
+  {
+    "word": "into",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 69.52,
+    "end": 69.94
+  },
+  {
+    "word": "Dean",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 70.12,
+    "end": 70.31
+  },
+  {
+    "word": "McGowan��s",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 70.31,
+    "end": 70.31
+  },
+  {
+    "word": "face.",
+    "sentence_stress": false,
+    "sentence_idx": 2,
+    "start": 70.31,
+    "end": 70.31
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 3,
+    "start": 71.94999899999999,
+    "end": 72.149999
+  },
+  {
+    "word": "then",
+    "sentence_stress": false,
+    "sentence_idx": 3,
+    "start": 72.15,
+    "end": 72.4
+  },
+  {
+    "word": "runs",
+    "sentence_stress": false,
+    "sentence_idx": 3,
+    "start": 72.8,
+    "end": 73.1
+  },
+  {
+    "word": "away.",
+    "sentence_stress": false,
+    "sentence_idx": 3,
+    "start": 73.1,
+    "end": 73.39999999999999
+  },
+  {
+    "word": "The",
+    "sentence_stress": false,
+    "sentence_idx": 4,
+    "start": 75.09,
+    "end": 75.2
+  },
+  {
+    "word": "Dean",
+    "sentence_stress": false,
+    "sentence_idx": 4,
+    "start": 75.2,
+    "end": 75.7
+  },
+  {
+    "word": "is",
+    "sentence_stress": false,
+    "sentence_idx": 4,
+    "start": 76.25,
+    "end": 76.29
+  },
+  {
+    "word": "covered",
+    "sentence_stress": true,
+    "sentence_idx": 4,
+    "start": 76.33,
+    "end": 76.95
+  },
+  {
+    "word": "with",
+    "sentence_stress": false,
+    "sentence_idx": 4,
+    "start": 77.01,
+    "end": 77.26
+  },
+  {
+    "word": "cream.",
+    "sentence_stress": false,
+    "sentence_idx": 4,
+    "start": 77.26,
+    "end": 77.54
+  },
+  {
+    "word": "So,",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 78.43,
+    "end": 78.55000000000001
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 78.55,
+    "end": 78.61
+  },
+  {
+    "word": "give",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 78.61,
+    "end": 78.79
+  },
+  {
+    "word": "him",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 78.79,
+    "end": 78.89
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 78.89,
+    "end": 78.95
+  },
+  {
+    "word": "moment,",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 78.95,
+    "end": 79.4
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 80.76,
+    "end": 80.87
+  },
+  {
+    "word": "then",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 80.87,
+    "end": 80.97
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 80.97,
+    "end": 81.03
+  },
+  {
+    "word": "say,",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 81.03,
+    "end": 81.18
+  },
+  {
+    "word": "��Dean",
+    "sentence_stress": true,
+    "sentence_idx": 5,
+    "start": 81.179999,
+    "end": 81.38999899999999
+  },
+  {
+    "word": "McGowan,",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 81.44,
+    "end": 81.95
+  },
+  {
+    "word": "would",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 81.95,
+    "end": 82.04
+  },
+  {
+    "word": "you",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 82.03999999999999,
+    "end": 82.17999999999999
+  },
+  {
+    "word": "care",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 82.179999,
+    "end": 82.399999
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 82.4,
+    "end": 82.5
+  },
+  {
+    "word": "comment",
+    "sentence_stress": true,
+    "sentence_idx": 5,
+    "start": 82.5,
+    "end": 82.89
+  },
+  {
+    "word": "on",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 83.0,
+    "end": 83.13
+  },
+  {
+    "word": "this",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 83.13,
+    "end": 83.16
+  },
+  {
+    "word": "latest",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 83.259999,
+    "end": 83.649999
+  },
+  {
+    "word": "attack?��",
+    "sentence_stress": true,
+    "sentence_idx": 5,
+    "start": 83.69,
+    "end": 84.14999999999999
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 85.049999,
+    "end": 85.199999
+  },
+  {
+    "word": "he",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 85.2,
+    "end": 85.32000000000001
+  },
+  {
+    "word": "says,",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 85.33,
+    "end": 85.55
+  },
+  {
+    "word": "��Yes,",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 85.59,
+    "end": 85.95
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 86.53999999999999,
+    "end": 86.64999999999999
+  },
+  {
+    "word": "would",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 86.65,
+    "end": 86.84
+  },
+  {
+    "word": "care",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 86.839999,
+    "end": 87.00999900000001
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 87.009999,
+    "end": 87.099999
+  },
+  {
+    "word": "comment:",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 87.099999,
+    "end": 87.719999
+  },
+  {
+    "word": "screw",
+    "sentence_stress": true,
+    "sentence_idx": 5,
+    "start": 88.32,
+    "end": 88.91
+  },
+  {
+    "word": "you.��",
+    "sentence_stress": true,
+    "sentence_idx": 5,
+    "start": 89.289999,
+    "end": 89.629999
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 90.5,
+    "end": 90.64
+  },
+  {
+    "word": "now",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 90.64,
+    "end": 90.76
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 90.76,
+    "end": 90.88000000000001
+  },
+  {
+    "word": "race",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 90.88,
+    "end": 91.25999999999999
+  },
+  {
+    "word": "back",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 91.27,
+    "end": 91.5
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 91.5,
+    "end": 91.62
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 91.62,
+    "end": 91.7
+  },
+  {
+    "word": "newsroom",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 91.7,
+    "end": 92.08
+  },
+  {
+    "word": "with",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 92.1,
+    "end": 92.28
+  },
+  {
+    "word": "my",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 92.28,
+    "end": 92.45
+  },
+  {
+    "word": "scoop,",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 92.48,
+    "end": 92.87
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 92.87,
+    "end": 92.99000000000001
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 92.99,
+    "end": 93.05999999999999
+  },
+  {
+    "word": "find",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 93.06,
+    "end": 93.28
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 93.28,
+    "end": 93.42
+  },
+  {
+    "word": "editor.",
+    "sentence_stress": false,
+    "sentence_idx": 5,
+    "start": 93.42,
+    "end": 93.87
+  },
+  {
+    "word": "He��s",
+    "sentence_stress": false,
+    "sentence_idx": 6,
+    "start": 94.2,
+    "end": 94.37
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 6,
+    "start": 94.37,
+    "end": 94.41000000000001
+  },
+  {
+    "word": "guy",
+    "sentence_stress": false,
+    "sentence_idx": 6,
+    "start": 94.41,
+    "end": 94.66
+  },
+  {
+    "word": "named",
+    "sentence_stress": false,
+    "sentence_idx": 6,
+    "start": 94.66,
+    "end": 94.96
+  },
+  {
+    "word": "Jim",
+    "sentence_stress": false,
+    "sentence_idx": 6,
+    "start": 95.04,
+    "end": 95.31
+  },
+  {
+    "word": "Dwyer.",
+    "sentence_stress": true,
+    "sentence_idx": 6,
+    "start": 95.55,
+    "end": 95.99
+  },
+  {
+    "word": "He��s",
+    "sentence_stress": false,
+    "sentence_idx": 7,
+    "start": 95.99,
+    "end": 96.19
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 7,
+    "start": 96.19,
+    "end": 96.28
+  },
+  {
+    "word": "senior",
+    "sentence_stress": true,
+    "sentence_idx": 7,
+    "start": 96.3,
+    "end": 96.67999999999999
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 7,
+    "start": 96.68,
+    "end": 96.80000000000001
+  },
+  {
+    "word": "he��s",
+    "sentence_stress": false,
+    "sentence_idx": 7,
+    "start": 96.8,
+    "end": 96.96
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 7,
+    "start": 96.96,
+    "end": 97.02999999999999
+  },
+  {
+    "word": "big",
+    "sentence_stress": true,
+    "sentence_idx": 7,
+    "start": 97.13,
+    "end": 97.33999999999999
+  },
+  {
+    "word": "guy,",
+    "sentence_stress": false,
+    "sentence_idx": 7,
+    "start": 97.34,
+    "end": 97.61
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 7,
+    "start": 97.62,
+    "end": 97.66000000000001
+  },
+  {
+    "word": "he��s",
+    "sentence_stress": true,
+    "sentence_idx": 7,
+    "start": 97.67,
+    "end": 97.87
+  },
+  {
+    "word": "going",
+    "sentence_stress": false,
+    "sentence_idx": 7,
+    "start": 97.87,
+    "end": 97.97
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 7,
+    "start": 97.97,
+    "end": 98.03999999999999
+  },
+  {
+    "word": "go",
+    "sentence_stress": false,
+    "sentence_idx": 7,
+    "start": 98.03999999999999,
+    "end": 98.25999999999999
+  },
+  {
+    "word": "on",
+    "sentence_stress": false,
+    "sentence_idx": 7,
+    "start": 98.26,
+    "end": 98.46000000000001
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 7,
+    "start": 98.46000000000001,
+    "end": 98.56
+  },
+  {
+    "word": "win",
+    "sentence_stress": false,
+    "sentence_idx": 7,
+    "start": 98.559999,
+    "end": 98.699999
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 7,
+    "start": 98.7,
+    "end": 98.75
+  },
+  {
+    "word": "Pulitzer",
+    "sentence_stress": false,
+    "sentence_idx": 7,
+    "start": 98.75,
+    "end": 99.12
+  },
+  {
+    "word": "Prize.",
+    "sentence_stress": false,
+    "sentence_idx": 7,
+    "start": 99.12,
+    "end": 99.45
+  },
+  {
+    "word": "So,",
+    "sentence_stress": false,
+    "sentence_idx": 8,
+    "start": 99.639999,
+    "end": 99.829999
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 8,
+    "start": 99.83,
+    "end": 99.96
+  },
+  {
+    "word": "tell",
+    "sentence_stress": false,
+    "sentence_idx": 8,
+    "start": 99.98,
+    "end": 100.17
+  },
+  {
+    "word": "him",
+    "sentence_stress": false,
+    "sentence_idx": 8,
+    "start": 100.17,
+    "end": 100.24
+  },
+  {
+    "word": "what",
+    "sentence_stress": false,
+    "sentence_idx": 8,
+    "start": 100.24,
+    "end": 100.38
+  },
+  {
+    "word": "I��ve",
+    "sentence_stress": false,
+    "sentence_idx": 8,
+    "start": 100.38,
+    "end": 100.47
+  },
+  {
+    "word": "seen,",
+    "sentence_stress": false,
+    "sentence_idx": 8,
+    "start": 100.559999,
+    "end": 100.73999900000001
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 8,
+    "start": 100.74,
+    "end": 100.86
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 8,
+    "start": 100.86,
+    "end": 100.92999999999999
+  },
+  {
+    "word": "pitch",
+    "sentence_stress": false,
+    "sentence_idx": 8,
+    "start": 100.929999,
+    "end": 101.179999
+  },
+  {
+    "word": "him",
+    "sentence_stress": true,
+    "sentence_idx": 8,
+    "start": 101.179999,
+    "end": 101.27999899999999
+  },
+  {
+    "word": "my",
+    "sentence_stress": false,
+    "sentence_idx": 8,
+    "start": 101.28,
+    "end": 101.45
+  },
+  {
+    "word": "story.",
+    "sentence_stress": true,
+    "sentence_idx": 8,
+    "start": 101.48,
+    "end": 101.95
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 9,
+    "start": 102.179999,
+    "end": 102.30999899999999
+  },
+  {
+    "word": "he",
+    "sentence_stress": false,
+    "sentence_idx": 9,
+    "start": 102.309999,
+    "end": 102.419999
+  },
+  {
+    "word": "says,",
+    "sentence_stress": false,
+    "sentence_idx": 9,
+    "start": 103.769999,
+    "end": 103.799999
+  },
+  {
+    "word": "��Dean",
+    "sentence_stress": true,
+    "sentence_idx": 9,
+    "start": 103.799999,
+    "end": 103.829999
+  },
+  {
+    "word": "McGowan,",
+    "sentence_stress": true,
+    "sentence_idx": 9,
+    "start": 104.63,
+    "end": 104.8
+  },
+  {
+    "word": "that",
+    "sentence_stress": false,
+    "sentence_idx": 9,
+    "start": 104.799999,
+    "end": 104.949999
+  },
+  {
+    "word": "guy��s",
+    "sentence_stress": false,
+    "sentence_idx": 9,
+    "start": 104.95,
+    "end": 105.08
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 9,
+    "start": 105.179999,
+    "end": 105.269999
+  },
+  {
+    "word": "dick.",
+    "sentence_stress": false,
+    "sentence_idx": 9,
+    "start": 105.269999,
+    "end": 105.269999
+  },
+  {
+    "word": "Write",
+    "sentence_stress": false,
+    "sentence_idx": 10,
+    "start": 105.9,
+    "end": 106.18
+  },
+  {
+    "word": "it",
+    "sentence_stress": false,
+    "sentence_idx": 10,
+    "start": 106.18,
+    "end": 106.32000000000001
+  },
+  {
+    "word": "up.��",
+    "sentence_stress": false,
+    "sentence_idx": 10,
+    "start": 106.32,
+    "end": 106.49
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 10,
+    "start": 107.219999,
+    "end": 107.359999
+  },
+  {
+    "word": "now",
+    "sentence_stress": false,
+    "sentence_idx": 10,
+    "start": 107.359999,
+    "end": 107.479999
+  },
+  {
+    "word": "I��m",
+    "sentence_stress": true,
+    "sentence_idx": 10,
+    "start": 107.48,
+    "end": 107.62
+  },
+  {
+    "word": "pounding",
+    "sentence_stress": true,
+    "sentence_idx": 10,
+    "start": 107.619999,
+    "end": 108.079999
+  },
+  {
+    "word": "out",
+    "sentence_stress": false,
+    "sentence_idx": 10,
+    "start": 108.09,
+    "end": 108.18
+  },
+  {
+    "word": "my",
+    "sentence_stress": false,
+    "sentence_idx": 10,
+    "start": 108.18,
+    "end": 108.21000000000001
+  },
+  {
+    "word": "story,",
+    "sentence_stress": true,
+    "sentence_idx": 10,
+    "start": 108.35,
+    "end": 108.85
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 10,
+    "start": 109.17,
+    "end": 109.29
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 10,
+    "start": 109.289999,
+    "end": 109.41999899999999
+  },
+  {
+    "word": "know",
+    "sentence_stress": true,
+    "sentence_idx": 10,
+    "start": 109.43,
+    "end": 109.7
+  },
+  {
+    "word": "it��s",
+    "sentence_stress": false,
+    "sentence_idx": 10,
+    "start": 109.7,
+    "end": 109.9
+  },
+  {
+    "word": "good.",
+    "sentence_stress": false,
+    "sentence_idx": 10,
+    "start": 109.9,
+    "end": 110.21000000000001
+  },
+  {
+    "word": "But",
+    "sentence_stress": false,
+    "sentence_idx": 11,
+    "start": 111.22,
+    "end": 111.4
+  },
+  {
+    "word": "then",
+    "sentence_stress": false,
+    "sentence_idx": 11,
+    "start": 111.4,
+    "end": 111.56
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 11,
+    "start": 111.56,
+    "end": 111.66
+  },
+  {
+    "word": "start",
+    "sentence_stress": false,
+    "sentence_idx": 11,
+    "start": 111.66,
+    "end": 112.11
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 11,
+    "start": 112.16,
+    "end": 112.31
+  },
+  {
+    "word": "make",
+    "sentence_stress": false,
+    "sentence_idx": 11,
+    "start": 112.31,
+    "end": 112.59
+  },
+  {
+    "word": "it",
+    "sentence_stress": false,
+    "sentence_idx": 11,
+    "start": 112.62,
+    "end": 112.80000000000001
+  },
+  {
+    "word": "better,",
+    "sentence_stress": true,
+    "sentence_idx": 11,
+    "start": 113.65,
+    "end": 114.22
+  },
+  {
+    "word": "by",
+    "sentence_stress": false,
+    "sentence_idx": 11,
+    "start": 115.46,
+    "end": 115.69
+  },
+  {
+    "word": "adding",
+    "sentence_stress": false,
+    "sentence_idx": 11,
+    "start": 115.71,
+    "end": 116.03999999999999
+  },
+  {
+    "word": "an",
+    "sentence_stress": false,
+    "sentence_idx": 11,
+    "start": 116.03999999999999,
+    "end": 116.13999999999999
+  },
+  {
+    "word": "element",
+    "sentence_stress": false,
+    "sentence_idx": 11,
+    "start": 116.17,
+    "end": 116.69
+  },
+  {
+    "word": "of",
+    "sentence_stress": false,
+    "sentence_idx": 11,
+    "start": 117.639999,
+    "end": 117.829999
+  },
+  {
+    "word": "embellishment.",
+    "sentence_stress": false,
+    "sentence_idx": 11,
+    "start": 117.83,
+    "end": 118.46
+  },
+  {
+    "word": "Now,",
+    "sentence_stress": false,
+    "sentence_idx": 12,
+    "start": 118.75,
+    "end": 119.03
+  },
+  {
+    "word": "reporters",
+    "sentence_stress": false,
+    "sentence_idx": 12,
+    "start": 119.15,
+    "end": 119.78
+  },
+  {
+    "word": "call",
+    "sentence_stress": false,
+    "sentence_idx": 12,
+    "start": 119.84,
+    "end": 120.11
+  },
+  {
+    "word": "this",
+    "sentence_stress": false,
+    "sentence_idx": 12,
+    "start": 120.11,
+    "end": 120.33
+  },
+  {
+    "word": "��making",
+    "sentence_stress": false,
+    "sentence_idx": 12,
+    "start": 121.11,
+    "end": 121.63
+  },
+  {
+    "word": "stuff",
+    "sentence_stress": false,
+    "sentence_idx": 12,
+    "start": 121.63,
+    "end": 121.94999999999999
+  },
+  {
+    "word": "up,��",
+    "sentence_stress": false,
+    "sentence_idx": 12,
+    "start": 122.0,
+    "end": 122.25
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 12,
+    "start": 122.94,
+    "end": 123.21
+  },
+  {
+    "word": "they,",
+    "sentence_stress": false,
+    "sentence_idx": 12,
+    "start": 123.21000000000001,
+    "end": 123.50000000000001
+  },
+  {
+    "word": "they",
+    "sentence_stress": false,
+    "sentence_idx": 12,
+    "start": 123.589999,
+    "end": 123.809999
+  },
+  {
+    "word": "recommend",
+    "sentence_stress": true,
+    "sentence_idx": 12,
+    "start": 123.809999,
+    "end": 124.359999
+  },
+  {
+    "word": "against",
+    "sentence_stress": false,
+    "sentence_idx": 12,
+    "start": 124.359999,
+    "end": 124.78999900000001
+  },
+  {
+    "word": "it.",
+    "sentence_stress": false,
+    "sentence_idx": 12,
+    "start": 124.789999,
+    "end": 124.94999899999999
+  },
+  {
+    "word": "But",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 125.91,
+    "end": 126.22
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 126.889999,
+    "end": 127.239999
+  },
+  {
+    "word": "had",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 127.38,
+    "end": 127.58
+  },
+  {
+    "word": "just",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 127.58,
+    "end": 127.91
+  },
+  {
+    "word": "seen",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 127.92,
+    "end": 128.35
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 128.86,
+    "end": 129.0
+  },
+  {
+    "word": "line",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 129.0,
+    "end": 129.34
+  },
+  {
+    "word": "crossed",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 129.34,
+    "end": 129.69
+  },
+  {
+    "word": "between",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 129.77,
+    "end": 130.07000000000002
+  },
+  {
+    "word": "assault",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 130.07,
+    "end": 130.5
+  },
+  {
+    "word": "with",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 130.5,
+    "end": 130.65
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 130.65,
+    "end": 130.70000000000002
+  },
+  {
+    "word": "pastry",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 130.7,
+    "end": 131.31
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 131.67,
+    "end": 131.80999999999997
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 131.81,
+    "end": 131.87
+  },
+  {
+    "word": "high",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 131.87,
+    "end": 132.08
+  },
+  {
+    "word": "powered",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 132.08,
+    "end": 132.41000000000003
+  },
+  {
+    "word": "dean,",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 132.44,
+    "end": 132.76
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 133.01,
+    "end": 133.2
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 133.2,
+    "end": 133.42999999999998
+  },
+  {
+    "word": "kind",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 133.48,
+    "end": 133.78
+  },
+  {
+    "word": "of",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 133.78,
+    "end": 133.96
+  },
+  {
+    "word": "liked",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 133.98,
+    "end": 134.35
+  },
+  {
+    "word": "it.",
+    "sentence_stress": false,
+    "sentence_idx": 13,
+    "start": 134.349999,
+    "end": 134.479999
+  },
+  {
+    "word": "So,",
+    "sentence_stress": false,
+    "sentence_idx": 14,
+    "start": 134.5,
+    "end": 134.63
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 14,
+    "start": 134.63,
+    "end": 134.76999999999998
+  },
+  {
+    "word": "first",
+    "sentence_stress": false,
+    "sentence_idx": 14,
+    "start": 134.82,
+    "end": 135.13
+  },
+  {
+    "word": "thing",
+    "sentence_stress": false,
+    "sentence_idx": 14,
+    "start": 135.13,
+    "end": 135.32
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 14,
+    "start": 135.32,
+    "end": 135.45
+  },
+  {
+    "word": "did",
+    "sentence_stress": false,
+    "sentence_idx": 14,
+    "start": 135.49,
+    "end": 135.74
+  },
+  {
+    "word": "is",
+    "sentence_stress": false,
+    "sentence_idx": 14,
+    "start": 135.78,
+    "end": 135.95
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 14,
+    "start": 135.95,
+    "end": 136.07999999999998
+  },
+  {
+    "word": "gave",
+    "sentence_stress": false,
+    "sentence_idx": 14,
+    "start": 136.099999,
+    "end": 136.419999
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 14,
+    "start": 136.42,
+    "end": 136.51999999999998
+  },
+  {
+    "word": "figure",
+    "sentence_stress": false,
+    "sentence_idx": 14,
+    "start": 136.52,
+    "end": 137.0
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 14,
+    "start": 137.04,
+    "end": 137.13
+  },
+  {
+    "word": "name.",
+    "sentence_stress": false,
+    "sentence_idx": 14,
+    "start": 137.13,
+    "end": 137.57999999999998
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 15,
+    "start": 137.95,
+    "end": 138.10999999999999
+  },
+  {
+    "word": "called",
+    "sentence_stress": false,
+    "sentence_idx": 15,
+    "start": 138.11,
+    "end": 138.36
+  },
+  {
+    "word": "him",
+    "sentence_stress": false,
+    "sentence_idx": 15,
+    "start": 138.36,
+    "end": 138.46
+  },
+  {
+    "word": "Pie",
+    "sentence_stress": false,
+    "sentence_idx": 15,
+    "start": 138.5,
+    "end": 138.82
+  },
+  {
+    "word": "Man;",
+    "sentence_stress": false,
+    "sentence_idx": 15,
+    "start": 138.849999,
+    "end": 139.109999
+  },
+  {
+    "word": "capital",
+    "sentence_stress": false,
+    "sentence_idx": 15,
+    "start": 139.11,
+    "end": 139.49
+  },
+  {
+    "word": "P,",
+    "sentence_stress": true,
+    "sentence_idx": 15,
+    "start": 139.549999,
+    "end": 139.929999
+  },
+  {
+    "word": "capital",
+    "sentence_stress": false,
+    "sentence_idx": 15,
+    "start": 140.17,
+    "end": 140.61999999999998
+  },
+  {
+    "word": "M.",
+    "sentence_stress": false,
+    "sentence_idx": 15,
+    "start": 140.65,
+    "end": 140.96
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 16,
+    "start": 141.38,
+    "end": 141.56
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 16,
+    "start": 141.559999,
+    "end": 141.619999
+  },
+  {
+    "word": "described",
+    "sentence_stress": false,
+    "sentence_idx": 16,
+    "start": 141.62,
+    "end": 142.14000000000001
+  },
+  {
+    "word": "him",
+    "sentence_stress": false,
+    "sentence_idx": 16,
+    "start": 142.139999,
+    "end": 142.249999
+  },
+  {
+    "word": "as",
+    "sentence_stress": false,
+    "sentence_idx": 16,
+    "start": 142.25,
+    "end": 142.37
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 16,
+    "start": 142.369999,
+    "end": 142.379999
+  },
+  {
+    "word": "cape-wearing",
+    "sentence_stress": true,
+    "sentence_idx": 16,
+    "start": 142.579999,
+    "end": 142.609999
+  },
+  {
+    "word": "masked",
+    "sentence_stress": true,
+    "sentence_idx": 16,
+    "start": 142.969999,
+    "end": 143.529999
+  },
+  {
+    "word": "avenger,",
+    "sentence_stress": false,
+    "sentence_idx": 16,
+    "start": 143.639999,
+    "end": 144.179999
+  },
+  {
+    "word": "although",
+    "sentence_stress": false,
+    "sentence_idx": 16,
+    "start": 144.35,
+    "end": 144.98999999999998
+  },
+  {
+    "word": "actually",
+    "sentence_stress": false,
+    "sentence_idx": 16,
+    "start": 145.79,
+    "end": 146.39
+  },
+  {
+    "word": "he��d",
+    "sentence_stress": false,
+    "sentence_idx": 16,
+    "start": 146.87,
+    "end": 147.41
+  },
+  {
+    "word": "been",
+    "sentence_stress": false,
+    "sentence_idx": 16,
+    "start": 147.45,
+    "end": 147.61999999999998
+  },
+  {
+    "word": "capeless.",
+    "sentence_stress": false,
+    "sentence_idx": 16,
+    "start": 147.64,
+    "end": 147.86999999999998
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 17,
+    "start": 149.32,
+    "end": 149.48999999999998
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 17,
+    "start": 149.49,
+    "end": 149.58
+  },
+  {
+    "word": "said",
+    "sentence_stress": false,
+    "sentence_idx": 17,
+    "start": 149.61,
+    "end": 149.88000000000002
+  },
+  {
+    "word": "that",
+    "sentence_stress": false,
+    "sentence_idx": 17,
+    "start": 150.13,
+    "end": 150.41
+  },
+  {
+    "word": "as",
+    "sentence_stress": false,
+    "sentence_idx": 17,
+    "start": 150.49,
+    "end": 150.67000000000002
+  },
+  {
+    "word": "he",
+    "sentence_stress": false,
+    "sentence_idx": 17,
+    "start": 150.67,
+    "end": 150.89999999999998
+  },
+  {
+    "word": "fled",
+    "sentence_stress": false,
+    "sentence_idx": 17,
+    "start": 151.21,
+    "end": 151.48000000000002
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 17,
+    "start": 151.48,
+    "end": 151.59
+  },
+  {
+    "word": "scene,",
+    "sentence_stress": false,
+    "sentence_idx": 17,
+    "start": 151.61,
+    "end": 151.95000000000002
+  },
+  {
+    "word": "he",
+    "sentence_stress": false,
+    "sentence_idx": 17,
+    "start": 151.96,
+    "end": 152.19
+  },
+  {
+    "word": "clicked",
+    "sentence_stress": true,
+    "sentence_idx": 17,
+    "start": 152.33,
+    "end": 152.67000000000002
+  },
+  {
+    "word": "his",
+    "sentence_stress": false,
+    "sentence_idx": 17,
+    "start": 152.72,
+    "end": 152.96
+  },
+  {
+    "word": "heels",
+    "sentence_stress": true,
+    "sentence_idx": 17,
+    "start": 153.09,
+    "end": 153.59
+  },
+  {
+    "word": "with",
+    "sentence_stress": false,
+    "sentence_idx": 17,
+    "start": 153.599999,
+    "end": 153.779999
+  },
+  {
+    "word": "rakish",
+    "sentence_stress": false,
+    "sentence_idx": 17,
+    "start": 153.809999,
+    "end": 154.349999
+  },
+  {
+    "word": "glee.",
+    "sentence_stress": false,
+    "sentence_idx": 17,
+    "start": 154.4,
+    "end": 154.75
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 18,
+    "start": 156.19,
+    "end": 156.39
+  },
+  {
+    "word": "then",
+    "sentence_stress": false,
+    "sentence_idx": 18,
+    "start": 156.389999,
+    "end": 156.52999899999998
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 18,
+    "start": 156.53,
+    "end": 156.59
+  },
+  {
+    "word": "gave",
+    "sentence_stress": false,
+    "sentence_idx": 18,
+    "start": 156.59,
+    "end": 156.82
+  },
+  {
+    "word": "him",
+    "sentence_stress": false,
+    "sentence_idx": 18,
+    "start": 156.82,
+    "end": 156.98
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 18,
+    "start": 156.98,
+    "end": 157.31
+  },
+  {
+    "word": "catchphrase",
+    "sentence_stress": false,
+    "sentence_idx": 18,
+    "start": 157.639999,
+    "end": 158.20999899999998
+  },
+  {
+    "word": "in",
+    "sentence_stress": false,
+    "sentence_idx": 18,
+    "start": 159.32,
+    "end": 159.57999999999998
+  },
+  {
+    "word": "Latin.",
+    "sentence_stress": false,
+    "sentence_idx": 18,
+    "start": 159.58,
+    "end": 159.91000000000003
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 161.309999,
+    "end": 161.449999
+  },
+  {
+    "word": "said",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 161.449999,
+    "end": 161.67999899999998
+  },
+  {
+    "word": "that,",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 161.68,
+    "end": 161.82
+  },
+  {
+    "word": "as",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 162.4,
+    "end": 162.75
+  },
+  {
+    "word": "he",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 162.75,
+    "end": 162.88
+  },
+  {
+    "word": "sped",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 162.88,
+    "end": 163.24
+  },
+  {
+    "word": "away,",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 163.3,
+    "end": 163.72
+  },
+  {
+    "word": "he",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 163.75,
+    "end": 163.89
+  },
+  {
+    "word": "cried,",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 164.51,
+    "end": 164.97
+  },
+  {
+    "word": "��Ego",
+    "sentence_stress": true,
+    "sentence_idx": 19,
+    "start": 164.98,
+    "end": 165.0
+  },
+  {
+    "word": "sum",
+    "sentence_stress": true,
+    "sentence_idx": 19,
+    "start": 165.39,
+    "end": 166.0
+  },
+  {
+    "word": "non",
+    "sentence_stress": true,
+    "sentence_idx": 19,
+    "start": 166.64,
+    "end": 166.85
+  },
+  {
+    "word": "an",
+    "sentence_stress": true,
+    "sentence_idx": 19,
+    "start": 166.85,
+    "end": 167.13
+  },
+  {
+    "word": "bestia.��",
+    "sentence_stress": true,
+    "sentence_idx": 19,
+    "start": 167.5,
+    "end": 168.09
+  },
+  {
+    "word": "Which",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 168.14,
+    "end": 168.39
+  },
+  {
+    "word": "means,",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 168.39,
+    "end": 168.79
+  },
+  {
+    "word": "��I",
+    "sentence_stress": true,
+    "sentence_idx": 19,
+    "start": 168.96,
+    "end": 169.17000000000002
+  },
+  {
+    "word": "am",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 169.19,
+    "end": 169.78
+  },
+  {
+    "word": "not",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 170.5,
+    "end": 170.82
+  },
+  {
+    "word": "an",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 170.83,
+    "end": 171.38000000000002
+  },
+  {
+    "word": "animal.��",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 171.5,
+    "end": 172.0
+  },
+  {
+    "word": "Which",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 172.04,
+    "end": 172.38
+  },
+  {
+    "word": "makes",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 172.38,
+    "end": 172.38
+  },
+  {
+    "word": "no",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 172.38,
+    "end": 172.38
+  },
+  {
+    "word": "sense.",
+    "sentence_stress": false,
+    "sentence_idx": 19,
+    "start": 172.38,
+    "end": 172.38
+  },
+  {
+    "word": "Uh,",
+    "sentence_stress": false,
+    "sentence_idx": 20,
+    "start": 173.559999,
+    "end": 173.689999
+  },
+  {
+    "word": "Fordham",
+    "sentence_stress": true,
+    "sentence_idx": 20,
+    "start": 173.82,
+    "end": 174.19
+  },
+  {
+    "word": "was",
+    "sentence_stress": false,
+    "sentence_idx": 20,
+    "start": 174.19,
+    "end": 174.35
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 20,
+    "start": 174.349999,
+    "end": 174.409999
+  },
+  {
+    "word": "Catholic",
+    "sentence_stress": false,
+    "sentence_idx": 20,
+    "start": 174.41,
+    "end": 174.82999999999998
+  },
+  {
+    "word": "school",
+    "sentence_stress": false,
+    "sentence_idx": 20,
+    "start": 174.83,
+    "end": 175.22
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 20,
+    "start": 175.219999,
+    "end": 175.479999
+  },
+  {
+    "word": "we",
+    "sentence_stress": true,
+    "sentence_idx": 20,
+    "start": 175.62,
+    "end": 175.86
+  },
+  {
+    "word": "all",
+    "sentence_stress": true,
+    "sentence_idx": 20,
+    "start": 175.86,
+    "end": 176.09
+  },
+  {
+    "word": "thought",
+    "sentence_stress": false,
+    "sentence_idx": 20,
+    "start": 176.09,
+    "end": 176.41
+  },
+  {
+    "word": "Latin",
+    "sentence_stress": true,
+    "sentence_idx": 20,
+    "start": 176.79,
+    "end": 177.26999999999998
+  },
+  {
+    "word": "was",
+    "sentence_stress": false,
+    "sentence_idx": 20,
+    "start": 177.27,
+    "end": 177.55
+  },
+  {
+    "word": "classy,",
+    "sentence_stress": false,
+    "sentence_idx": 20,
+    "start": 177.639999,
+    "end": 178.159999
+  },
+  {
+    "word": "so",
+    "sentence_stress": false,
+    "sentence_idx": 20,
+    "start": 178.25,
+    "end": 178.58
+  },
+  {
+    "word": "that��s",
+    "sentence_stress": false,
+    "sentence_idx": 20,
+    "start": 178.690001,
+    "end": 178.950001
+  },
+  {
+    "word": "what",
+    "sentence_stress": false,
+    "sentence_idx": 20,
+    "start": 178.949999,
+    "end": 179.109999
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 20,
+    "start": 179.109999,
+    "end": 179.20999899999998
+  },
+  {
+    "word": "used.",
+    "sentence_stress": false,
+    "sentence_idx": 20,
+    "start": 179.219999,
+    "end": 179.719999
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 180.449999,
+    "end": 180.659999
+  },
+  {
+    "word": "when",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 180.66,
+    "end": 180.77
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 180.77,
+    "end": 180.85000000000002
+  },
+  {
+    "word": "finish",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 180.85,
+    "end": 181.15
+  },
+  {
+    "word": "my",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 181.15,
+    "end": 181.21
+  },
+  {
+    "word": "story,",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 181.31,
+    "end": 181.73
+  },
+  {
+    "word": "I,",
+    "sentence_stress": true,
+    "sentence_idx": 21,
+    "start": 181.73,
+    "end": 181.92999999999998
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 181.98,
+    "end": 182.19
+  },
+  {
+    "word": "raced",
+    "sentence_stress": true,
+    "sentence_idx": 21,
+    "start": 182.64,
+    "end": 182.89
+  },
+  {
+    "word": "back",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 182.89,
+    "end": 182.95
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 183.11999999999998,
+    "end": 183.57
+  },
+  {
+    "word": "Dwyer,",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 183.57,
+    "end": 183.6
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 183.77,
+    "end": 183.78
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 183.78,
+    "end": 183.95
+  },
+  {
+    "word": "showed",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 183.95,
+    "end": 184.04999999999998
+  },
+  {
+    "word": "it",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 184.05,
+    "end": 184.14000000000001
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 184.14,
+    "end": 184.23
+  },
+  {
+    "word": "him,",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 184.23,
+    "end": 184.31
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 184.31,
+    "end": 184.41
+  },
+  {
+    "word": "he",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 184.41,
+    "end": 184.68
+  },
+  {
+    "word": "read",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 184.68,
+    "end": 184.83
+  },
+  {
+    "word": "it,",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 184.85,
+    "end": 185.0
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 185.0,
+    "end": 185.12
+  },
+  {
+    "word": "he",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 185.12,
+    "end": 185.41
+  },
+  {
+    "word": "said,",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 186.32,
+    "end": 186.56
+  },
+  {
+    "word": "��Pie",
+    "sentence_stress": true,
+    "sentence_idx": 21,
+    "start": 186.61,
+    "end": 186.8
+  },
+  {
+    "word": "Man…",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 188.099999,
+    "end": 188.259999
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 188.26,
+    "end": 188.62
+  },
+  {
+    "word": "love",
+    "sentence_stress": true,
+    "sentence_idx": 21,
+    "start": 188.62,
+    "end": 188.74
+  },
+  {
+    "word": "it.",
+    "sentence_stress": false,
+    "sentence_idx": 21,
+    "start": 188.74,
+    "end": 188.74
+  },
+  {
+    "word": "Page",
+    "sentence_stress": false,
+    "sentence_idx": 22,
+    "start": 189.48,
+    "end": 189.82
+  },
+  {
+    "word": "one.��",
+    "sentence_stress": true,
+    "sentence_idx": 22,
+    "start": 189.82,
+    "end": 190.17
+  },
+  {
+    "word": "Few",
+    "sentence_stress": false,
+    "sentence_idx": 22,
+    "start": 192.16,
+    "end": 192.32
+  },
+  {
+    "word": "days",
+    "sentence_stress": true,
+    "sentence_idx": 22,
+    "start": 192.32,
+    "end": 192.59
+  },
+  {
+    "word": "later,",
+    "sentence_stress": false,
+    "sentence_idx": 22,
+    "start": 192.59,
+    "end": 193.07
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 22,
+    "start": 193.63,
+    "end": 193.71
+  },
+  {
+    "word": "get",
+    "sentence_stress": false,
+    "sentence_idx": 22,
+    "start": 193.71,
+    "end": 193.93
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 22,
+    "start": 193.929999,
+    "end": 193.999999
+  },
+  {
+    "word": "letter.",
+    "sentence_stress": false,
+    "sentence_idx": 22,
+    "start": 194.0,
+    "end": 194.44
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 23,
+    "start": 194.849999,
+    "end": 194.949999
+  },
+  {
+    "word": "open",
+    "sentence_stress": false,
+    "sentence_idx": 23,
+    "start": 194.95,
+    "end": 195.2
+  },
+  {
+    "word": "it",
+    "sentence_stress": false,
+    "sentence_idx": 23,
+    "start": 195.2,
+    "end": 195.29999999999998
+  },
+  {
+    "word": "up",
+    "sentence_stress": false,
+    "sentence_idx": 23,
+    "start": 195.309999,
+    "end": 195.459999
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 23,
+    "start": 195.46,
+    "end": 195.57000000000002
+  },
+  {
+    "word": "it",
+    "sentence_stress": false,
+    "sentence_idx": 23,
+    "start": 195.57,
+    "end": 195.68
+  },
+  {
+    "word": "says,",
+    "sentence_stress": false,
+    "sentence_idx": 23,
+    "start": 195.719999,
+    "end": 195.969999
+  },
+  {
+    "word": "��Dear",
+    "sentence_stress": false,
+    "sentence_idx": 23,
+    "start": 196.190001,
+    "end": 196.400001
+  },
+  {
+    "word": "Jim,",
+    "sentence_stress": false,
+    "sentence_idx": 23,
+    "start": 196.440001,
+    "end": 196.720001
+  },
+  {
+    "word": "good",
+    "sentence_stress": false,
+    "sentence_idx": 23,
+    "start": 198.0,
+    "end": 198.24
+  },
+  {
+    "word": "story.",
+    "sentence_stress": false,
+    "sentence_idx": 23,
+    "start": 198.24,
+    "end": 198.75
+  },
+  {
+    "word": "Nice",
+    "sentence_stress": true,
+    "sentence_idx": 24,
+    "start": 198.76,
+    "end": 199.13
+  },
+  {
+    "word": "details.",
+    "sentence_stress": false,
+    "sentence_idx": 24,
+    "start": 199.28,
+    "end": 199.85999999999999
+  },
+  {
+    "word": "If",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 200.9,
+    "end": 201.04
+  },
+  {
+    "word": "you",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 201.07,
+    "end": 201.23
+  },
+  {
+    "word": "want",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 201.23,
+    "end": 201.44
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 201.44,
+    "end": 201.56
+  },
+  {
+    "word": "see",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 201.57,
+    "end": 201.76
+  },
+  {
+    "word": "me",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 201.76,
+    "end": 201.94
+  },
+  {
+    "word": "again",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 201.94,
+    "end": 202.4
+  },
+  {
+    "word": "in",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 202.41,
+    "end": 202.68
+  },
+  {
+    "word": "action,",
+    "sentence_stress": true,
+    "sentence_idx": 25,
+    "start": 202.68,
+    "end": 203.12
+  },
+  {
+    "word": "be",
+    "sentence_stress": true,
+    "sentence_idx": 25,
+    "start": 203.92,
+    "end": 204.14
+  },
+  {
+    "word": "on",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 204.14,
+    "end": 204.29999999999998
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 204.3,
+    "end": 204.41000000000003
+  },
+  {
+    "word": "steps",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 204.42,
+    "end": 204.76999999999998
+  },
+  {
+    "word": "of",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 204.77,
+    "end": 204.88000000000002
+  },
+  {
+    "word": "Duane",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 204.88,
+    "end": 205.19
+  },
+  {
+    "word": "Library",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 205.19,
+    "end": 205.77
+  },
+  {
+    "word": "at",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 205.81,
+    "end": 205.96
+  },
+  {
+    "word": "three",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 205.96,
+    "end": 206.22
+  },
+  {
+    "word": "PM",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 206.22,
+    "end": 206.57
+  },
+  {
+    "word": "on",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 206.809999,
+    "end": 207.019999
+  },
+  {
+    "word": "Tuesday.��",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 207.02,
+    "end": 207.53
+  },
+  {
+    "word": "Signed,",
+    "sentence_stress": true,
+    "sentence_idx": 25,
+    "start": 207.61,
+    "end": 208.03
+  },
+  {
+    "word": "Pie",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 209.37,
+    "end": 209.62
+  },
+  {
+    "word": "Man.",
+    "sentence_stress": false,
+    "sentence_idx": 25,
+    "start": 209.67,
+    "end": 209.88
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 211.719999,
+    "end": 211.919999
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 211.92,
+    "end": 212.01999999999998
+  },
+  {
+    "word": "was",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 212.02,
+    "end": 212.23000000000002
+  },
+  {
+    "word": "there",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 212.25,
+    "end": 212.59
+  },
+  {
+    "word": "with",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 213.299999,
+    "end": 213.59999900000003
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 213.599999,
+    "end": 213.659999
+  },
+  {
+    "word": "photographer",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 213.66,
+    "end": 214.44
+  },
+  {
+    "word": "for",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 215.0,
+    "end": 215.24
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 215.24,
+    "end": 215.36
+  },
+  {
+    "word": "Ram,",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 215.359999,
+    "end": 215.659999
+  },
+  {
+    "word": "and,",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 215.66,
+    "end": 215.84
+  },
+  {
+    "word": "sure",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 215.85,
+    "end": 216.26
+  },
+  {
+    "word": "enough,",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 216.26,
+    "end": 216.54999999999998
+  },
+  {
+    "word": "out",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 217.09,
+    "end": 217.32
+  },
+  {
+    "word": "comes",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 217.32,
+    "end": 217.48
+  },
+  {
+    "word": "student",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 217.52,
+    "end": 217.9
+  },
+  {
+    "word": "body",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 217.92,
+    "end": 218.23
+  },
+  {
+    "word": "president",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 218.23,
+    "end": 218.76999999999998
+  },
+  {
+    "word": "Sheila",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 218.78,
+    "end": 219.32
+  },
+  {
+    "word": "Beale.",
+    "sentence_stress": false,
+    "sentence_idx": 26,
+    "start": 219.39,
+    "end": 219.70999999999998
+  },
+  {
+    "word": "And,",
+    "sentence_stress": false,
+    "sentence_idx": 27,
+    "start": 219.75,
+    "end": 219.88
+  },
+  {
+    "word": "now,",
+    "sentence_stress": false,
+    "sentence_idx": 27,
+    "start": 219.88,
+    "end": 220.09
+  },
+  {
+    "word": "Sheila",
+    "sentence_stress": true,
+    "sentence_idx": 27,
+    "start": 220.78,
+    "end": 221.29
+  },
+  {
+    "word": "Beale",
+    "sentence_stress": true,
+    "sentence_idx": 27,
+    "start": 221.36,
+    "end": 221.8
+  },
+  {
+    "word": "was",
+    "sentence_stress": false,
+    "sentence_idx": 27,
+    "start": 221.83,
+    "end": 222.22
+  },
+  {
+    "word": "different",
+    "sentence_stress": false,
+    "sentence_idx": 27,
+    "start": 222.27,
+    "end": 222.62
+  },
+  {
+    "word": "from",
+    "sentence_stress": false,
+    "sentence_idx": 27,
+    "start": 222.64,
+    "end": 222.77999999999997
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 27,
+    "start": 222.78,
+    "end": 222.87
+  },
+  {
+    "word": "rest",
+    "sentence_stress": false,
+    "sentence_idx": 27,
+    "start": 222.87,
+    "end": 223.20000000000002
+  },
+  {
+    "word": "of",
+    "sentence_stress": false,
+    "sentence_idx": 27,
+    "start": 223.2,
+    "end": 223.32999999999998
+  },
+  {
+    "word": "us",
+    "sentence_stress": false,
+    "sentence_idx": 27,
+    "start": 223.33,
+    "end": 223.70000000000002
+  },
+  {
+    "word": "flannel",
+    "sentence_stress": false,
+    "sentence_idx": 27,
+    "start": 223.78,
+    "end": 224.22
+  },
+  {
+    "word": "shirt-wearing",
+    "sentence_stress": false,
+    "sentence_idx": 27,
+    "start": 224.23,
+    "end": 224.48
+  },
+  {
+    "word": "part-time",
+    "sentence_stress": false,
+    "sentence_idx": 27,
+    "start": 224.48,
+    "end": 224.91
+  },
+  {
+    "word": "job-working",
+    "sentence_stress": false,
+    "sentence_idx": 27,
+    "start": 225.139999,
+    "end": 225.409999
+  },
+  {
+    "word": "Fordham",
+    "sentence_stress": false,
+    "sentence_idx": 27,
+    "start": 225.41,
+    "end": 225.7
+  },
+  {
+    "word": "students.",
+    "sentence_stress": false,
+    "sentence_idx": 27,
+    "start": 225.7,
+    "end": 226.08999999999997
+  },
+  {
+    "word": "Sheila",
+    "sentence_stress": true,
+    "sentence_idx": 28,
+    "start": 228.0,
+    "end": 228.48
+  },
+  {
+    "word": "was",
+    "sentence_stress": true,
+    "sentence_idx": 28,
+    "start": 228.49,
+    "end": 229.02
+  },
+  {
+    "word": "well-bred.",
+    "sentence_stress": false,
+    "sentence_idx": 28,
+    "start": 229.49,
+    "end": 229.85000000000002
+  },
+  {
+    "word": "Sheila",
+    "sentence_stress": false,
+    "sentence_idx": 29,
+    "start": 230.86,
+    "end": 231.18
+  },
+  {
+    "word": "had",
+    "sentence_stress": false,
+    "sentence_idx": 29,
+    "start": 231.19,
+    "end": 231.72
+  },
+  {
+    "word": "school",
+    "sentence_stress": false,
+    "sentence_idx": 29,
+    "start": 232.199999,
+    "end": 232.819999
+  },
+  {
+    "word": "spirit.",
+    "sentence_stress": false,
+    "sentence_idx": 29,
+    "start": 233.199999,
+    "end": 233.569999
+  },
+  {
+    "word": "Sheila",
+    "sentence_stress": false,
+    "sentence_idx": 30,
+    "start": 234.690001,
+    "end": 235.050001
+  },
+  {
+    "word": "was",
+    "sentence_stress": true,
+    "sentence_idx": 30,
+    "start": 235.06,
+    "end": 235.34
+  },
+  {
+    "word": "exactly",
+    "sentence_stress": true,
+    "sentence_idx": 30,
+    "start": 235.58,
+    "end": 236.17000000000002
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 30,
+    "start": 236.17,
+    "end": 236.28
+  },
+  {
+    "word": "kind",
+    "sentence_stress": false,
+    "sentence_idx": 30,
+    "start": 236.28,
+    "end": 236.52
+  },
+  {
+    "word": "of",
+    "sentence_stress": false,
+    "sentence_idx": 30,
+    "start": 236.52,
+    "end": 236.62
+  },
+  {
+    "word": "student",
+    "sentence_stress": false,
+    "sentence_idx": 30,
+    "start": 236.63,
+    "end": 236.93
+  },
+  {
+    "word": "that",
+    "sentence_stress": false,
+    "sentence_idx": 30,
+    "start": 236.98,
+    "end": 237.17
+  },
+  {
+    "word": "Dean",
+    "sentence_stress": false,
+    "sentence_idx": 30,
+    "start": 237.17,
+    "end": 237.47
+  },
+  {
+    "word": "McGown",
+    "sentence_stress": false,
+    "sentence_idx": 30,
+    "start": 237.47,
+    "end": 238.03
+  },
+  {
+    "word": "wanted",
+    "sentence_stress": false,
+    "sentence_idx": 30,
+    "start": 238.19,
+    "end": 238.57
+  },
+  {
+    "word": "more",
+    "sentence_stress": false,
+    "sentence_idx": 30,
+    "start": 238.57,
+    "end": 238.82999999999998
+  },
+  {
+    "word": "of.",
+    "sentence_stress": false,
+    "sentence_idx": 30,
+    "start": 238.83,
+    "end": 239.04000000000002
+  },
+  {
+    "word": "And,",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 239.75,
+    "end": 239.92
+  },
+  {
+    "word": "actually,",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 239.93,
+    "end": 240.54000000000002
+  },
+  {
+    "word": "Sheila",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 240.64,
+    "end": 241.07999999999998
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 241.09,
+    "end": 241.24
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 241.24,
+    "end": 241.33
+  },
+  {
+    "word": "dean",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 241.33,
+    "end": 241.79000000000002
+  },
+  {
+    "word": "had",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 241.82,
+    "end": 242.04999999999998
+  },
+  {
+    "word": "recently",
+    "sentence_stress": true,
+    "sentence_idx": 31,
+    "start": 242.05,
+    "end": 242.59
+  },
+  {
+    "word": "collaborated",
+    "sentence_stress": true,
+    "sentence_idx": 31,
+    "start": 242.59,
+    "end": 243.38
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 243.389999,
+    "end": 243.539999
+  },
+  {
+    "word": "ban",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 243.57,
+    "end": 243.95
+  },
+  {
+    "word": "all",
+    "sentence_stress": true,
+    "sentence_idx": 31,
+    "start": 244.33,
+    "end": 244.75
+  },
+  {
+    "word": "outdoor",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 244.77,
+    "end": 245.09
+  },
+  {
+    "word": "drinking",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 245.09,
+    "end": 245.54
+  },
+  {
+    "word": "on",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 245.58,
+    "end": 245.78
+  },
+  {
+    "word": "campus;",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 245.809999,
+    "end": 246.209999
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 246.21,
+    "end": 246.37
+  },
+  {
+    "word": "infamous",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 246.41,
+    "end": 247.01
+  },
+  {
+    "word": "no",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 247.08,
+    "end": 247.34
+  },
+  {
+    "word": "more",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 247.34,
+    "end": 247.61
+  },
+  {
+    "word": "beer",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 247.66,
+    "end": 248.03
+  },
+  {
+    "word": "at",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 248.04,
+    "end": 248.17999999999998
+  },
+  {
+    "word": "barbecues",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 248.179999,
+    "end": 248.75999900000002
+  },
+  {
+    "word": "rule,",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 248.759999,
+    "end": 249.129999
+  },
+  {
+    "word": "because",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 249.53,
+    "end": 249.87
+  },
+  {
+    "word": "Sheila",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 249.88,
+    "end": 250.16
+  },
+  {
+    "word": "thought",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 250.23,
+    "end": 250.42
+  },
+  {
+    "word": "drinking",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 250.440001,
+    "end": 250.850001
+  },
+  {
+    "word": "in",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 250.92000000000002,
+    "end": 251.07000000000002
+  },
+  {
+    "word": "public",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 251.07,
+    "end": 251.51
+  },
+  {
+    "word": "was",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 252.18,
+    "end": 252.39000000000001
+  },
+  {
+    "word": "in",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 252.39,
+    "end": 252.55999999999997
+  },
+  {
+    "word": "poor",
+    "sentence_stress": true,
+    "sentence_idx": 31,
+    "start": 252.629999,
+    "end": 253.059999
+  },
+  {
+    "word": "taste.",
+    "sentence_stress": false,
+    "sentence_idx": 31,
+    "start": 253.04,
+    "end": 253.07999999999998
+  },
+  {
+    "word": "So,",
+    "sentence_stress": false,
+    "sentence_idx": 32,
+    "start": 255.43,
+    "end": 255.83
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 32,
+    "start": 256.35,
+    "end": 256.45000000000005
+  },
+  {
+    "word": "think",
+    "sentence_stress": false,
+    "sentence_idx": 32,
+    "start": 256.45,
+    "end": 256.5
+  },
+  {
+    "word": "you",
+    "sentence_stress": false,
+    "sentence_idx": 32,
+    "start": 256.79,
+    "end": 256.98
+  },
+  {
+    "word": "know",
+    "sentence_stress": true,
+    "sentence_idx": 32,
+    "start": 256.99,
+    "end": 257.44
+  },
+  {
+    "word": "what",
+    "sentence_stress": false,
+    "sentence_idx": 32,
+    "start": 257.99,
+    "end": 258.18
+  },
+  {
+    "word": "happens",
+    "sentence_stress": false,
+    "sentence_idx": 32,
+    "start": 258.19,
+    "end": 258.65
+  },
+  {
+    "word": "next.",
+    "sentence_stress": false,
+    "sentence_idx": 32,
+    "start": 258.65,
+    "end": 258.87
+  },
+  {
+    "word": "Pie",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 260.51,
+    "end": 260.76
+  },
+  {
+    "word": "Man",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 260.8,
+    "end": 261.18
+  },
+  {
+    "word": "emerged",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 261.22,
+    "end": 262.19000000000005
+  },
+  {
+    "word": "from",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 262.27,
+    "end": 262.44
+  },
+  {
+    "word": "behind",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 262.44,
+    "end": 262.74
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 262.74,
+    "end": 262.81
+  },
+  {
+    "word": "late",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 262.809999,
+    "end": 263.069999
+  },
+  {
+    "word": "night",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 263.07,
+    "end": 263.33
+  },
+  {
+    "word": "library",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 263.33,
+    "end": 263.78
+  },
+  {
+    "word": "drop",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 263.78,
+    "end": 264.11999999999995
+  },
+  {
+    "word": "box,",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 264.13,
+    "end": 264.54
+  },
+  {
+    "word": "made",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 264.92,
+    "end": 265.22
+  },
+  {
+    "word": "his",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 265.219999,
+    "end": 265.379999
+  },
+  {
+    "word": "delivery,",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 265.42,
+    "end": 266.04
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 266.08,
+    "end": 266.33
+  },
+  {
+    "word": "fled",
+    "sentence_stress": true,
+    "sentence_idx": 33,
+    "start": 266.48,
+    "end": 266.72
+  },
+  {
+    "word": "away,",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 266.719999,
+    "end": 267.019999
+  },
+  {
+    "word": "crying,",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 267.309999,
+    "end": 267.909999
+  },
+  {
+    "word": "��Ego",
+    "sentence_stress": true,
+    "sentence_idx": 33,
+    "start": 268.66,
+    "end": 269.02000000000004
+  },
+  {
+    "word": "sum",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 269.41,
+    "end": 269.54
+  },
+  {
+    "word": "non",
+    "sentence_stress": true,
+    "sentence_idx": 33,
+    "start": 269.779999,
+    "end": 270.389999
+  },
+  {
+    "word": "an",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 270.41,
+    "end": 270.43
+  },
+  {
+    "word": "bestia.��",
+    "sentence_stress": true,
+    "sentence_idx": 33,
+    "start": 270.95,
+    "end": 271.27
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 272.67,
+    "end": 272.84000000000003
+  },
+  {
+    "word": "that��s",
+    "sentence_stress": true,
+    "sentence_idx": 33,
+    "start": 272.85,
+    "end": 273.26
+  },
+  {
+    "word": "what",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 273.26,
+    "end": 273.29
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 273.46,
+    "end": 273.53999999999996
+  },
+  {
+    "word": "reported",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 273.54,
+    "end": 274.16
+  },
+  {
+    "word": "in",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 274.16,
+    "end": 274.23
+  },
+  {
+    "word": "my",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 274.23,
+    "end": 274.49
+  },
+  {
+    "word": "story",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 274.51,
+    "end": 274.92
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 274.92,
+    "end": 275.03000000000003
+  },
+  {
+    "word": "next",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 275.03,
+    "end": 275.30999999999995
+  },
+  {
+    "word": "day",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 275.31,
+    "end": 275.66
+  },
+  {
+    "word": "in",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 275.7,
+    "end": 275.84
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 275.84,
+    "end": 275.94
+  },
+  {
+    "word": "Ram,",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 275.94,
+    "end": 276.35
+  },
+  {
+    "word": "which",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 276.41,
+    "end": 276.64000000000004
+  },
+  {
+    "word": "ran",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 276.64,
+    "end": 276.88
+  },
+  {
+    "word": "with",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 276.88,
+    "end": 277.05
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 277.05,
+    "end": 277.12
+  },
+  {
+    "word": "giant",
+    "sentence_stress": true,
+    "sentence_idx": 33,
+    "start": 277.16,
+    "end": 277.73
+  },
+  {
+    "word": "photo",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 277.76,
+    "end": 278.13
+  },
+  {
+    "word": "of",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 278.16,
+    "end": 278.37
+  },
+  {
+    "word": "Pie",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 278.389999,
+    "end": 278.689999
+  },
+  {
+    "word": "Man",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 278.73,
+    "end": 279.01
+  },
+  {
+    "word": "leaping",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 279.48,
+    "end": 279.97
+  },
+  {
+    "word": "into",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 279.969999,
+    "end": 280.199999
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 280.2,
+    "end": 280.38
+  },
+  {
+    "word": "air",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 280.38,
+    "end": 280.82
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 280.88,
+    "end": 281.15
+  },
+  {
+    "word": "clicking",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 281.24,
+    "end": 281.62
+  },
+  {
+    "word": "his",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 281.62,
+    "end": 281.81
+  },
+  {
+    "word": "heels",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 281.84,
+    "end": 282.39
+  },
+  {
+    "word": "with",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 282.79,
+    "end": 282.98
+  },
+  {
+    "word": "his",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 282.98,
+    "end": 283.18
+  },
+  {
+    "word": "cape",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 283.179999,
+    "end": 283.64999900000004
+  },
+  {
+    "word": "flowing",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 284.02,
+    "end": 284.46999999999997
+  },
+  {
+    "word": "behind",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 284.469999,
+    "end": 284.91999899999996
+  },
+  {
+    "word": "him.",
+    "sentence_stress": false,
+    "sentence_idx": 33,
+    "start": 284.91999899999996,
+    "end": 284.93999899999994
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 34,
+    "start": 285.56999899999994,
+    "end": 285.74999899999995
+  },
+  {
+    "word": "that��s",
+    "sentence_stress": true,
+    "sentence_idx": 34,
+    "start": 286.27,
+    "end": 286.34999999999997
+  },
+  {
+    "word": "what",
+    "sentence_stress": false,
+    "sentence_idx": 34,
+    "start": 286.35,
+    "end": 286.53000000000003
+  },
+  {
+    "word": "made",
+    "sentence_stress": false,
+    "sentence_idx": 34,
+    "start": 286.529999,
+    "end": 286.769999
+  },
+  {
+    "word": "him",
+    "sentence_stress": false,
+    "sentence_idx": 34,
+    "start": 286.77,
+    "end": 286.87
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 34,
+    "start": 286.940001,
+    "end": 286.950001
+  },
+  {
+    "word": "sensation",
+    "sentence_stress": false,
+    "sentence_idx": 34,
+    "start": 287.02,
+    "end": 287.91999999999996
+  },
+  {
+    "word": "on",
+    "sentence_stress": false,
+    "sentence_idx": 34,
+    "start": 287.949999,
+    "end": 288.189999
+  },
+  {
+    "word": "campus.",
+    "sentence_stress": false,
+    "sentence_idx": 34,
+    "start": 288.190001,
+    "end": 288.610001
+  },
+  {
+    "word": "People",
+    "sentence_stress": false,
+    "sentence_idx": 35,
+    "start": 289.05,
+    "end": 289.31
+  },
+  {
+    "word": "started",
+    "sentence_stress": false,
+    "sentence_idx": 35,
+    "start": 289.31,
+    "end": 289.67
+  },
+  {
+    "word": "dressing",
+    "sentence_stress": true,
+    "sentence_idx": 35,
+    "start": 289.71,
+    "end": 290.32
+  },
+  {
+    "word": "like",
+    "sentence_stress": false,
+    "sentence_idx": 35,
+    "start": 290.32,
+    "end": 290.53
+  },
+  {
+    "word": "him",
+    "sentence_stress": false,
+    "sentence_idx": 35,
+    "start": 290.56,
+    "end": 290.77
+  },
+  {
+    "word": "at",
+    "sentence_stress": false,
+    "sentence_idx": 35,
+    "start": 290.77,
+    "end": 290.95
+  },
+  {
+    "word": "parties",
+    "sentence_stress": false,
+    "sentence_idx": 35,
+    "start": 290.96,
+    "end": 291.57
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 35,
+    "start": 291.57,
+    "end": 291.89
+  },
+  {
+    "word": "quoting",
+    "sentence_stress": false,
+    "sentence_idx": 35,
+    "start": 292.25,
+    "end": 292.83
+  },
+  {
+    "word": "him",
+    "sentence_stress": false,
+    "sentence_idx": 35,
+    "start": 292.83,
+    "end": 293.09
+  },
+  {
+    "word": "in",
+    "sentence_stress": false,
+    "sentence_idx": 35,
+    "start": 293.09,
+    "end": 293.22999999999996
+  },
+  {
+    "word": "class.",
+    "sentence_stress": false,
+    "sentence_idx": 35,
+    "start": 293.3,
+    "end": 293.81
+  },
+  {
+    "word": "The",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 294.28,
+    "end": 294.42999999999995
+  },
+  {
+    "word": "Ram",
+    "sentence_stress": true,
+    "sentence_idx": 36,
+    "start": 294.43,
+    "end": 294.90000000000003
+  },
+  {
+    "word": "ran",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 295.1,
+    "end": 295.43
+  },
+  {
+    "word": "five",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 295.47,
+    "end": 295.96000000000004
+  },
+  {
+    "word": "major",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 295.96,
+    "end": 296.26
+  },
+  {
+    "word": "stories",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 296.26,
+    "end": 296.58
+  },
+  {
+    "word": "about",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 296.59,
+    "end": 296.83
+  },
+  {
+    "word": "Pie",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 296.83,
+    "end": 297.09999999999997
+  },
+  {
+    "word": "Man",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 297.139999,
+    "end": 297.379999
+  },
+  {
+    "word": "for",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 297.45,
+    "end": 297.51
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 297.53,
+    "end": 297.66999999999996
+  },
+  {
+    "word": "rest",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 297.67,
+    "end": 297.88
+  },
+  {
+    "word": "of",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 297.88,
+    "end": 297.96
+  },
+  {
+    "word": "that",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 297.96,
+    "end": 298.12
+  },
+  {
+    "word": "semester,",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 298.12,
+    "end": 298.58
+  },
+  {
+    "word": "all",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 298.62,
+    "end": 298.9
+  },
+  {
+    "word": "of",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 298.91,
+    "end": 299.07000000000005
+  },
+  {
+    "word": "them",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 299.07,
+    "end": 299.18
+  },
+  {
+    "word": "by",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 299.19,
+    "end": 299.44
+  },
+  {
+    "word": "me.",
+    "sentence_stress": false,
+    "sentence_idx": 36,
+    "start": 299.49,
+    "end": 299.65000000000003
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 37,
+    "start": 300.87,
+    "end": 301.04
+  },
+  {
+    "word": "on",
+    "sentence_stress": false,
+    "sentence_idx": 37,
+    "start": 301.04,
+    "end": 301.13
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 37,
+    "start": 301.13,
+    "end": 301.24
+  },
+  {
+    "word": "last",
+    "sentence_stress": false,
+    "sentence_idx": 37,
+    "start": 301.24,
+    "end": 301.53000000000003
+  },
+  {
+    "word": "day",
+    "sentence_stress": false,
+    "sentence_idx": 37,
+    "start": 301.53,
+    "end": 301.64
+  },
+  {
+    "word": "of",
+    "sentence_stress": false,
+    "sentence_idx": 37,
+    "start": 301.639999,
+    "end": 301.739999
+  },
+  {
+    "word": "campus—sorry,",
+    "sentence_stress": false,
+    "sentence_idx": 37,
+    "start": 301.74,
+    "end": 302.16
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 37,
+    "start": 302.63,
+    "end": 303.03
+  },
+  {
+    "word": "last",
+    "sentence_stress": false,
+    "sentence_idx": 37,
+    "start": 303.03,
+    "end": 303.15999999999997
+  },
+  {
+    "word": "day",
+    "sentence_stress": false,
+    "sentence_idx": 37,
+    "start": 303.16,
+    "end": 303.45000000000005
+  },
+  {
+    "word": "of",
+    "sentence_stress": false,
+    "sentence_idx": 37,
+    "start": 303.45,
+    "end": 303.57
+  },
+  {
+    "word": "classes—I",
+    "sentence_stress": true,
+    "sentence_idx": 37,
+    "start": 303.57,
+    "end": 303.69
+  },
+  {
+    "word": "went",
+    "sentence_stress": false,
+    "sentence_idx": 37,
+    "start": 303.69,
+    "end": 304.23
+  },
+  {
+    "word": "off",
+    "sentence_stress": true,
+    "sentence_idx": 37,
+    "start": 304.23,
+    "end": 304.32
+  },
+  {
+    "word": "campus",
+    "sentence_stress": false,
+    "sentence_idx": 37,
+    "start": 304.459999,
+    "end": 304.689999
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 37,
+    "start": 304.699999,
+    "end": 304.969999
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 37,
+    "start": 304.99,
+    "end": 305.38
+  },
+  {
+    "word": "bar,",
+    "sentence_stress": false,
+    "sentence_idx": 37,
+    "start": 305.49,
+    "end": 305.64
+  },
+  {
+    "word": "just",
+    "sentence_stress": false,
+    "sentence_idx": 37,
+    "start": 305.639999,
+    "end": 305.699999
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 37,
+    "start": 306.87,
+    "end": 306.9
+  },
+  {
+    "word": "celebrate.",
+    "sentence_stress": true,
+    "sentence_idx": 37,
+    "start": 306.9,
+    "end": 307.06
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 308.47,
+    "end": 308.59000000000003
+  },
+  {
+    "word": "as",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 308.59,
+    "end": 308.72999999999996
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 308.73,
+    "end": 308.79
+  },
+  {
+    "word": "walked",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 308.79,
+    "end": 309.17
+  },
+  {
+    "word": "in,",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 309.17,
+    "end": 309.33000000000004
+  },
+  {
+    "word": "I,",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 309.33,
+    "end": 309.53999999999996
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 309.63,
+    "end": 309.92
+  },
+  {
+    "word": "saw",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 310.17,
+    "end": 310.39000000000004
+  },
+  {
+    "word": "outta",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 310.39,
+    "end": 310.5
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 310.5,
+    "end": 310.59
+  },
+  {
+    "word": "corner",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 310.59,
+    "end": 310.84
+  },
+  {
+    "word": "of",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 310.84,
+    "end": 310.9
+  },
+  {
+    "word": "my",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 310.9,
+    "end": 311.12
+  },
+  {
+    "word": "eye",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 311.12,
+    "end": 311.43
+  },
+  {
+    "word": "Angela",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 312.55,
+    "end": 313.09000000000003
+  },
+  {
+    "word": "from",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 313.34,
+    "end": 313.51
+  },
+  {
+    "word": "my",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 313.51,
+    "end": 313.68
+  },
+  {
+    "word": "Brit",
+    "sentence_stress": true,
+    "sentence_idx": 38,
+    "start": 313.69,
+    "end": 313.94
+  },
+  {
+    "word": "Lit",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 313.94,
+    "end": 314.12
+  },
+  {
+    "word": "class",
+    "sentence_stress": true,
+    "sentence_idx": 38,
+    "start": 314.16,
+    "end": 314.49
+  },
+  {
+    "word": "having",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 314.73,
+    "end": 314.97
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 314.97,
+    "end": 315.02000000000004
+  },
+  {
+    "word": "drink",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 315.02,
+    "end": 315.28
+  },
+  {
+    "word": "with",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 315.28,
+    "end": 315.41999999999996
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 315.42,
+    "end": 315.47
+  },
+  {
+    "word": "few",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 315.469999,
+    "end": 315.649999
+  },
+  {
+    "word": "of",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 315.65,
+    "end": 315.71999999999997
+  },
+  {
+    "word": "her",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 315.719999,
+    "end": 315.84999899999997
+  },
+  {
+    "word": "friends.",
+    "sentence_stress": false,
+    "sentence_idx": 38,
+    "start": 315.849999,
+    "end": 316.21999900000003
+  },
+  {
+    "word": "And,",
+    "sentence_stress": false,
+    "sentence_idx": 39,
+    "start": 316.219999,
+    "end": 316.34999899999997
+  },
+  {
+    "word": "now,",
+    "sentence_stress": false,
+    "sentence_idx": 39,
+    "start": 316.349999,
+    "end": 316.629999
+  },
+  {
+    "word": "Angela",
+    "sentence_stress": false,
+    "sentence_idx": 39,
+    "start": 317.15,
+    "end": 317.59
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 39,
+    "start": 317.59,
+    "end": 317.71
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 39,
+    "start": 317.71,
+    "end": 317.96
+  },
+  {
+    "word": "had",
+    "sentence_stress": false,
+    "sentence_idx": 39,
+    "start": 317.969999,
+    "end": 318.089999
+  },
+  {
+    "word": "been",
+    "sentence_stress": false,
+    "sentence_idx": 39,
+    "start": 318.139999,
+    "end": 318.319999
+  },
+  {
+    "word": "flirting",
+    "sentence_stress": false,
+    "sentence_idx": 39,
+    "start": 318.71,
+    "end": 319.13
+  },
+  {
+    "word": "for",
+    "sentence_stress": false,
+    "sentence_idx": 39,
+    "start": 319.5,
+    "end": 319.69
+  },
+  {
+    "word": "months.",
+    "sentence_stress": false,
+    "sentence_idx": 39,
+    "start": 319.69,
+    "end": 320.0
+  },
+  {
+    "word": "Or,",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 320.66,
+    "end": 321.03000000000003
+  },
+  {
+    "word": "she",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 321.75,
+    "end": 322.01
+  },
+  {
+    "word": "had",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 322.029999,
+    "end": 322.05999899999995
+  },
+  {
+    "word": "been—I,",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 322.059999,
+    "end": 322.319999
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 323.059999,
+    "end": 323.549999
+  },
+  {
+    "word": "actually",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 323.67,
+    "end": 323.95
+  },
+  {
+    "word": "had",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 323.949999,
+    "end": 324.319999
+  },
+  {
+    "word": "been",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 324.32,
+    "end": 324.42
+  },
+  {
+    "word": "flirting",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 324.42,
+    "end": 324.57
+  },
+  {
+    "word": "with",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 324.59,
+    "end": 324.95
+  },
+  {
+    "word": "her,",
+    "sentence_stress": true,
+    "sentence_idx": 40,
+    "start": 324.95,
+    "end": 325.12
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 325.12,
+    "end": 325.48
+  },
+  {
+    "word": "with",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 325.98,
+    "end": 326.19
+  },
+  {
+    "word": "such",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 326.19,
+    "end": 326.33
+  },
+  {
+    "word": "nuance",
+    "sentence_stress": true,
+    "sentence_idx": 40,
+    "start": 326.33,
+    "end": 326.55
+  },
+  {
+    "word": "that",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 326.56,
+    "end": 327.33
+  },
+  {
+    "word": "there",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 327.82,
+    "end": 328.13
+  },
+  {
+    "word": "was",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 328.15,
+    "end": 328.29999999999995
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 328.3,
+    "end": 328.40000000000003
+  },
+  {
+    "word": "question",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 328.4,
+    "end": 328.46999999999997
+  },
+  {
+    "word": "about",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 328.47,
+    "end": 328.81
+  },
+  {
+    "word": "whether",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 328.82,
+    "end": 329.05
+  },
+  {
+    "word": "she",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 329.05,
+    "end": 329.3
+  },
+  {
+    "word": "even",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 329.3,
+    "end": 329.54
+  },
+  {
+    "word": "knew",
+    "sentence_stress": true,
+    "sentence_idx": 40,
+    "start": 329.54,
+    "end": 329.89000000000004
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 329.89,
+    "end": 330.15999999999997
+  },
+  {
+    "word": "existed.",
+    "sentence_stress": false,
+    "sentence_idx": 40,
+    "start": 330.16,
+    "end": 330.28000000000003
+  },
+  {
+    "word": "So,",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 331.71,
+    "end": 331.85999999999996
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 331.86,
+    "end": 331.95
+  },
+  {
+    "word": "saw",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 331.95,
+    "end": 332.24
+  },
+  {
+    "word": "her",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 332.26,
+    "end": 332.42
+  },
+  {
+    "word": "there",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 332.42,
+    "end": 332.75
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 332.75,
+    "end": 332.89
+  },
+  {
+    "word": "made",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 332.9,
+    "end": 333.10999999999996
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 333.11,
+    "end": 333.18
+  },
+  {
+    "word": "mental",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 333.23,
+    "end": 333.54
+  },
+  {
+    "word": "note",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 333.55,
+    "end": 333.78000000000003
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 333.809999,
+    "end": 333.939999
+  },
+  {
+    "word": "do",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 333.94,
+    "end": 334.15
+  },
+  {
+    "word": "nothing",
+    "sentence_stress": true,
+    "sentence_idx": 41,
+    "start": 334.15,
+    "end": 334.48999999999995
+  },
+  {
+    "word": "about",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 334.5,
+    "end": 334.83
+  },
+  {
+    "word": "it,",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 334.83,
+    "end": 334.96999999999997
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 335.59,
+    "end": 335.76
+  },
+  {
+    "word": "then",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 335.759999,
+    "end": 335.879999
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 335.88,
+    "end": 335.94
+  },
+  {
+    "word": "went",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 335.94,
+    "end": 336.14
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 336.139999,
+    "end": 336.219999
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 336.219999,
+    "end": 336.339999
+  },
+  {
+    "word": "bar",
+    "sentence_stress": true,
+    "sentence_idx": 41,
+    "start": 336.34,
+    "end": 336.88
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 336.94,
+    "end": 337.11
+  },
+  {
+    "word": "ordered",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 337.12,
+    "end": 337.46
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 337.46,
+    "end": 337.53
+  },
+  {
+    "word": "drink.",
+    "sentence_stress": false,
+    "sentence_idx": 41,
+    "start": 337.53,
+    "end": 337.84
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 42,
+    "start": 338.15,
+    "end": 338.28999999999996
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 42,
+    "start": 338.29,
+    "end": 338.46000000000004
+  },
+  {
+    "word": "felt",
+    "sentence_stress": false,
+    "sentence_idx": 42,
+    "start": 338.509999,
+    "end": 338.78999899999997
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 42,
+    "start": 338.79,
+    "end": 339.07
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 42,
+    "start": 339.42,
+    "end": 339.53000000000003
+  },
+  {
+    "word": "tap",
+    "sentence_stress": false,
+    "sentence_idx": 42,
+    "start": 339.53,
+    "end": 339.92999999999995
+  },
+  {
+    "word": "on",
+    "sentence_stress": false,
+    "sentence_idx": 42,
+    "start": 339.929999,
+    "end": 340.039999
+  },
+  {
+    "word": "my",
+    "sentence_stress": false,
+    "sentence_idx": 42,
+    "start": 340.039999,
+    "end": 340.179999
+  },
+  {
+    "word": "shoulder.",
+    "sentence_stress": true,
+    "sentence_idx": 42,
+    "start": 340.18,
+    "end": 340.92
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 43,
+    "start": 341.26,
+    "end": 341.45
+  },
+  {
+    "word": "turned",
+    "sentence_stress": false,
+    "sentence_idx": 43,
+    "start": 341.449999,
+    "end": 341.739999
+  },
+  {
+    "word": "around",
+    "sentence_stress": false,
+    "sentence_idx": 43,
+    "start": 341.74,
+    "end": 342.15000000000003
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 43,
+    "start": 342.9,
+    "end": 343.04999999999995
+  },
+  {
+    "word": "it",
+    "sentence_stress": false,
+    "sentence_idx": 43,
+    "start": 343.05,
+    "end": 343.13
+  },
+  {
+    "word": "was",
+    "sentence_stress": false,
+    "sentence_idx": 43,
+    "start": 343.13,
+    "end": 343.31
+  },
+  {
+    "word": "her.",
+    "sentence_stress": true,
+    "sentence_idx": 43,
+    "start": 343.35,
+    "end": 343.68
+  },
+  {
+    "word": "It",
+    "sentence_stress": false,
+    "sentence_idx": 44,
+    "start": 343.69,
+    "end": 343.71999999999997
+  },
+  {
+    "word": "was",
+    "sentence_stress": false,
+    "sentence_idx": 44,
+    "start": 344.22,
+    "end": 344.41
+  },
+  {
+    "word": "Angela.",
+    "sentence_stress": false,
+    "sentence_idx": 44,
+    "start": 344.41,
+    "end": 344.69
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 345.73,
+    "end": 345.83000000000004
+  },
+  {
+    "word": "she",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 345.83,
+    "end": 345.97999999999996
+  },
+  {
+    "word": "said,",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 345.99,
+    "end": 346.23
+  },
+  {
+    "word": "��Jim,",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 346.29,
+    "end": 346.57
+  },
+  {
+    "word": "we",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 346.73,
+    "end": 346.92
+  },
+  {
+    "word": "were",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 346.92,
+    "end": 347.05
+  },
+  {
+    "word": "just",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 347.05,
+    "end": 347.25
+  },
+  {
+    "word": "talking",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 347.3,
+    "end": 347.66
+  },
+  {
+    "word": "about",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 347.66,
+    "end": 347.92
+  },
+  {
+    "word": "how",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 347.92,
+    "end": 348.06
+  },
+  {
+    "word": "you",
+    "sentence_stress": true,
+    "sentence_idx": 45,
+    "start": 348.06,
+    "end": 348.47
+  },
+  {
+    "word": "always",
+    "sentence_stress": true,
+    "sentence_idx": 45,
+    "start": 348.64,
+    "end": 349.4
+  },
+  {
+    "word": "seem",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 349.45,
+    "end": 349.75
+  },
+  {
+    "word": "to",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 349.78,
+    "end": 349.91999999999996
+  },
+  {
+    "word": "know",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 349.92,
+    "end": 350.42
+  },
+  {
+    "word": "when",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 350.74,
+    "end": 351.38
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 351.66,
+    "end": 351.94
+  },
+  {
+    "word": "where",
+    "sentence_stress": true,
+    "sentence_idx": 45,
+    "start": 351.94,
+    "end": 352.54
+  },
+  {
+    "word": "Pie",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 352.98,
+    "end": 353.21000000000004
+  },
+  {
+    "word": "Man",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 353.259999,
+    "end": 353.53999899999997
+  },
+  {
+    "word": "will",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 353.54,
+    "end": 353.71000000000004
+  },
+  {
+    "word": "hit.",
+    "sentence_stress": false,
+    "sentence_idx": 45,
+    "start": 353.74,
+    "end": 353.94
+  },
+  {
+    "word": "So,",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 354.37,
+    "end": 354.55
+  },
+  {
+    "word": "we",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 354.55,
+    "end": 354.71000000000004
+  },
+  {
+    "word": "were",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 354.71,
+    "end": 354.88
+  },
+  {
+    "word": "wondering:",
+    "sentence_stress": true,
+    "sentence_idx": 46,
+    "start": 354.88,
+    "end": 355.48
+  },
+  {
+    "word": "are",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 356.589999,
+    "end": 356.769999
+  },
+  {
+    "word": "you",
+    "sentence_stress": true,
+    "sentence_idx": 46,
+    "start": 356.77,
+    "end": 357.2
+  },
+  {
+    "word": "Pie",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 358.209999,
+    "end": 358.54999899999996
+  },
+  {
+    "word": "Man?��",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 358.609999,
+    "end": 358.919999
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 361.26,
+    "end": 361.43
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 361.43,
+    "end": 361.51
+  },
+  {
+    "word": "knew,",
+    "sentence_stress": true,
+    "sentence_idx": 46,
+    "start": 361.62,
+    "end": 362.0
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 362.03,
+    "end": 362.2
+  },
+  {
+    "word": "knew",
+    "sentence_stress": true,
+    "sentence_idx": 46,
+    "start": 362.26,
+    "end": 362.65
+  },
+  {
+    "word": "by",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 362.69,
+    "end": 362.85
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 362.87,
+    "end": 362.97
+  },
+  {
+    "word": "way",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 362.97,
+    "end": 363.17
+  },
+  {
+    "word": "she",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 363.17,
+    "end": 363.40000000000003
+  },
+  {
+    "word": "asked",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 363.42,
+    "end": 363.76
+  },
+  {
+    "word": "me",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 363.76,
+    "end": 363.89
+  },
+  {
+    "word": "that,",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 364.14,
+    "end": 364.26
+  },
+  {
+    "word": "if",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 364.26,
+    "end": 364.40999999999997
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 364.41,
+    "end": 364.56
+  },
+  {
+    "word": "said",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 364.58,
+    "end": 364.77
+  },
+  {
+    "word": "yes,",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 364.77,
+    "end": 365.02
+  },
+  {
+    "word": "she",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 365.69,
+    "end": 365.96
+  },
+  {
+    "word": "would",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 365.96,
+    "end": 366.09999999999997
+  },
+  {
+    "word": "have",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 366.1,
+    "end": 366.31
+  },
+  {
+    "word": "sex",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 366.33,
+    "end": 366.64
+  },
+  {
+    "word": "with",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 366.64,
+    "end": 366.7
+  },
+  {
+    "word": "me.",
+    "sentence_stress": false,
+    "sentence_idx": 46,
+    "start": 366.88,
+    "end": 366.9
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 47,
+    "start": 368.51,
+    "end": 368.82
+  },
+  {
+    "word": "wasn��t",
+    "sentence_stress": true,
+    "sentence_idx": 47,
+    "start": 369.14,
+    "end": 369.42
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 47,
+    "start": 369.61,
+    "end": 369.94
+  },
+  {
+    "word": "really",
+    "sentence_stress": true,
+    "sentence_idx": 47,
+    "start": 369.95,
+    "end": 370.52
+  },
+  {
+    "word": "Pie",
+    "sentence_stress": false,
+    "sentence_idx": 47,
+    "start": 370.65,
+    "end": 370.98999999999995
+  },
+  {
+    "word": "Man?",
+    "sentence_stress": false,
+    "sentence_idx": 47,
+    "start": 371.01,
+    "end": 371.44
+  },
+  {
+    "word": "Hadn��t",
+    "sentence_stress": true,
+    "sentence_idx": 48,
+    "start": 372.469999,
+    "end": 372.719999
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 48,
+    "start": 372.79,
+    "end": 372.99
+  },
+  {
+    "word": "brought",
+    "sentence_stress": true,
+    "sentence_idx": 48,
+    "start": 373.02,
+    "end": 373.47999999999996
+  },
+  {
+    "word": "him",
+    "sentence_stress": false,
+    "sentence_idx": 48,
+    "start": 373.509999,
+    "end": 373.84999899999997
+  },
+  {
+    "word": "into",
+    "sentence_stress": false,
+    "sentence_idx": 48,
+    "start": 373.96,
+    "end": 374.25
+  },
+  {
+    "word": "existence?",
+    "sentence_stress": false,
+    "sentence_idx": 48,
+    "start": 374.25,
+    "end": 374.9
+  },
+  {
+    "word": "Didn��t",
+    "sentence_stress": false,
+    "sentence_idx": 49,
+    "start": 375.059999,
+    "end": 375.289999
+  },
+  {
+    "word": "she",
+    "sentence_stress": false,
+    "sentence_idx": 49,
+    "start": 375.299999,
+    "end": 375.479999
+  },
+  {
+    "word": "only",
+    "sentence_stress": false,
+    "sentence_idx": 49,
+    "start": 375.48,
+    "end": 375.74
+  },
+  {
+    "word": "know",
+    "sentence_stress": true,
+    "sentence_idx": 49,
+    "start": 375.75,
+    "end": 376.02
+  },
+  {
+    "word": "about",
+    "sentence_stress": false,
+    "sentence_idx": 49,
+    "start": 376.02,
+    "end": 376.32
+  },
+  {
+    "word": "him",
+    "sentence_stress": false,
+    "sentence_idx": 49,
+    "start": 376.35,
+    "end": 376.51000000000005
+  },
+  {
+    "word": "because",
+    "sentence_stress": false,
+    "sentence_idx": 49,
+    "start": 376.539999,
+    "end": 376.83999900000003
+  },
+  {
+    "word": "of",
+    "sentence_stress": false,
+    "sentence_idx": 49,
+    "start": 376.84,
+    "end": 376.96999999999997
+  },
+  {
+    "word": "me?",
+    "sentence_stress": false,
+    "sentence_idx": 49,
+    "start": 376.96999900000003,
+    "end": 377.369999
+  },
+  {
+    "word": "But,",
+    "sentence_stress": false,
+    "sentence_idx": 50,
+    "start": 378.699999,
+    "end": 378.979999
+  },
+  {
+    "word": "actually,",
+    "sentence_stress": false,
+    "sentence_idx": 50,
+    "start": 379.9,
+    "end": 380.59
+  },
+  {
+    "word": "Angela",
+    "sentence_stress": false,
+    "sentence_idx": 50,
+    "start": 380.95,
+    "end": 381.4
+  },
+  {
+    "word": "had",
+    "sentence_stress": false,
+    "sentence_idx": 50,
+    "start": 381.41,
+    "end": 381.56
+  },
+  {
+    "word": "asked",
+    "sentence_stress": false,
+    "sentence_idx": 50,
+    "start": 381.56,
+    "end": 381.86
+  },
+  {
+    "word": "me",
+    "sentence_stress": false,
+    "sentence_idx": 50,
+    "start": 381.86,
+    "end": 381.93
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 50,
+    "start": 382.27,
+    "end": 382.37
+  },
+  {
+    "word": "straightforward",
+    "sentence_stress": false,
+    "sentence_idx": 50,
+    "start": 382.37,
+    "end": 383.05
+  },
+  {
+    "word": "question",
+    "sentence_stress": false,
+    "sentence_idx": 50,
+    "start": 383.05,
+    "end": 383.53000000000003
+  },
+  {
+    "word": "that",
+    "sentence_stress": false,
+    "sentence_idx": 50,
+    "start": 383.69,
+    "end": 383.83
+  },
+  {
+    "word": "came",
+    "sentence_stress": false,
+    "sentence_idx": 50,
+    "start": 383.83,
+    "end": 384.05
+  },
+  {
+    "word": "with",
+    "sentence_stress": false,
+    "sentence_idx": 50,
+    "start": 384.05,
+    "end": 384.17
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 50,
+    "start": 384.17,
+    "end": 384.23
+  },
+  {
+    "word": "straightforward",
+    "sentence_stress": false,
+    "sentence_idx": 50,
+    "start": 384.23,
+    "end": 384.82
+  },
+  {
+    "word": "answer.",
+    "sentence_stress": false,
+    "sentence_idx": 50,
+    "start": 384.82,
+    "end": 385.21999999999997
+  },
+  {
+    "word": "I",
+    "sentence_stress": true,
+    "sentence_idx": 51,
+    "start": 385.5,
+    "end": 385.68
+  },
+  {
+    "word": "was",
+    "sentence_stress": true,
+    "sentence_idx": 51,
+    "start": 385.68,
+    "end": 385.85
+  },
+  {
+    "word": "not",
+    "sentence_stress": false,
+    "sentence_idx": 51,
+    "start": 385.85,
+    "end": 386.09000000000003
+  },
+  {
+    "word": "Pie",
+    "sentence_stress": false,
+    "sentence_idx": 51,
+    "start": 386.099999,
+    "end": 386.309999
+  },
+  {
+    "word": "Man.",
+    "sentence_stress": false,
+    "sentence_idx": 51,
+    "start": 386.36,
+    "end": 386.61
+  },
+  {
+    "word": "As",
+    "sentence_stress": false,
+    "sentence_idx": 52,
+    "start": 386.84,
+    "end": 386.96999999999997
+  },
+  {
+    "word": "far",
+    "sentence_stress": false,
+    "sentence_idx": 52,
+    "start": 386.97,
+    "end": 387.20000000000005
+  },
+  {
+    "word": "as",
+    "sentence_stress": false,
+    "sentence_idx": 52,
+    "start": 387.2,
+    "end": 387.34
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 52,
+    "start": 387.34,
+    "end": 387.40999999999997
+  },
+  {
+    "word": "knew,",
+    "sentence_stress": false,
+    "sentence_idx": 52,
+    "start": 387.41,
+    "end": 387.75
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 52,
+    "start": 387.79,
+    "end": 387.94
+  },
+  {
+    "word": "had",
+    "sentence_stress": false,
+    "sentence_idx": 52,
+    "start": 387.94,
+    "end": 388.07
+  },
+  {
+    "word": "never",
+    "sentence_stress": false,
+    "sentence_idx": 52,
+    "start": 388.07,
+    "end": 388.29
+  },
+  {
+    "word": "met",
+    "sentence_stress": false,
+    "sentence_idx": 52,
+    "start": 388.29,
+    "end": 388.52000000000004
+  },
+  {
+    "word": "the",
+    "sentence_stress": false,
+    "sentence_idx": 52,
+    "start": 388.52,
+    "end": 388.63
+  },
+  {
+    "word": "guy",
+    "sentence_stress": true,
+    "sentence_idx": 52,
+    "start": 388.63,
+    "end": 389.03
+  },
+  {
+    "word": "out",
+    "sentence_stress": false,
+    "sentence_idx": 52,
+    "start": 389.17,
+    "end": 389.33000000000004
+  },
+  {
+    "word": "of",
+    "sentence_stress": false,
+    "sentence_idx": 52,
+    "start": 389.33,
+    "end": 389.46
+  },
+  {
+    "word": "costume.",
+    "sentence_stress": false,
+    "sentence_idx": 52,
+    "start": 389.49,
+    "end": 390.03000000000003
+  },
+  {
+    "word": "So,",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 391.599999,
+    "end": 392.059999
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 392.309999,
+    "end": 392.519999
+  },
+  {
+    "word": "said,",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 392.53,
+    "end": 392.94
+  },
+  {
+    "word": "��Yes,",
+    "sentence_stress": true,
+    "sentence_idx": 53,
+    "start": 394.559999,
+    "end": 394.919999
+  },
+  {
+    "word": "Angela,",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 395.18,
+    "end": 395.84000000000003
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 396.59,
+    "end": 396.85999999999996
+  },
+  {
+    "word": "am",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 396.86,
+    "end": 397.19
+  },
+  {
+    "word": "Pie",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 397.58,
+    "end": 397.83
+  },
+  {
+    "word": "Man.��",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 398.0,
+    "end": 398.07
+  },
+  {
+    "word": "And",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 399.56,
+    "end": 399.62
+  },
+  {
+    "word": "she",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 399.62,
+    "end": 399.81
+  },
+  {
+    "word": "looked",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 399.81,
+    "end": 400.0
+  },
+  {
+    "word": "at",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 400.0,
+    "end": 400.08
+  },
+  {
+    "word": "me,",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 400.12,
+    "end": 400.33
+  },
+  {
+    "word": "she",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 400.36,
+    "end": 400.52000000000004
+  },
+  {
+    "word": "said,",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 400.52,
+    "end": 400.76
+  },
+  {
+    "word": "��Oh",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 400.81,
+    "end": 401.21
+  },
+  {
+    "word": "good,",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 401.43,
+    "end": 401.86
+  },
+  {
+    "word": "I",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 402.92,
+    "end": 403.0
+  },
+  {
+    "word": "was",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 403.0,
+    "end": 403.13
+  },
+  {
+    "word": "hoping",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 403.13,
+    "end": 403.42
+  },
+  {
+    "word": "you��d",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 403.42,
+    "end": 403.62
+  },
+  {
+    "word": "say",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 403.63,
+    "end": 403.85
+  },
+  {
+    "word": "that.",
+    "sentence_stress": false,
+    "sentence_idx": 53,
+    "start": 403.85,
+    "end": 404.17
+  },
+  {
+    "word": "Now",
+    "sentence_stress": false,
+    "sentence_idx": 54,
+    "start": 405.52,
+    "end": 405.64
+  },
+  {
+    "word": "buy",
+    "sentence_stress": false,
+    "sentence_idx": 54,
+    "start": 405.639999,
+    "end": 405.949999
+  },
+  {
+    "word": "me",
+    "sentence_stress": true,
+    "sentence_idx": 54,
+    "start": 405.95,
+    "end": 406.08
+  },
+  {
+    "word": "a",
+    "sentence_stress": false,
+    "sentence_idx": 54,
+    "start": 406.08,
+    "end": 406.14
+  },
+  {
+    "word": "beer",
+    "sentence_stress": true,
+    "sentence_idx": 54,
+    "start": 406.139999,
+    "end": 406.59999899999997
+  },
+  {
+    "word": "and",
+    "sentence_stress": false,
+    "sentence_idx": 54,
+    "start": 407.2,
+    "end": 407.36
+  },
+  {
+    "word": "tell",
+    "sentence_stress": false,
+    "sentence_idx": 54,
+    "start": 407.41,
+    "end": 407.61
+  },
+  {
+    "word": "me",
+    "sentence_stress": false,
+    "sentence_idx": 54,
+    "start": 407.61,
+    "end": 407.77000000000004
+  },
+  {
+    "word": "all",
+    "sentence_stress": false,
+    "sentence_idx": 54,
+    "start": 407.77,
+    "end": 408.0
+  },
+  {
+    "word": "about",
+    "sentence_stress": false,
+    "sentence_idx": 54,
+    "start": 408.0,
+    "end": 408.38
+  },
+  {
+    "word": "it.��",
+    "sentence_stress": false,
+    "sentence_idx": 54,
+    "start": 408.39,
+    "end": 408.40999999999997
+  }
+]

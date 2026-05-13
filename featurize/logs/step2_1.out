@@ -1,0 +1,183 @@
+=== [bronx] sentence stress ===
+Using device: cpu
+Loading align.json…
+Loading transcript…
+Segmenting sentences…
+  85 sentences matched.
+Loading audio…
+Loading WhiStress model…
+loading model from: /scratch/network/kg8941/brain_prosody/featurize/WhiStress/whistress/weights
+  Sentence    0/84  [15.2–23.6s]  When I get the baton to run the anchor leg of the distance m
+    → pairs type=list, count=27
+  Sentence    1/84  [25.1–27.2s]  This race is over.
+    → pairs type=list, count=4
+  Sentence    2/84  [27.4–35.7s]  You could have a hundred-yard lead on Vince Mutarelli, and o
+    → pairs type=list, count=29
+  Sentence    3/84  [36.1–41.3s]  He is the best high school middle distance runner in the nor
+    → pairs type=list, count=14
+  Sentence    4/84  [41.9–48.2s]  His nickname is La Machine, because he runs like a cyborg an
+    → pairs type=list, count=16
+  Sentence    5/84  [48.9–57.5s]  Everyone—there’s about 300 people in the stands around the t
+    → pairs type=list, count=21
+  Sentence    6/84  [58.5–60.0s]  Except one guy.
+    → pairs type=list, count=3
+  Sentence    7/84  [60.4–66.6s]  One guy thinks maybe he can be beaten, and that’s the guy wh
+    → pairs type=list, count=16
+  Sentence    8/84  [67.2–70.8s]  It’s the guy with the baton who’s five yards behind him.
+    → pairs type=list, count=11
+  Sentence    9/84  [71.5–72.2s]  Why?
+    → pairs type=list, count=1
+  Sentence   10/84  [74.1–74.9s]  Why did I think that?
+    → pairs type=list, count=5
+  Sentence   11/84  [74.9–78.4s]  It’s weird, because I’m not even the best runner on my high 
+    → pairs type=list, count=14
+  Sentence   12/84  [78.7–82.3s]  That’s a guy named Tom Novak, but he’s been injured.
+    → pairs type=list, count=10
+  Sentence   13/84  [82.8–89.8s]  And so I’ve known for about a month that I’ll be running thi
+    → pairs type=list, count=26
+  Sentence   14/84  [90.2–93.6s]  You know, normally I’m sort of a lazy athlete.
+    → pairs type=list, count=9
+  Sentence   15/84  [93.6–96.9s]  I just coast along on my genetic package.
+    → pairs type=list, count=8
+  Sentence   16/84  [96.9–102.3s]  I’m a skinny guy with big lungs, and so, you know, I skip wo
+    → pairs type=list, count=20
+  Sentence   17/84  [102.5–109.1s]  But when I hear that I’m running against Vince Mutarelli, it
+    → pairs type=list, count=19
+  Sentence   18/84  [109.8–115.5s]  I am running all the time, everyday of the week, and I’m thr
+    → pairs type=list, count=16
+  Sentence   19/84  [117.2–117.7s]  Why?
+    → pairs type=list, count=1
+  Sentence   20/84  [118.5–119.5s]  Why do I do that?
+    → pairs type=list, count=5
+  Sentence   21/84  [120.6–129.1s]  It’s because Vince Mutarelli is from the Bronx, where my par
+    → pairs type=list, count=23
+  Sentence   22/84  [129.6–138.3s]  I am from Westchester County, where the men wear golf slacks
+    → pairs type=list, count=17
+  Sentence   23/84  [139.6–143.8s]  I’m from the place that produces wimps.
+    → pairs type=list, count=7
+  Sentence   24/84  [145.1–149.2s]  And this really raises the question of what we inherit.
+    → pairs type=list, count=10
+  Sentence   25/84  [149.2–155.3s]  Can you have a trait that you never get to use because you d
+    → pairs type=list, count=20
+  Sentence   26/84  [155.8–160.3s]  In other words, are the Bronx guys like Mutarelli tough beca
+    → pairs type=list, count=16
+  Sentence   27/84  [161.2–170.9s]  Or are they tough because they inherit some sort of toughnes
+    → pairs type=list, count=25
+  Sentence   28/84  [171.9–175.9s]  And conversely, why am I a wimp?
+    → pairs type=list, count=7
+  Sentence   29/84  [177.0–177.8s]  Is it nature?
+    → pairs type=list, count=3
+  Sentence   30/84  [178.0–178.9s]  Is it nurture?
+    → pairs type=list, count=3
+  Sentence   31/84  [180.2–181.1s]  I need to know.
+    → pairs type=list, count=4
+  Sentence   32/84  [183.0–185.0s]  So, we’re running.
+    → pairs type=list, count=3
+  Sentence   33/84  [185.5–186.8s]  We’re running in this race.
+    → pairs type=list, count=5
+  Sentence   34/84  [187.4–198.8s]  And the one thing you’ve got to know is my parents didn’t fo
+    → pairs type=list, count=28
+  Sentence   35/84  [198.8–204.8s]  My mom drove me to another race in the Bronx, and that was k
+    → pairs type=list, count=16
+  Sentence   36/84  [205.1–208.3s]  And I’d had an off day, and I finished sort of mid-pack.
+    → pairs type=list, count=12
+  Sentence   37/84  [208.5–220.7s]  And as she’s driving me home afterwards she turned to me and
+    → pairs type=list, count=30
+  Sentence   38/84  [221.8–225.5s]  Although I could see that as soon as she said it, she regret
+    → pairs type=list, count=14
+  Sentence   39/84  [225.8–228.8s]  So then she turned to me and she said, “Okay, we’re taking a
+    → pairs type=list, count=14
+  Sentence   40/84  [228.9–253.0s]  I’m going to show you where I grew up, the apartment house w
+    → pairs type=list, count=78
+  Sentence   41/84  [253.5–260.0s]  And that you have to fight in this life, especially if you w
+    → pairs type=list, count=18
+  Sentence   42/84  [261.6–275.2s]  So this apartment house she’s taking me to, she has these, l
+    → pairs type=list, count=44
+  Sentence   43/84  [275.8–283.7s]  And in summer, her dad would take her and her friends up to 
+    → pairs type=list, count=25
+  Sentence   44/84  [285.1–290.7s]  But that was before the expressways came, and just, just mut
+    → pairs type=list, count=13
+  Sentence   45/84  [291.8–296.2s]  So she knows it’s gone downhill, but she doesn’t know how mu
+    → pairs type=list, count=12
+  Sentence   46/84  [296.7–311.1s]  She drives around a corner and she pulls up at the curb in f
+    → pairs type=list, count=40
+  Sentence   47/84  [312.1–316.1s]  And it’s the only time I ever saw my mother cry.
+    → pairs type=list, count=11
+  Sentence   48/84  [318.3–329.7s]  My mom and dad—she was a teacher and he was a government wor
+    → pairs type=list, count=37
+  Sentence   49/84  [329.7–332.7s]  We grew up in this little suburb called Crestwood.
+    → pairs type=list, count=9
+  Sentence   50/84  [333.0–338.2s]  Norman Rockwell literally painted a picture of Crestwood tra
+    → pairs type=list, count=10
+  Sentence   51/84  [338.6–355.0s]  And my parents got a cheap little print of it and put it in 
+    → pairs type=list, count=53
+  Sentence   52/84  [356.7–366.6s]  So, my childhood was like a pasteurized glass of milk, and a
+    → pairs type=list, count=14
+  Sentence   53/84  [367.9–376.0s]  I’m about to leave home and I don’t know how to operate the 
+    → pairs type=list, count=25
+  Sentence   54/84  [377.1–381.1s]  And, you know, you can learn those things, and maybe someday
+    → pairs type=list, count=13
+  Sentence   55/84  [381.9–385.8s]  But what’s harder to learn when you grow up sheltered is res
+    → pairs type=list, count=12
+  Sentence   56/84  [387.3–392.4s]  So I sat in the car and I watched my mom as she cried.
+    → pairs type=list, count=14
+  Sentence   57/84  [392.4–398.4s]  And she gave herself only a minute, and then she stopped, an
+    → pairs type=list, count=16
+  Sentence   58/84  [399.1–402.6s]  She made family—she made dinner—sorry—she made dinner for ou
+    → pairs type=list, count=10
+  Sentence   59/84  [403.3–406.1s]  And later that night she did something just as hard.
+    → pairs type=list, count=10
+  Sentence   60/84  [406.5–414.2s]  She came into my bedroom, she sat down on the bed and she ap
+    → pairs type=list, count=23
+  Sentence   61/84  [416.4–429.2s]  So my plan for beating Vince Mutarelli is just stick close o
+    → pairs type=list, count=38
+  Sentence   62/84  [429.8–434.6s]  When you get to the last lap in a track race, the official r
+    → pairs type=list, count=16
+  Sentence   63/84  [434.7–442.6s]  So, when Mutarelli and I reached the bell lap, I am on his s
+    → pairs type=list, count=22
+  Sentence   64/84  [443.3–448.5s]  But everyone knows that, La Machine, he’s just toying with m
+    → pairs type=list, count=19
+  Sentence   65/84  [449.7–450.1s]  But he doesn’t.
+    → pairs type=list, count=3
+  Sentence   66/84  [450.6–458.4s]  I stay with him around the curve, and now we’re we’re poundi
+    → pairs type=list, count=24
+  Sentence   67/84  [458.8–462.5s]  I’m right next to him and he shoots me this look like, “Hey!
+    → pairs type=list, count=13
+  Sentence   68/84  [463.4–468.1s]  Who are you?” and he pulls away to a five yard lead.
+    → pairs type=list, count=12
+  Sentence   69/84  [468.1–469.9s]  And I think to myself, “Ugh, really?
+    → pairs type=list, count=7
+  Sentence   70/84  [470.0–470.9s]  This is—really?
+    → pairs type=list, count=2
+  Sentence   71/84  [471.3–473.0s]  After all this work, you just pull away.
+    → pairs type=list, count=8
+  Sentence   72/84  [473.0–476.0s]  This is how I lose.” And then I see it.
+    → pairs type=list, count=10
+  Sentence   73/84  [476.1–479.4s]  He chops his strides, tired.
+    → pairs type=list, count=5
+  Sentence   74/84  [479.9–489.8s]  So I bring myself back even with him, and we go through the,
+    → pairs type=list, count=29
+  Sentence   75/84  [490.1–493.3s]  And now the crowd is on its feet and people are screaming.
+    → pairs type=list, count=12
+  Sentence   76/84  [493.3–496.0s]  And I even pull out to a little lead.
+    → pairs type=list, count=9
+  Sentence   77/84  [496.5–499.6s]  And then he gets even, and he passes me.
+    → pairs type=list, count=9
+  Sentence   78/84  [500.3–503.9s]  And somehow I will myself next to him, again.
+    → pairs type=list, count=9
+  Sentence   79/84  [503.9–512.4s]  And he looks at me, again, like, “No, really, who are you?” 
+    → pairs type=list, count=22
+  Sentence   80/84  [514.6–515.3s]  I win.
+    → pairs type=list, count=2
+  Sentence   81/84  [517.2–525.4s]  And a few weeks later, he and I will match up again in anoth
+    → pairs type=list, count=32
+  Sentence   82/84  [526.8–529.6s]  But on this day, I win.
+    → pairs type=list, count=6
+  Sentence   83/84  [531.1–531.7s]  Why?
+    → pairs type=list, count=1
+  Sentence   84/84  [533.4–550.5s]  I think it’s because of something I got from my mom, it’s re
+    → pairs type=list, count=33
+
+Saved 1362 tokens → outputs/bronx/bronx_sentence_stress.json
+Stressed (116):   anchor leg five yards race hundred-yard reel pass win. He best never tired. day—everyone knows Except one Why? on Tom
+Unstressed (1246): When I get the baton to run the of the distance medley relay—that��s a race you run on a track—I��m
